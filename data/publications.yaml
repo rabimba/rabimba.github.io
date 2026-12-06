@@ -12,7 +12,7 @@
   - Richard Williamson
   - Prakhar Mehrotra
   date: '2026-11-20T00:00:00Z'
-  doi: 10.48550/arxiv.2611.27326
+  doi: ''
   publishDate: '2026-11-20T00:00:00Z'
   publication_types:
   - '3'
@@ -56,7 +56,7 @@
   - Uma Kona
   - Prakhar Mehrotra
   date: '2026-11-19T00:00:00Z'
-  doi: 10.48550/arXiv.2611.25895
+  doi: ''
   publishDate: '2026-11-19T00:00:00Z'
   publication_types:
   - '3'
@@ -191,12 +191,172 @@
   links:
   - name: arXiv
     url: https://arxiv.org/pdf/2610.09219
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=CM-DPO%3A%20Constraint-Margin%20Direct%20Preference%20Optimization%20for%20LLM%20Planning
   bibtex: "@misc{karanjai2026,\n  title={CM-DPO: Constraint-Margin Direct Preference\
     \ Optimization for LLM Planning},\n  author={Karanjai, Rabimba and Gu, Qun and\
     \ Madhavarao, Hemanth Hegadehalli and Sun, Wenhuan and Yu, Xiaojiao and Hada,\
     \ Suryabhan Singh and George, Libin N. and Kona, Uma and Williamson, Richard and\
     \ Pang, Linsey and Mehrotra, Prakhar},\n  howpublished={NeurIPS 2026 (Under Review)},\n\
     \  year={2026},\n  eprint={2610.09219},\n  archivePrefix={arXiv}\n}"
+- slug: unanimous-but-wrong-conformity
+  title: 'Unanimous but Wrong: Conformity in Multi-Agent LLM Audit Deliberation'
+  authors:
+  - Dana R Alsagheer
+  - Yang Lu
+  - Rabimba Karanjai
+  - Lei Xu
+  - Weidong Shi
+  date: '2026-10-01T00:00:00Z'
+  doi: ''
+  publishDate: '2026-10-01T00:00:00Z'
+  publication_types:
+  - '3'
+  publication: AAAI 2027 (Under Review)
+  publication_short: AAAI 2027 (Under Review)
+  abstract: 'Preprint: How conformity pressure in multi-agent LLM audit deliberation
+    produces unanimous but incorrect verdicts.'
+  tags:
+  - Agents
+  - Multi-Agent Systems
+  - LLM Evaluation
+  featured: false
+  links:
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=Unanimous%20but%20Wrong%3A%20Conformity%20in%20Multi-Agent%20LLM%20Audit%20Deliberation
+  bibtex: "@misc{alsagheer2026,\n  title={Unanimous but Wrong: Conformity in Multi-Agent\
+    \ LLM Audit Deliberation},\n  author={Alsagheer, Dana R and Lu, Yang and Karanjai,\
+    \ Rabimba and Xu, Lei and Shi, Weidong},\n  howpublished={AAAI 2027 (Under Review)},\n\
+    \  year={2026}\n}"
+- slug: outside-option-routing-auctions
+  title: 'Designing the Outside Option: Anchors, Mixed Equilibria, and Welfare in
+    LLM Routing Auctions'
+  authors:
+  - Xinyu Hou
+  - Yang Lu
+  - Rabimba Karanjai
+  - Pei-Chi Pan
+  - Sen Lin
+  - Lei Xu
+  - Weidong Shi
+  date: '2026-10-01T00:00:00Z'
+  doi: ''
+  publishDate: '2026-10-01T00:00:00Z'
+  publication_types:
+  - '3'
+  publication: AAAI 2027 (Under Review)
+  publication_short: AAAI 2027 (Under Review)
+  abstract: 'Preprint: Mechanism design for LLM routing auctions — outside options,
+    anchors, mixed equilibria, and welfare.'
+  tags:
+  - LLM Routing
+  - Mechanism Design
+  featured: false
+  links:
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=Designing%20the%20Outside%20Option%3A%20Anchors%2C%20Mixed%20Equilibria%2C%20and%20Welfare%20in%20LLM%20Routing%20Auctions
+  bibtex: "@misc{hou2026,\n  title={Designing the Outside Option: Anchors, Mixed Equilibria,\
+    \ and Welfare in LLM Routing Auctions},\n  author={Hou, Xinyu and Lu, Yang and\
+    \ Karanjai, Rabimba and Pan, Pei-Chi and Lin, Sen and Xu, Lei and Shi, Weidong},\n\
+    \  howpublished={AAAI 2027 (Under Review)},\n  year={2026}\n}"
+- slug: motivated-cot-llm-judges
+  title: Motivated Chain-of-Thought and Reduced Scrutiny in LLM Judges
+  authors:
+  - Yang Lu
+  - Rabimba Karanjai
+  - Dana R Alsagheer
+  - Lei Xu
+  - Weidong Shi
+  date: '2026-10-01T00:00:00Z'
+  doi: ''
+  publishDate: '2026-10-01T00:00:00Z'
+  publication_types:
+  - '3'
+  publication: AAAI 2027 (Under Review)
+  publication_short: AAAI 2027 (Under Review)
+  abstract: 'Preprint: Motivated reasoning in LLM judges — how chain-of-thought can
+    reduce scrutiny and bias evaluations.'
+  tags:
+  - LLM Evaluation
+  - Reasoning
+  featured: false
+  links:
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=Motivated%20Chain-of-Thought%20and%20Reduced%20Scrutiny%20in%20LLM%20Judges
+  bibtex: "@misc{lu2026,\n  title={Motivated Chain-of-Thought and Reduced Scrutiny\
+    \ in LLM Judges},\n  author={Lu, Yang and Karanjai, Rabimba and Alsagheer, Dana\
+    \ R and Xu, Lei and Shi, Weidong},\n  howpublished={AAAI 2027 (Under Review)},\n\
+    \  year={2026}\n}"
+- slug: cojo-rag
+  title: 'CoJo-RAG: Conformalized Joint Co-Optimization of Retrieval and Fine-Tuning'
+  authors:
+  - Rabimba Karanjai
+  - Yang Lu
+  - Lei Xu
+  - Linsey Pang
+  - Richard Williamson
+  - Hemanth Hegadehalli Madhavarao
+  - Prakhar Mehrotra
+  - Weidong Shi
+  date: '2026-10-01T00:00:00Z'
+  doi: ''
+  publishDate: '2026-10-01T00:00:00Z'
+  publication_types:
+  - '3'
+  publication: AAAI 2027 (Under Review)
+  publication_short: AAAI 2027 (Under Review)
+  abstract: 'Preprint: Conformalized joint co-optimization of retrieval and fine-tuning
+    for retrieval-augmented generation.'
+  tags:
+  - RAG
+  - First Author
+  - Conformal Prediction
+  featured: false
+  links:
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=CoJo-RAG%3A%20Conformalized%20Joint%20Co-Optimization%20of%20Retrieval%20and%20Fine-Tuning
+  bibtex: "@misc{karanjai2026,\n  title={CoJo-RAG: Conformalized Joint Co-Optimization\
+    \ of Retrieval and Fine-Tuning},\n  author={Karanjai, Rabimba and Lu, Yang and\
+    \ Xu, Lei and Pang, Linsey and Williamson, Richard and Madhavarao, Hemanth Hegadehalli\
+    \ and Mehrotra, Prakhar and Shi, Weidong},\n  howpublished={AAAI 2027 (Under Review)},\n\
+    \  year={2026}\n}"
+- slug: picture-thousand-tokens
+  title: 'A Picture is Worth a Thousand Tokens: Lossless Multilingual Context Compression
+    via Pictorial Intermediate Representations'
+  authors:
+  - Rabimba Karanjai
+  - Suryabhan Singh Hada
+  - Hemanth Hegadehalli Madhavarao
+  - Libin N. George
+  - Qun Gu
+  - Wenhuan Sun
+  - Neha Monga
+  - Xiaojiao Yu
+  - Richard Williamson
+  - Prakhar Mehrotra
+  date: '2026-10-01T00:00:00Z'
+  doi: ''
+  publishDate: '2026-10-01T00:00:00Z'
+  publication_types:
+  - '3'
+  publication: AAAI 2027 (Under Review)
+  publication_short: AAAI 2027 (Under Review)
+  abstract: 'Preprint: Lossless multilingual context compression through pictorial
+    intermediate representations.'
+  tags:
+  - Context Compression
+  - Multilingual
+  - First Author
+  featured: false
+  links:
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=A%20Picture%20is%20Worth%20a%20Thousand%20Tokens%3A%20Lossless%20Multilingual%20Context%20Compression%20via%20Pictorial%20Intermediate%20Representations
+  bibtex: "@misc{karanjai2026,\n  title={A Picture is Worth a Thousand Tokens: Lossless\
+    \ Multilingual Context Compression via Pictorial Intermediate Representations},\n\
+    \  author={Karanjai, Rabimba and Hada, Suryabhan Singh and Madhavarao, Hemanth\
+    \ Hegadehalli and George, Libin N. and Gu, Qun and Sun, Wenhuan and Monga, Neha\
+    \ and Yu, Xiaojiao and Williamson, Richard and Mehrotra, Prakhar},\n  howpublished={AAAI\
+    \ 2027 (Under Review)},\n  year={2026}\n}"
 - slug: specialists-hold-routing
   title: 'Specialists Hold, Generalists Discount: Asymmetric Equilibrium in LLM Routing
     Auctions'
@@ -437,6 +597,8 @@
   links:
   - name: arXiv
     url: https://arxiv.org/pdf/2608.01665
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=Allocation%20Before%20Ranking%3A%20Decoupled%20Token%20Compression%20for%20OmniLLMs
   bibtex: "@misc{guo2026,\n  title={Allocation Before Ranking: Decoupled Token Compression\
     \ for OmniLLMs},\n  author={Guo, Zhenghui and Yang, Yilin and Man, Yuanbin and\
     \ Yin, Miao and Shi, Weidong and Karanjai, Rabimba and Gnawali, Omprakash and\
@@ -573,6 +735,8 @@
   links:
   - name: DOI
     url: https://ieeexplore.ieee.org/document/11575548
+  - name: DOI
+    url: https://doi.org/10.1109/icbc67748.2026.11575548
   bibtex: "@inproceedings{karanjai2026,\n  title={Empowering Smart Contracts with\
     \ Real-time On-Chain AI Inferences},\n  author={Karanjai, Rabimba and Lu, Yang\
     \ and Xu, Lei and Shi, Weidong (Larry)},\n  booktitle={IEEE ICBC 2026},\n  year={2026},\n\
@@ -657,6 +821,8 @@
     url: https://link.springer.com/chapter/10.1007/978-3-032-17625-7_6
   - name: arXiv
     url: https://arxiv.org/pdf/2511.10179
+  - name: DOI
+    url: https://doi.org/10.1007/978-3-032-17625-7_6
   bibtex: "@inproceedings{karanjai2026,\n  title={QuCoWE: Quantum Contrastive Word\
     \ Embeddings with Variational Circuits for Near-Term Quantum Devices},\n  author={Karanjai,\
     \ Rabimba and Madhavarao, Hemanth and Xu, Lei and Shi, Weidong},\n  booktitle={International\
@@ -704,6 +870,8 @@
   links:
   - name: arXiv
     url: https://arxiv.org/pdf/2607.14416
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=CausalGraphX%3A%20A%20Counterfactual%20Graph%20Neural%20Network%20Framework%20for%20Explainable%20Systemic%20Risk%20Assessment
   bibtex: "@inproceedings{karanjai2026,\n  title={CausalGraphX: A Counterfactual Graph\
     \ Neural Network Framework for Explainable Systemic Risk Assessment},\n  author={Karanjai,\
     \ Rabimba and Madhavarao, Hemanth Hegadehalli and Xu, Lei and Shi, Weidong},\n\
@@ -751,6 +919,210 @@
     \ Multi-round Game Theoretic Modeling of Ransomware Decisions},\n  author={Hou,\
     \ Xinyu and Lu, Yang and Karanjai, Rabimba and Xu, Lei and Shi, Weidong},\n  howpublished={arXiv\
     \ preprint arXiv:2601.06667},\n  year={2026},\n  eprint={2601.06667},\n  archivePrefix={arXiv}\n\
+    }"
+- slug: closing-cost-gap-rl
+  title: 'Closing the Cost Gap in Verifier-Guided RL: A Smart Contract Case Study'
+  authors:
+  - Rabimba Karanjai
+  - Yang Lu
+  - Lei Xu
+  - Weidong Shi
+  date: '2026-01-01T00:00:00Z'
+  doi: ''
+  publishDate: '2026-01-01T00:00:00Z'
+  publication_types:
+  - '3'
+  publication: NeurIPS 2026 (Under Review)
+  publication_short: NeurIPS 2026 (Under Review)
+  abstract: 'Preprint: Reinforcement learning structures utilizing formal verification
+    constraints as runtime guides to secure code compilation.'
+  tags:
+  - LLMs
+  - Reinforcement Learning
+  - Formal Verification
+  - First Author
+  featured: false
+  links:
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=Closing%20the%20Cost%20Gap%20in%20Verifier-Guided%20RL%3A%20A%20Smart%20Contract%20Case%20Study
+  bibtex: "@misc{karanjai2026,\n  title={Closing the Cost Gap in Verifier-Guided RL:\
+    \ A Smart Contract Case Study},\n  author={Karanjai, Rabimba and Lu, Yang and\
+    \ Xu, Lei and Shi, Weidong},\n  howpublished={NeurIPS 2026 (Under Review)},\n\
+    \  year={2026}\n}"
+- slug: rules-that-govern
+  title: 'Rules That Govern: A Per-Property Analysis of Multi-Agent LLM Deliberation'
+  authors:
+  - Yang Lu
+  - Rabimba Karanjai
+  - Dana Alsagheer
+  - Lei Xu
+  - Weidong Shi
+  date: '2026-01-01T00:00:00Z'
+  doi: ''
+  publishDate: '2026-01-01T00:00:00Z'
+  publication_types:
+  - '3'
+  publication: EMNLP 2026 (Under Review)
+  publication_short: EMNLP 2026 (Under Review)
+  abstract: 'Preprint: Detailed modeling of rules and policy properties that constrain
+    multi-agent discussion spaces.'
+  tags:
+  - Agents
+  - Multi-Agent Systems
+  - Policy
+  featured: false
+  links:
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=Rules%20That%20Govern%3A%20A%20Per-Property%20Analysis%20of%20Multi-Agent%20LLM%20Deliberation
+  bibtex: "@misc{lu2026,\n  title={Rules That Govern: A Per-Property Analysis of Multi-Agent\
+    \ LLM Deliberation},\n  author={Lu, Yang and Karanjai, Rabimba and Alsagheer,\
+    \ Dana and Xu, Lei and Shi, Weidong},\n  howpublished={EMNLP 2026 (Under Review)},\n\
+    \  year={2026}\n}"
+- slug: vision-language-models-anchor
+  title: Aligning Vision Language Models via anchor
+  authors:
+  - Yilin Yang
+  - Yuke Wang
+  - Rabimba Karanjai
+  - Weidong Shi
+  - Chengming Zhang
+  date: '2026-01-01T00:00:00Z'
+  doi: ''
+  publishDate: '2026-01-01T00:00:00Z'
+  publication_types:
+  - '3'
+  publication: NeurIPS 2026 (Under Review)
+  publication_short: NeurIPS 2026 (Under Review)
+  abstract: 'Preprint: Aligning visual tokens with semantic text anchors to enhance
+    multi-modal reasoning capabilities.'
+  tags:
+  - Computer Vision
+  - Multi-Modal
+  - AI Alignment
+  featured: false
+  links:
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=Aligning%20Vision%20Language%20Models%20via%20anchor
+  bibtex: "@misc{yang2026,\n  title={Aligning Vision Language Models via anchor},\n\
+    \  author={Yang, Yilin and Wang, Yuke and Karanjai, Rabimba and Shi, Weidong and\
+    \ Zhang, Chengming},\n  howpublished={NeurIPS 2026 (Under Review)},\n  year={2026}\n\
+    }"
+- slug: verifygen-x
+  title: 'VerifyGen-X: Secure Cross-Chain Smart Contract Generation via Scalable Reinforcement
+    Learning from Formal Verification Feedback'
+  authors:
+  - Rabimba Karanjai
+  - Lei Xu
+  - Yang Lu
+  - Weidong Shi
+  date: '2026-01-01T00:00:00Z'
+  doi: ''
+  publishDate: '2026-01-01T00:00:00Z'
+  publication_types:
+  - '3'
+  publication: NeurIPS 2026 (Under Review)
+  publication_short: NeurIPS 2026 (Under Review)
+  abstract: 'Preprint: We use formal verification proofs in RL loops to ensure generated
+    cross-chain contracts are bug-free.'
+  tags:
+  - Blockchain
+  - Generative AI
+  - Formal Verification
+  - First Author
+  featured: false
+  links:
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=VerifyGen-X%3A%20Secure%20Cross-Chain%20Smart%20Contract%20Generation%20via%20Scalable%20Reinforcement%20Learning%20from%20Formal%20Verification%20Feedback
+  bibtex: "@misc{karanjai2026,\n  title={VerifyGen-X: Secure Cross-Chain Smart Contract\
+    \ Generation via Scalable Reinforcement Learning from Formal Verification Feedback},\n\
+    \  author={Karanjai, Rabimba and Xu, Lei and Lu, Yang and Shi, Weidong},\n  howpublished={NeurIPS\
+    \ 2026 (Under Review)},\n  year={2026}\n}"
+- slug: profiler-persona
+  title: 'Profiler: Per-Question Persona Conditioning of Frozen LLMs via Retrieval
+    and Fusion of Synthesized Profiles'
+  authors:
+  - Rabimba Karanjai
+  - Yang Lu
+  - Lei Xu
+  - Weidong Shi
+  date: '2026-01-01T00:00:00Z'
+  doi: ''
+  publishDate: '2026-01-01T00:00:00Z'
+  publication_types:
+  - '3'
+  publication: EMNLP 2026 (Under Review)
+  publication_short: EMNLP 2026 (Under Review)
+  abstract: 'Preprint: A retrieval-augmented persona generation architecture that
+    conditions frozen models dynamically.'
+  tags:
+  - LLMs
+  - Persona Tuning
+  - First Author
+  featured: false
+  links:
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=Profiler%3A%20Per-Question%20Persona%20Conditioning%20of%20Frozen%20LLMs%20via%20Retrieval%20and%20Fusion%20of%20Synthesized%20Profiles
+  bibtex: "@misc{karanjai2026,\n  title={Profiler: Per-Question Persona Conditioning\
+    \ of Frozen LLMs via Retrieval and Fusion of Synthesized Profiles},\n  author={Karanjai,\
+    \ Rabimba and Lu, Yang and Xu, Lei and Shi, Weidong},\n  howpublished={EMNLP 2026\
+    \ (Under Review)},\n  year={2026}\n}"
+- slug: training-llms-decentralized
+  title: Hype or Hope? Training LLMs on Decentralized GPU Clouds
+  authors:
+  - Rabimba Karanjai
+  - Yang Lu
+  - Lei Xu
+  - Weidong Shi
+  date: '2026-01-01T00:00:00Z'
+  doi: ''
+  publishDate: '2026-01-01T00:00:00Z'
+  publication_types:
+  - '3'
+  publication: Middleware 2026 (Under Review)
+  publication_short: Middleware 2026 (Under Review)
+  abstract: 'Preprint: Benchmarking distributed deep learning pipelines across heterogeneous
+    networks, auditing latency and security overhead.'
+  tags:
+  - Decentralized Systems
+  - GPU Clouds
+  - First Author
+  featured: false
+  links:
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=Hype%20or%20Hope%3F%20Training%20LLMs%20on%20Decentralized%20GPU%20Clouds
+  bibtex: "@misc{karanjai2026,\n  title={Hype or Hope? Training LLMs on Decentralized\
+    \ GPU Clouds},\n  author={Karanjai, Rabimba and Lu, Yang and Xu, Lei and Shi,\
+    \ Weidong},\n  howpublished={Middleware 2026 (Under Review)},\n  year={2026}\n\
+    }"
+- slug: bridging-confidentiality-reliability
+  title: 'Bridging Confidentiality and Reliability: Open-Weight Agents for Legal Reasoning'
+  authors:
+  - Dana Alsagheer
+  - Yang Lu
+  - Lei Xu
+  - Weidong Shi
+  - Rabimba Karanjai
+  date: '2026-01-01T00:00:00Z'
+  doi: ''
+  publishDate: '2026-01-01T00:00:00Z'
+  publication_types:
+  - '3'
+  publication: ACM Symposium on Computer Science and Law 2026 (Under Review)
+  publication_short: ACM Symposium on Computer Science and Law 2026 (Under Review)
+  abstract: 'Preprint: Deploying open-weight local model instances to perform legal
+    brief review without leakage.'
+  tags:
+  - AI Governance
+  - Security
+  - Law
+  featured: false
+  links:
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=Bridging%20Confidentiality%20and%20Reliability%3A%20Open-Weight%20Agents%20for%20Legal%20Reasoning
+  bibtex: "@misc{alsagheer2026,\n  title={Bridging Confidentiality and Reliability:\
+    \ Open-Weight Agents for Legal Reasoning},\n  author={Alsagheer, Dana and Lu,\
+    \ Yang and Xu, Lei and Shi, Weidong and Karanjai, Rabimba},\n  howpublished={ACM\
+    \ Symposium on Computer Science and Law 2026 (Under Review)},\n  year={2026}\n\
     }"
 - slug: unlocking-onchain-intelligence
   title: 'Unlocking On-Chain Intelligence: A Practical Framework for GenAI-Powered
@@ -944,6 +1316,32 @@
     \ Rabimba and Lu, Yang and Chodavarapu, Ranjith and Xu, Lei and Shi, Weidong},\n\
     \  booktitle={KDD - Agentic & GenAI Evaluation 2025},\n  year={2025},\n  eprint={2510.12080},\n\
     \  archivePrefix={arXiv}\n}"
+- slug: teaching-ais-reason-confidentially
+  title: Teaching AIs to Reason and Code, Confidentially
+  authors:
+  - Rabimba Karanjai
+  date: '2025-07-25T00:00:00Z'
+  doi: ''
+  publishDate: '2025-07-25T00:00:00Z'
+  publication_types:
+  - '7'
+  publication: PhD Thesis, University of Houston
+  publication_short: PhD Thesis, University of Houston
+  abstract: My doctoral dissertation addresses methods and frameworks for secure and
+    private code generation and reasoning in LLMs.
+  tags:
+  - PhD Thesis
+  - AI Reasoning
+  - First Author
+  - Security
+  - Confidentiality
+  featured: false
+  links:
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=Teaching%20AIs%20to%20Reason%20and%20Code%2C%20Confidentially
+  bibtex: "@phdthesis{karanjai2025,\n  title={Teaching AIs to Reason and Code, Confidentially},\n\
+    \  author={Karanjai, Rabimba},\n  school={PhD Thesis, University of Houston},\n\
+    \  year={2025}\n}"
 - slug: general-reasoning-domain-expertise
   title: 'From General Reasoning to Domain Expertise: Uncovering the Limits of Generalization
     in Large Language Models'
@@ -1074,6 +1472,8 @@
   - Ransomware
   featured: false
   links:
+  - name: DOI
+    url: https://doi.org/10.1109/ICBC64466.2025.11114675
   - name: PDF
     url: /uploads/publications/ransomware-3-0.pdf
   bibtex: "@inproceedings{hou2025,\n  title={Ransomware 3.0: Enhancing Risk Management\
@@ -1455,6 +1855,8 @@
     url: https://link.springer.com/chapter/10.1007/978-3-031-74498-3_21
   - name: arXiv
     url: https://arxiv.org/pdf/2510.12062
+  - name: DOI
+    url: https://doi.org/10.1007/978-3-031-74498-3_21
   bibtex: "@inproceedings{chodavarapu2024,\n  title={Adding All Flavors: A Hybrid\
     \ Random Number Generator for dApps and Web3},\n  author={Chodavarapu, Ranjith\
     \ and Karanjai, Rabimba and Fan, Xinxin and Shi, Larry and Xu, Lei},\n  booktitle={International\
@@ -1550,6 +1952,34 @@
     \ Karanjai, Rabimba and Shi, Weidong and Diallo, Nour and Lu, Yang and Beydoun,\
     \ Suha and Zhang, Qiaoning},\n  booktitle={ACM CHI HEAL 2024},\n  year={2024},\n\
     \  eprint={2403.09798},\n  archivePrefix={arXiv}\n}"
+- slug: enhancing-vascular-diagnosis
+  title: Enhancing Vascular Disease Diagnosis through AI-Driven Analysis of Histopathology
+    Images
+  authors:
+  - Rabimba Karanjai
+  - Suravi Majumder
+  date: '2024-05-01T00:00:00Z'
+  doi: ''
+  publishDate: '2024-05-01T00:00:00Z'
+  publication_types:
+  - '1'
+  publication: 3rd Annual AI in Health Conference, Rice University
+  publication_short: 3rd Annual AI in Health Conference, Rice University
+  abstract: 'Workshop Paper: Deep learning classifier pipelines designed to analyze
+    histopathological tissue slides for diagnosing vascular disease.'
+  tags:
+  - AI
+  - Health
+  - Computer Vision
+  - First Author
+  featured: false
+  links:
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=Enhancing%20Vascular%20Disease%20Diagnosis%20through%20AI-Driven%20Analysis%20of%20Histopathology%20Images
+  bibtex: "@inproceedings{karanjai2024,\n  title={Enhancing Vascular Disease Diagnosis\
+    \ through AI-Driven Analysis of Histopathology Images},\n  author={Karanjai, Rabimba\
+    \ and Majumder, Suravi},\n  booktitle={3rd Annual AI in Health Conference, Rice\
+    \ University},\n  year={2024}\n}"
 - slug: trusted-infer-edge
   title: Trusted LLM Inference on the Edge with Smart Contracts
   authors:
@@ -1579,6 +2009,32 @@
   bibtex: "@inproceedings{karanjai2024,\n  title={Trusted LLM Inference on the Edge\
     \ with Smart Contracts},\n  author={Karanjai, Rabimba and Shi, Weidong},\n  booktitle={IEEE\
     \ ICBC 2024},\n  year={2024},\n  doi={10.1109/ICBC59979.2024.10634373}\n}"
+- slug: mitigating-hallucinations
+  title: Mitigating Hallucinations in AI-Driven Medical Diagnosis
+  authors:
+  - Rabimba Karanjai
+  - Suravi Majumder
+  date: '2024-05-01T00:00:00Z'
+  doi: ''
+  publishDate: '2024-05-01T00:00:00Z'
+  publication_types:
+  - '1'
+  publication: 3rd Annual AI in Health Conference, Rice University
+  publication_short: 3rd Annual AI in Health Conference, Rice University
+  abstract: 'Workshop Paper: We address medical hallucination mitigation in conversational
+    diagnostic models through structured knowledge reinforcement.'
+  tags:
+  - AI
+  - Health
+  - LLM Hallucinations
+  - First Author
+  featured: false
+  links:
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=Mitigating%20Hallucinations%20in%20AI-Driven%20Medical%20Diagnosis
+  bibtex: "@inproceedings{karanjai2024,\n  title={Mitigating Hallucinations in AI-Driven\
+    \ Medical Diagnosis},\n  author={Karanjai, Rabimba and Majumder, Suravi},\n  booktitle={3rd\
+    \ Annual AI in Health Conference, Rice University},\n  year={2024}\n}"
 - slug: solmover-feasibility-icbc
   title: 'SolMover: Feasibility of Using LLMs for Translating Smart Contracts'
   authors:
@@ -1837,7 +2293,7 @@
   - Rabimba Karanjai
   - Weidong Shi
   date: '2023-06-08T00:00:00Z'
-  doi: 10.1007/978-3-030-24299-2_11
+  doi: ''
   publishDate: '2023-06-08T00:00:00Z'
   publication_types:
   - '3'
@@ -1868,8 +2324,7 @@
   bibtex: "@misc{tran2023,\n  title={Cross Chain Bribery Contracts: Majority vs Mighty\
     \ Minority},\n  author={Tran, Quang Nhat and Chen, Lin and Xu, Lei and Lu, Yang\
     \ and Karanjai, Rabimba and Shi, Weidong},\n  howpublished={arXiv preprint arXiv:2306.07984},\n\
-    \  year={2023},\n  doi={10.1007/978-3-030-24299-2_11},\n  eprint={2306.07984},\n\
-    \  archivePrefix={arXiv}\n}"
+    \  year={2023},\n  eprint={2306.07984},\n  archivePrefix={arXiv}\n}"
 - slug: decentralize-infra-heterogeneous
   title: 'DHTee: Decentralized Infrastructure for Heterogeneous TEE'
   authors:

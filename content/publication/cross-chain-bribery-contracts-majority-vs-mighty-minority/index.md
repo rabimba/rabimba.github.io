@@ -32,6 +32,8 @@ tags:
 - Smart Contracts
 featured: false
 links:
+- name: DOI
+  url: https://doi.org/10.1007/978-3-030-24299-2_11
 - name: arXiv
   url: https://arxiv.org/pdf/2306.07984
 bibtex: "@misc{tran2023,\n  title={Cross Chain Bribery Contracts: Majority vs Mighty\
