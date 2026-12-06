@@ -33,7 +33,7 @@ abstract: 'Talk at DevFest Ranchi 2019 on DeepSpeech and the journey to less tha
 
   **Takeaway:** Open-source speech recognition can match commercial accuracy while keeping data private and on-premise.'
 date: '2019-10-04T10:00:00Z'
-date_end: '2019-06-01T11:00:00Z'
+date_end: '2019-10-04T11:00:00Z'
 all_day: false
 publishDate: '2025-01-01T00:00:00Z'
 authors:

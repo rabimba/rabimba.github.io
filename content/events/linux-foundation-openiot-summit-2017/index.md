@@ -46,7 +46,7 @@ tags:
 featured: false
 links:
 - name: Event
-  url: https://events.linuxfoundation.org/
+  url: https://web.archive.org/web/20170201000000/https://events.linuxfoundation.org/events/openiot-summit-north-america-2017
 ---
 
 

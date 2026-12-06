@@ -32,8 +32,8 @@ abstract: 'Talk at Google San Jose Meetup on building on-device generative AI in
 
 
   **Takeaway:** WebGPU enables real AI computation in the browser — you can run generative models locally without sending data to any server.'
-date: '2023-11-08T10:00:00Z'
-date_end: '2023-10-12T11:00:00Z'
+date: '2023-06-06T10:00:00Z'
+date_end: '2023-06-06T11:00:00Z'
 all_day: false
 publishDate: '2025-01-01T00:00:00Z'
 authors:

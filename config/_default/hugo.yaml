@@ -37,7 +37,9 @@ enableEmoji: true
 enableRobotsTXT: true
 footnotereturnlinkcontents: <sup>^</sup>
 ignoreFiles: [\.ipynb$, .ipynb_checkpoints$, \.Rmd$, \.Rmarkdown$, _cache$]
-disableAliases: true
+# Aliases must render as real HTML redirect pages (GitHub Pages does not
+# honor _redirects); the Netlify-only redirects output stays as well.
+disableAliases: false
 outputs:
   home: [HTML, RSS, JSON, WebAppManifest, headers, redirects, backlinks]
   section: [HTML, RSS]

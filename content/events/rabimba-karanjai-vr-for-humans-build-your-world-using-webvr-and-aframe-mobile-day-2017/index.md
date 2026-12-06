@@ -33,7 +33,7 @@ abstract: 'Talk at Mobile Day 2017 on VR for Humans using WebVR and A-Frame.
 
   **Takeaway:** VR is for humans — not just developers with expensive hardware. WebVR and A-Frame make it accessible to anyone who can build a web page.'
 date: '2017-11-15T10:00:00Z'
-date_end: '2017-06-01T11:00:00Z'
+date_end: '2017-11-15T11:00:00Z'
 all_day: false
 publishDate: '2025-01-01T00:00:00Z'
 authors:
@@ -45,6 +45,8 @@ featured: false
 links:
 - name: Video
   url: https://www.youtube.com/watch?v=piGEm4Tl17Q
+aliases:
+- /events/mexico-city-mobile-day/
 ---
 
 

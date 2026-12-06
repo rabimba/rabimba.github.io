@@ -45,7 +45,7 @@ tags:
 featured: false
 links:
 - name: Event
-  url: https://www.kcdc.info/
+  url: https://web.archive.org/web/20170601000000/http://www.kcdc.info/
 ---
 
 

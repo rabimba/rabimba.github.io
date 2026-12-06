@@ -32,8 +32,8 @@ abstract: 'Talk at DeveloperWeek Austin 2017 on mixing real and virtual in WebAR
 
 
   **Takeaway:** WebAR brings augmented reality to billions of devices through the browser, no app installation required.'
-date: '2018-02-07T10:00:00Z'
-date_end: '2018-02-07T11:00:00Z'
+date: '2017-11-07T10:00:00Z'
+date_end: '2017-11-07T11:00:00Z'
 all_day: false
 publishDate: '2025-01-01T00:00:00Z'
 authors:

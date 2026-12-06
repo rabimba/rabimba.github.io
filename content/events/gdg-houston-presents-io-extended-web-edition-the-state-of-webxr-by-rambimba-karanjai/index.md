@@ -1,5 +1,5 @@
 ---
-title: 'GDG Houston Presents: IO Extended Web Edition. The state of WebXR by Rambimba Karanjai'
+title: 'GDG Houston: I/O Extended Web Edition — The State of WebXR'
 event: GDG Houston
 location: Houston, TX
 summary: 'Talk at GDG Houston on the state of WebXR.
@@ -32,8 +32,8 @@ abstract: 'Talk at GDG Houston on the state of WebXR.
 
 
   **Takeaway:** WebXR has matured significantly — now is the time to start building immersive web experiences.'
-date: '2024-06-20T10:00:00Z'
-date_end: '2024-06-01T11:00:00Z'
+date: '2022-08-31T10:00:00Z'
+date_end: '2022-08-31T11:00:00Z'
 all_day: false
 publishDate: '2025-01-01T00:00:00Z'
 authors:

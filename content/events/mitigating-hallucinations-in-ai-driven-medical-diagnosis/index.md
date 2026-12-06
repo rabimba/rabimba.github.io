@@ -33,7 +33,7 @@ abstract: 'Talk at Rice University Seminar on mitigating hallucinations in AI-dr
 
   **Takeaway:** AI in healthcare requires extra vigilance — hallucination mitigation strategies are essential before deploying LLMs in medical diagnosis.'
 date: '2024-05-20T10:00:00Z'
-date_end: '2024-05-10T11:00:00Z'
+date_end: '2024-05-20T11:00:00Z'
 all_day: false
 publishDate: '2025-01-01T00:00:00Z'
 authors:

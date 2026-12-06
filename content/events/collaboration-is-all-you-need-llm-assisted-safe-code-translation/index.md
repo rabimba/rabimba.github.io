@@ -1,6 +1,6 @@
 ---
 title: 'Collaboration Is All You Need: LLM Assisted Safe Code Translation'
-event: Invited Presentation
+event: ACM FSE 2025
 location: Online
 summary: 'Talk presenting UniTranslator, a multi-agent framework for safe code translation.
 
@@ -32,8 +32,8 @@ abstract: 'Talk presenting UniTranslator, a multi-agent framework for safe code 
 
 
   **Takeaway:** Multi-agent collaboration with small LLMs can rival large monolithic models for code translation, especially for domain-specific and low-resource languages.'
-date: '2024-06-05T10:00:00Z'
-date_end: '2024-06-01T11:00:00Z'
+date: '2025-06-23T10:00:00Z'
+date_end: '2025-06-23T11:00:00Z'
 all_day: false
 publishDate: '2025-01-01T00:00:00Z'
 authors:

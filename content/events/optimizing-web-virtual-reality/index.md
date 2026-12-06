@@ -36,7 +36,7 @@ abstract: 'Talk on optimizing WebVR performance, from the MS thesis at Rice Univ
 
 
   **Takeaway:** WebVR can achieve near-native performance with careful optimization of the rendering pipeline, GPU offloading, and browser-level parallelism.'
-date: '2017-06-15T10:00:00Z'
+date: '2017-06-05T10:00:00Z'
 date_end: '2017-06-05T11:00:00Z'
 all_day: false
 publishDate: '2025-01-01T00:00:00Z'
@@ -48,10 +48,12 @@ tags:
 - '2017'
 featured: false
 links:
-- name: Video
-  url: https://www.youtube.com/watch?v=rlx4uwbN1pk
 - name: Event
-  url: https://web.archive.org/web/20200821045253/http://www.openvisconf.com/workshops/#webvr
+  url: https://web.archive.org/web/20170601000000/http://www.web3d2017.org/program/
+- name: M.S. Thesis
+  url: /publication/optimizing-vr-thesis/
+aliases:
+- /events/acm-siggraph-web3d/
 ---
 
 

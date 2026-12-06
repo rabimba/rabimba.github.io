@@ -33,7 +33,7 @@ abstract: 'Talk at Google Cloud Research Innovator Showcase on using TPUs as cry
 
   **Takeaway:** AI accelerators like TPUs can be repurposed for cryptographic computations, potentially accelerating privacy-preserving technologies like FHE and ZKPs.'
 date: '2024-06-10T10:00:00Z'
-date_end: '2024-06-01T11:00:00Z'
+date_end: '2024-06-10T11:00:00Z'
 all_day: false
 publishDate: '2025-01-01T00:00:00Z'
 authors:

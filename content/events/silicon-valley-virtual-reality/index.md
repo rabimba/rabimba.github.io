@@ -45,10 +45,8 @@ tags:
 - VR
 featured: false
 links:
-- name: Video
-  url: https://www.youtube.com/watch?v=piGEm4Tl17Q
 - name: Event
-  url: https://www.svvr.com/
+  url: https://web.archive.org/web/20170401000000/http://svvr.com/
 ---
 
 

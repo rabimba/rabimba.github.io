@@ -37,7 +37,7 @@ abstract: 'Talk on building applications that interact with desktop, code, and f
 
   **Takeaway:** You can build a personal AI assistant that reads your files, understands your code, and responds in your language — all while keeping data private.'
 date: '2024-06-18T10:00:00Z'
-date_end: '2024-06-01T11:00:00Z'
+date_end: '2024-06-18T11:00:00Z'
 all_day: false
 publishDate: '2025-01-01T00:00:00Z'
 authors:

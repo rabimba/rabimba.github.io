@@ -49,6 +49,8 @@ featured: false
 links:
 - name: Video
   url: https://www.youtube.com/watch?v=7in7aALVV6I
+aliases:
+- /events/building-decentralized-social-virtual-reality-using-webxr-on-your-browser/
 ---
 
 

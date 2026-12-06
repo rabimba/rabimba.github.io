@@ -1,6 +1,6 @@
 ---
 title: 'SolMover: Smart Contract Code Translation Based on Concepts'
-event: Berkeley RDI Research Meeting
+event: Berkeley RDI (UC Berkeley) Research Meeting
 location: Berkeley, CA
 summary: 'Talk at Berkeley RDI Research Meeting on SolMover for smart contract translation.
 
@@ -43,6 +43,8 @@ tags:
 - Talk
 - '2024'
 featured: false
+aliases:
+- /events/berkley-rdi-code-translation/
 ---
 
 

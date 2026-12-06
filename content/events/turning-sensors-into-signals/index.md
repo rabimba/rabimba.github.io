@@ -1,7 +1,7 @@
 ---
 title: Turning sensors into signals
-event: MIT Media Lab
-location: Cambridge, MA
+event: LibrePlanet 2017
+location: MIT, Cambridge, MA
 summary: 'Talk at MIT Media Lab on turning sensors into signals and freeing IoT from walled gardens.
 
 
@@ -19,7 +19,7 @@ summary: 'Talk at MIT Media Lab on turning sensors into signals and freeing IoT 
 
 
   **Takeaway:** You don''t need expensive IoT platforms — old smartphones and JavaScript can create privacy-aware, open IoT systems that keep data local.'
-abstract: 'Talk at MIT Media Lab on turning sensors into signals and freeing IoT from walled gardens.
+abstract: 'Talk at LibrePlanet 2017 (MIT) on freeing IoT from walled gardens with JavaScript.
 
 
   **Key points:**
@@ -36,8 +36,8 @@ abstract: 'Talk at MIT Media Lab on turning sensors into signals and freeing IoT
 
 
   **Takeaway:** You don''t need expensive IoT platforms — old smartphones and JavaScript can create privacy-aware, open IoT systems that keep data local.'
-date: '2017-10-15T10:00:00Z'
-date_end: '2017-10-10T11:00:00Z'
+date: '2017-03-25T10:00:00Z'
+date_end: '2017-03-25T11:00:00Z'
 all_day: false
 publishDate: '2025-01-01T00:00:00Z'
 authors:

@@ -1,7 +1,7 @@
 ---
 title: Data Driven Innovation
 event: Data Driven Innovation
-location: Edinburgh, UK
+location: Rome, Italy
 summary: 'Talk at the Data Driven Innovation conference in Edinburgh on AI and data-driven web applications.
 
 

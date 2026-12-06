@@ -33,7 +33,7 @@ abstract: 'Workshop at University of Missouri - Kansas City on giving web apps s
 
   **Takeaway:** MediaPipe brings production-quality ML to the browser, enabling real-time AI features without sending data to the cloud.'
 date: '2024-02-28T10:00:00Z'
-date_end: '2024-02-10T11:00:00Z'
+date_end: '2024-02-28T11:00:00Z'
 all_day: false
 publishDate: '2025-01-01T00:00:00Z'
 authors:

@@ -44,8 +44,6 @@ tags:
 - '2023'
 featured: false
 links:
-- name: Video
-  url: https://www.youtube.com/watch?v=taIchuKg8hs
 ---
 
 

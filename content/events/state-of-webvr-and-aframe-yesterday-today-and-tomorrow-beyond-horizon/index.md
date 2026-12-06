@@ -37,7 +37,7 @@ abstract: 'Talk at Open Networking Summit on the state of WebVR and A-Frame.
 
   **Takeaway:** WebVR has come a long way from experimental prototypes to a production-ready standard — the future is mixed reality on the open web.'
 date: '2017-04-20T10:00:00Z'
-date_end: '2017-04-03T11:00:00Z'
+date_end: '2017-04-20T11:00:00Z'
 all_day: false
 publishDate: '2025-01-01T00:00:00Z'
 authors:

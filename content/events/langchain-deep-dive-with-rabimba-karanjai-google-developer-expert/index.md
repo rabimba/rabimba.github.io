@@ -32,8 +32,8 @@ abstract: 'Deep dive talk on LangChain as a Google Developer Expert.
 
 
   **Takeaway:** LangChain provides the building blocks for production LLM applications — chains for pipelines, agents for autonomous reasoning, and memory for context.'
-date: '2024-06-10T10:00:00Z'
-date_end: '2024-06-01T11:00:00Z'
+date: '2023-10-03T10:00:00Z'
+date_end: '2023-10-03T11:00:00Z'
 all_day: false
 publishDate: '2025-01-01T00:00:00Z'
 authors:

@@ -33,7 +33,7 @@ abstract: 'Talk at GDG Zagreb on the state of WebXR and building with AR/VR toda
 
   **Takeaway:** AR/VR development for the web is accessible today with WebXR, enabling cross-platform immersive experiences without native SDKs.'
 date: '2024-06-06T10:00:00Z'
-date_end: '2024-06-01T11:00:00Z'
+date_end: '2024-06-06T11:00:00Z'
 all_day: false
 publishDate: '2025-01-01T00:00:00Z'
 authors:
@@ -45,6 +45,8 @@ featured: false
 links:
 - name: Video
   url: https://www.youtube.com/watch?v=h5xhnPKrrYk
+aliases:
+- /events/gdg-zagreb-online-tech-talk-1/
 ---
 
 

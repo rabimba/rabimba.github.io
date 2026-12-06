@@ -52,6 +52,8 @@ links:
   url: https://www.youtube.com/watch?v=UDiLJjNLb10
 - name: Event
   url: https://web.archive.org/web/20170205150414/https://jsfoo.talkfunnel.com/2015/
+aliases:
+- /events/rabimba-karanjai-a-self-learning-word-prediction-module-for-handling-multilingual-input/
 ---
 
 

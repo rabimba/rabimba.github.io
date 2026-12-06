@@ -33,7 +33,7 @@ abstract: 'Talk at Google I/O Extended Edmonton 2024 on creating immersive art w
 
   **Takeaway:** Generative AI and WebXR together open new creative possibilities for artists and developers in the browser.'
 date: '2024-06-15T10:00:00Z'
-date_end: '2024-06-01T11:00:00Z'
+date_end: '2024-06-15T11:00:00Z'
 all_day: false
 publishDate: '2025-01-01T00:00:00Z'
 authors:

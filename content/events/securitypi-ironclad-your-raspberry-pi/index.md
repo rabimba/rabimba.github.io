@@ -36,7 +36,7 @@ abstract: 'Talk at Linux Foundation Open IoT & ELC on hardening Raspberry Pi sec
 
 
   **Takeaway:** Protecting your IoT device protects everyone — an unsecured Raspberry Pi can become part of a botnet like the Mirai DDoS attack. The IronClad toolkit makes hardening systematic.'
-date: '2017-05-15T10:00:00Z'
+date: '2017-02-21T10:00:00Z'
 date_end: '2017-05-20T11:00:00Z'
 all_day: false
 publishDate: '2025-01-01T00:00:00Z'

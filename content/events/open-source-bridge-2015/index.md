@@ -44,8 +44,6 @@ tags:
 - '2015'
 featured: false
 links:
-- name: Video
-  url: https://www.youtube.com/watch?v=UDiLJjNLb10
 - name: Event
   url: https://web.archive.org/web/20200321013058/http://opensourcebridge.org/
 ---
