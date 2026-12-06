@@ -12,6 +12,7 @@ doi: ''
 publishDate: '2026-08-30T00:00:00Z'
 publication_types:
 - '3'
+status: preprint
 publication: arXiv preprint arXiv:2608.30041
 publication_short: arXiv:2608.30041
 abstract: 'Large language model agents place outputs from external skills into their

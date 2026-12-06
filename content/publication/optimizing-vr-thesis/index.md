@@ -7,10 +7,10 @@ doi: ''
 publishDate: '2018-05-01T00:00:00Z'
 publication_types:
 - '7'
+status: published
 publication: Masters Thesis, Rice University
 publication_short: Masters Thesis, Rice University
-abstract: My masters thesis explores optimizing resource rendering and memory models
-  for Web VR systems built on WebGL and Three.js.
+abstract: 'M.S. thesis (Rice University, 2018): performance has long been the factor slowing adoption of virtual reality, and while hardware has caught up, gains still depend on both hardware and software platforms. With mobile phones as primary media devices and WebGL enabling WebVR experiences directly in browsers, JavaScript-based immersive applications must run at near-native performance. This thesis optimizes web virtual reality through JavaScript parallelization, WebAssembly offloading, and non-blocking GPU object/texture pipelines for resource-constrained headsets.'
 tags:
 - Virtual Reality
 - Web Technologies

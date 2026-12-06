@@ -9,6 +9,7 @@ authors:
 date: '2021-06-01T00:00:00Z'
 publication_types:
 - '8'
+status: published
 publication: US Patent US11025643B2
 publication_short: US Patent US11025643B2
 abstract: Techniques for mobile multi-party digitally signed documents that allow

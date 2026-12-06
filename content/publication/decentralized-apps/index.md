@@ -14,17 +14,15 @@ publishDate: '2022-05-01T00:00:00Z'
 citations: 7
 publication_types:
 - '1'
+status: published
 publication: IEEE ICBC 2022
 publication_short: IEEE ICBC 2022
-abstract: We introduce secure frameworks for modeling decentralized application deployment
-  using smart contracts, earning the Distinguished Paper Award.
+abstract: 'Legacy modeling and orchestration tools built for centrally managed cloud ICT infrastructures are challenged by decentralized, blockchain-enabled computing environments, which must support increasingly complex Dapp use cases. Rather than building automation and modeling tools from scratch, we extend the mature TOSCA domain-specific language to support smart contract specification of decentralized computing infrastructures, where smart contracts or chain codes manage the environment. The result is blockchain-based orchestration and automation for decentralized cloud environments — a step toward full decentralization of general-purpose computing.'
 tags:
-- Distinguished
 - Blockchain
 - Smart Contracts
 - First Author
 featured: true
-distinguished: true
 links:
 - name: PDF
   url: /uploads/publications/decentralized-apps.pdf

@@ -13,19 +13,10 @@ doi: ''
 publishDate: '2026-11-19T00:00:00Z'
 publication_types:
 - '3'
-publication: arXiv preprint arXiv:2611.25895
-publication_short: arXiv preprint arXiv:2611.25895
-abstract: Diffusion language models typically use a fixed denoising schedule across
-  workloads. We show that the cheapest schedule that preserves quality depends on
-  the task, model, and sampler. We propose Task-Calibrated Denoising Allocation (TCDA),
-  a deployment rule with an explicit error guarantee. Given candidate samplers, paired
-  calibration data, a utility tolerance, and guardrails against degeneration, TCDA
-  uses simultaneous one-sided bootstrap bounds to certify which candidates meet both
-  the utility and guardrail criteria. It deploys the cheapest certified candidate
-  or falls back to the full schedule. The probability of deploying an infeasible schedule
-  is asymptotically at most alpha. Candidates include early prefix decoding, state-reusing
-  continuation, reduced time grids, and confidence-threshold decoding. Across seven
-  datasets and two model families, TCDA certifies reductions in denoiser e
+status: under-review
+publication: ICLR 2027 (Under Review)
+publication_short: ICLR 2027 (Under Review)
+abstract: 'Diffusion language models typically use a fixed denoising schedule across workloads. We show that the cheapest schedule that preserves quality depends on the task, model, and sampler. We propose Task-Calibrated Denoising Allocation (TCDA), a deployment rule with an explicit error guarantee. Given candidate samplers, paired calibration data, a utility tolerance, and guardrails against degeneration, TCDA uses simultaneous one-sided bootstrap bounds to certify which candidates meet both criteria, deploying the cheapest certified candidate or falling back to the full schedule. Across seven datasets and two model families, TCDA certifies reductions in denoiser evaluations by factors of 3.4 on XSum and 2.0 on WMT14 for ELF-B; 8.0 on WMT14 and 4.1 on GSM8K for LLaDA-8B; and 1.33 on OpenWebText for ELF-M/L. A validation protocol fixed before generation confirmed every selection on fresh seeds; across 500 calibration splits, false certification remained below 2% at a nominal 5% level.'
 tags:
 - LLMs
 - First Author

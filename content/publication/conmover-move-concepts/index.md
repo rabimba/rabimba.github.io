@@ -11,6 +11,7 @@ publishDate: '2024-12-17T00:00:00Z'
 citations: 4
 publication_types:
 - '3'
+status: preprint
 publication: arXiv preprint arXiv:2412.12513
 publication_short: arXiv
 abstract: The growing adoption of formal verification for smart contracts has spurred

@@ -13,10 +13,10 @@ publishDate: '2023-11-01T00:00:00Z'
 citations: 10
 publication_types:
 - '2'
+status: published
 publication: IEEE TNSM 2023
 publication_short: IEEE TNSM 2023
-abstract: We propose DlaC, a system that uses smart contracts to securely manage and
-  audit cloud infrastructure deployment configurations.
+abstract: 'Legacy infrastructure-as-code tools built for centrally managed clouds are challenged by decentralized, blockchain-enabled computing environments. We extend the mature TOSCA domain-specific language so that smart contracts can specify and manage decentralized computing infrastructures for Dapps, reusing existing IaC tooling to deploy and manage decentralized applications. The result is blockchain-based orchestration and automation for decentralized cloud environments — re-imagining infrastructure as code using blockchain.'
 tags:
 - Blockchain
 - Infrastructure as Code

@@ -18,8 +18,9 @@ publishDate: '2024-10-01T00:00:00Z'
 citations: 7
 publication_types:
 - '1'
-publication: MICRO 2024
-publication_short: MICRO 2024
+status: published
+publication: ACM/IEEE HASP @ IEEE/ACM MICRO 2024 (Best Paper Award)
+publication_short: HASP @ MICRO 2024
 abstract: Cryptographic schemes like Fully Homomorphic Encryption (FHE) and Zero-Knowledge
   Proofs (ZKPs), while offering powerful privacy-preserving capabilities, are often
   hindered by their computational complexity. Polynomial multiplication, a core operation
@@ -39,6 +40,7 @@ tags:
 - First Author
 - Distinguished
 featured: true
+distinguished: true
 links:
 - name: PDF
   url: /uploads/publications/cryptographic-accelerator.pdf

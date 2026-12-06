@@ -14,10 +14,10 @@ doi: ''
 publishDate: '2026-10-01T00:00:00Z'
 publication_types:
 - '3'
-publication: AAAI 2027 (Under Review)
-publication_short: AAAI 2027 (Under Review)
-abstract: 'Preprint: Mechanism design for LLM routing auctions — outside options,
-  anchors, mixed equilibria, and welfare.'
+status: under-review
+publication: Manuscript under review
+publication_short: Manuscript under review
+abstract: 'Under review: mechanism design for LLM routing auctions — how outside-option anchors shape mixed equilibria and welfare in multi-provider model routing markets.'
 tags:
 - LLM Routing
 - Mechanism Design

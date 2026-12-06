@@ -14,6 +14,7 @@ publishDate: '2025-03-01T00:00:00Z'
 citations: 10
 publication_types:
 - '1'
+status: published
 publication: ACM SAC 2025
 publication_short: ACM SAC 2025
 abstract: Logs are critical resources that record events, activities, or messages

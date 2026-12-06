@@ -19,8 +19,9 @@ doi: ''
 publishDate: '2026-10-19T00:00:00Z'
 publication_types:
 - '3'
-publication: AAAI 2027 (Under Review)
-publication_short: AAAI 2027 (Under Review)
+status: under-review
+publication: NAACL 2027 (Under Review)
+publication_short: NAACL 2027 (Under Review)
 abstract: 'Analyzing merchant transaction histories requires dynamic temporal filtering,
   entity resolution, and aggregation over irregular event streams--operations poorly
   captured by static tabular or time-series forecasting benchmarks. We introduce TxnQA,

@@ -13,6 +13,7 @@ publishDate: '2026-01-10T00:00:00Z'
 citations: 1
 publication_types:
 - '3'
+status: preprint
 publication: arXiv preprint arXiv:2601.06667
 publication_short: arXiv
 abstract: Ransomware is still one of the most serious cybersecurity threats. Victims

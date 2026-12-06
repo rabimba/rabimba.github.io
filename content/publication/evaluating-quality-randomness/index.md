@@ -12,6 +12,7 @@ doi: ''
 publishDate: '2025-08-01T00:00:00Z'
 publication_types:
 - '1'
+status: published
 publication: KDD - Agentic & GenAI Evaluation 2025
 publication_short: KDD - Agentic & GenAI Evaluation 2025
 abstract: The rapid advancement of large language model (LLM) technology has led to

@@ -14,6 +14,7 @@ doi: ''
 publishDate: '2026-09-27T00:00:00Z'
 publication_types:
 - '1'
+status: accepted
 publication: The Fortieth Annual Conference on Neural Information Processing Systems
   (NeurIPS 2026)
 publication_short: NeurIPS 2026
@@ -43,7 +44,6 @@ tags:
 - LLMs
 - Game Theory
 - Routing
-- Distinguished
 featured: true
 links:
 - name: OpenReview

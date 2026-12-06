@@ -10,6 +10,7 @@ publishDate: '2026-04-23T00:00:00Z'
 doi: ''
 publication_types:
 - '3'
+status: preprint
 publication: arXiv preprint arXiv:2604.22026
 publication_short: arXiv:2604.22026
 abstract: AI research pipelines can now generate academic work that may satisfy existing

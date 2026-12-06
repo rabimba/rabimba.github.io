@@ -11,6 +11,7 @@ publishDate: '2025-02-24T00:00:00Z'
 citations: 3
 publication_types:
 - '3'
+status: preprint
 publication: arXiv preprint arXiv:2502.17604
 publication_short: arXiv
 abstract: In this era, significant transformations in industries and tool utilization

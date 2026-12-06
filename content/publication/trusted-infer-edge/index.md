@@ -9,10 +9,10 @@ publishDate: '2024-05-01T00:00:00Z'
 citations: 15
 publication_types:
 - '1'
+status: published
 publication: IEEE ICBC 2024
 publication_short: IEEE ICBC 2024
-abstract: We propose a trust framework using smart contracts to audit and verify edge-computed
-  LLM inference outputs.
+abstract: 'As MLOps matures and the need for secure on-chain computation grows, we introduce a framework that integrates blockchain technology — particularly the Cosmos SDK — to facilitate distributed AI inferences on edge devices. Built on WebAssembly, the system enables interchain communication and deployment of WASM modules executing AI inferences across multiple blockchain nodes. We critically assess its safety, scalability, and model security, with a focus on portability and engine/model-agnostic deployment on edge devices.'
 tags:
 - LLMs
 - Smart Contracts

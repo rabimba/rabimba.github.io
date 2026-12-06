@@ -16,20 +16,23 @@
   publishDate: '2026-11-20T00:00:00Z'
   publication_types:
   - '3'
+  status: preprint
   publication: arXiv
   publication_short: arXiv
-  abstract: Chain-of-thought prompting significantly improves the reasoning capabilities
+  abstract: 'Chain-of-thought prompting significantly improves the reasoning capabilities
     of large language models (LLMs) but incurs high inference costs due to lengthy
     autoregressive decoding. While previous efficiency approaches reduce costs by
     discarding tokens or utilizing continuous latent representations, these lossy
-    methods fundamentally sacrifice interpretability and auditability. In this work,
-    we introduce a novel compression framework for intermediate reasoning. We apply
-    Byte-Pair Encoding (BPE) to reasoning corpora to learn a compressed vocabulary
-    of Private Use Area (PUA) tokens, each representing frequent semantic spans. After
-    expanding the LLM's vocabulary, we fine-tune the model via strictly 1:1, our method
-    is lossless. We evaluate our approach on Llama-3.1-8B, Qwen2.5-14B, and Qwen2.5-32B
-    across four diverse benchmarks. Our method reduces total generated tokens by 14.7%
-    on average wit
+    methods fundamentally sacrifice interpretability and auditability. We introduce
+    a compression framework for intermediate reasoning: we apply Byte-Pair Encoding
+    (BPE) to reasoning corpora to learn a compressed vocabulary of Private Use Area
+    (PUA) tokens, each representing frequent semantic spans, and expand the LLM''s
+    vocabulary accordingly; our method is lossless. Evaluated on Llama-3.1-8B, Qwen2.5-14B,
+    and Qwen2.5-32B across four benchmarks, our method reduces total generated tokens
+    by 14.7% on average with reasoning trace lengths dropping by up to 27.1%, at a
+    negligible average accuracy cost of 1.6 points. The approach is orthogonal to
+    existing lossy methods, allowing practitioners to stack lossless and lossy compression
+    while fully preserving the transparency of LLM reasoning.'
   tags:
   - First Author
   featured: false
@@ -60,20 +63,22 @@
   publishDate: '2026-11-19T00:00:00Z'
   publication_types:
   - '3'
-  publication: arXiv preprint arXiv:2611.25895
-  publication_short: arXiv preprint arXiv:2611.25895
+  status: under-review
+  publication: ICLR 2027 (Under Review)
+  publication_short: ICLR 2027 (Under Review)
   abstract: Diffusion language models typically use a fixed denoising schedule across
     workloads. We show that the cheapest schedule that preserves quality depends on
     the task, model, and sampler. We propose Task-Calibrated Denoising Allocation
     (TCDA), a deployment rule with an explicit error guarantee. Given candidate samplers,
     paired calibration data, a utility tolerance, and guardrails against degeneration,
     TCDA uses simultaneous one-sided bootstrap bounds to certify which candidates
-    meet both the utility and guardrail criteria. It deploys the cheapest certified
-    candidate or falls back to the full schedule. The probability of deploying an
-    infeasible schedule is asymptotically at most alpha. Candidates include early
-    prefix decoding, state-reusing continuation, reduced time grids, and confidence-threshold
-    decoding. Across seven datasets and two model families, TCDA certifies reductions
-    in denoiser e
+    meet both criteria, deploying the cheapest certified candidate or falling back
+    to the full schedule. Across seven datasets and two model families, TCDA certifies
+    reductions in denoiser evaluations by factors of 3.4 on XSum and 2.0 on WMT14
+    for ELF-B; 8.0 on WMT14 and 4.1 on GSM8K for LLaDA-8B; and 1.33 on OpenWebText
+    for ELF-M/L. A validation protocol fixed before generation confirmed every selection
+    on fresh seeds; across 500 calibration splits, false certification remained below
+    2% at a nominal 5% level.
   tags:
   - LLMs
   - First Author
@@ -110,8 +115,9 @@
   publishDate: '2026-10-19T00:00:00Z'
   publication_types:
   - '3'
-  publication: AAAI 2027 (Under Review)
-  publication_short: AAAI 2027 (Under Review)
+  status: under-review
+  publication: NAACL 2027 (Under Review)
+  publication_short: NAACL 2027 (Under Review)
   abstract: 'Analyzing merchant transaction histories requires dynamic temporal filtering,
     entity resolution, and aggregation over irregular event streams--operations poorly
     captured by static tabular or time-series forecasting benchmarks. We introduce
@@ -147,8 +153,9 @@
     \ and Williamson, Richard and Pang, Linsey and Mehrotra, Prakhar},\n  howpublished={AAAI\
     \ 2027 (Under Review)},\n  year={2026},\n  eprint={2610.27256},\n  archivePrefix={arXiv}\n\
     }"
-- slug: cm-dpo-planning
-  title: 'CM-DPO: Constraint-Margin Direct Preference Optimization for LLM Planning'
+- slug: synplan-r
+  title: 'SynPlan-R: Verifier-Grounded Preference Learning for Constraint-Satisfying
+    Planning'
   authors:
   - Rabimba Karanjai
   - Qun Gu
@@ -166,8 +173,11 @@
   publishDate: '2026-10-06T00:00:00Z'
   publication_types:
   - '3'
-  publication: NeurIPS 2026 (Under Review)
-  publication_short: NeurIPS 2026 (Under Review)
+  status: under-review
+  publication: NAACL 2027 (Under Review)
+  publication_short: NAACL 2027 (Under Review)
+  aliases:
+  - /publication/cm-dpo-planning/
   abstract: 'Direct Preference Optimization (DPO) treats all constraint violations
     equally: a $1 budget overshoot and a $1,000 overshoot induce the same training
     signal. It is also susceptible to length and style bias when preference pairs
@@ -193,11 +203,11 @@
     url: https://arxiv.org/pdf/2610.09219
   - name: Scholar
     url: https://scholar.google.com/scholar?q=CM-DPO%3A%20Constraint-Margin%20Direct%20Preference%20Optimization%20for%20LLM%20Planning
-  bibtex: "@misc{karanjai2026,\n  title={CM-DPO: Constraint-Margin Direct Preference\
-    \ Optimization for LLM Planning},\n  author={Karanjai, Rabimba and Gu, Qun and\
-    \ Madhavarao, Hemanth Hegadehalli and Sun, Wenhuan and Yu, Xiaojiao and Hada,\
+  bibtex: "@misc{karanjai2026,\n  title={SynPlan-R: Verifier-Grounded Preference Learning\
+    \ for Constraint-Satisfying Planning},\n  author={Karanjai, Rabimba and Gu, Qun\
+    \ and Madhavarao, Hemanth Hegadehalli and Sun, Wenhuan and Yu, Xiaojiao and Hada,\
     \ Suryabhan Singh and George, Libin N. and Kona, Uma and Williamson, Richard and\
-    \ Pang, Linsey and Mehrotra, Prakhar},\n  howpublished={NeurIPS 2026 (Under Review)},\n\
+    \ Pang, Linsey and Mehrotra, Prakhar},\n  howpublished={NAACL 2027 (Under Review)},\n\
     \  year={2026},\n  eprint={2610.09219},\n  archivePrefix={arXiv}\n}"
 - slug: unanimous-but-wrong-conformity
   title: 'Unanimous but Wrong: Conformity in Multi-Agent LLM Audit Deliberation'
@@ -212,10 +222,11 @@
   publishDate: '2026-10-01T00:00:00Z'
   publication_types:
   - '3'
-  publication: AAAI 2027 (Under Review)
-  publication_short: AAAI 2027 (Under Review)
-  abstract: 'Preprint: How conformity pressure in multi-agent LLM audit deliberation
-    produces unanimous but incorrect verdicts.'
+  status: under-review
+  publication: Manuscript under review
+  publication_short: Manuscript under review
+  abstract: 'Under review: how conformity pressure in multi-agent LLM audit deliberation
+    can produce unanimous but wrong verdicts, and what breaks it.'
   tags:
   - Agents
   - Multi-Agent Systems
@@ -244,10 +255,11 @@
   publishDate: '2026-10-01T00:00:00Z'
   publication_types:
   - '3'
-  publication: AAAI 2027 (Under Review)
-  publication_short: AAAI 2027 (Under Review)
-  abstract: 'Preprint: Mechanism design for LLM routing auctions — outside options,
-    anchors, mixed equilibria, and welfare.'
+  status: under-review
+  publication: Manuscript under review
+  publication_short: Manuscript under review
+  abstract: 'Under review: mechanism design for LLM routing auctions — how outside-option
+    anchors shape mixed equilibria and welfare in multi-provider model routing markets.'
   tags:
   - LLM Routing
   - Mechanism Design
@@ -272,10 +284,12 @@
   publishDate: '2026-10-01T00:00:00Z'
   publication_types:
   - '3'
-  publication: AAAI 2027 (Under Review)
-  publication_short: AAAI 2027 (Under Review)
-  abstract: 'Preprint: Motivated reasoning in LLM judges — how chain-of-thought can
-    reduce scrutiny and bias evaluations.'
+  status: under-review
+  publication: Manuscript under review
+  publication_short: Manuscript under review
+  abstract: 'Under review: an analysis of motivated reasoning in LLM judges — how
+    chain-of-thought can reduce scrutiny of favored answers and distort evaluation
+    outcomes.'
   tags:
   - LLM Evaluation
   - Reasoning
@@ -287,76 +301,6 @@
     \ in LLM Judges},\n  author={Lu, Yang and Karanjai, Rabimba and Alsagheer, Dana\
     \ R and Xu, Lei and Shi, Weidong},\n  howpublished={AAAI 2027 (Under Review)},\n\
     \  year={2026}\n}"
-- slug: cojo-rag
-  title: 'CoJo-RAG: Conformalized Joint Co-Optimization of Retrieval and Fine-Tuning'
-  authors:
-  - Rabimba Karanjai
-  - Yang Lu
-  - Lei Xu
-  - Linsey Pang
-  - Richard Williamson
-  - Hemanth Hegadehalli Madhavarao
-  - Prakhar Mehrotra
-  - Weidong Shi
-  date: '2026-10-01T00:00:00Z'
-  doi: ''
-  publishDate: '2026-10-01T00:00:00Z'
-  publication_types:
-  - '3'
-  publication: AAAI 2027 (Under Review)
-  publication_short: AAAI 2027 (Under Review)
-  abstract: 'Preprint: Conformalized joint co-optimization of retrieval and fine-tuning
-    for retrieval-augmented generation.'
-  tags:
-  - RAG
-  - First Author
-  - Conformal Prediction
-  featured: false
-  links:
-  - name: Scholar
-    url: https://scholar.google.com/scholar?q=CoJo-RAG%3A%20Conformalized%20Joint%20Co-Optimization%20of%20Retrieval%20and%20Fine-Tuning
-  bibtex: "@misc{karanjai2026,\n  title={CoJo-RAG: Conformalized Joint Co-Optimization\
-    \ of Retrieval and Fine-Tuning},\n  author={Karanjai, Rabimba and Lu, Yang and\
-    \ Xu, Lei and Pang, Linsey and Williamson, Richard and Madhavarao, Hemanth Hegadehalli\
-    \ and Mehrotra, Prakhar and Shi, Weidong},\n  howpublished={AAAI 2027 (Under Review)},\n\
-    \  year={2026}\n}"
-- slug: picture-thousand-tokens
-  title: 'A Picture is Worth a Thousand Tokens: Lossless Multilingual Context Compression
-    via Pictorial Intermediate Representations'
-  authors:
-  - Rabimba Karanjai
-  - Suryabhan Singh Hada
-  - Hemanth Hegadehalli Madhavarao
-  - Libin N. George
-  - Qun Gu
-  - Wenhuan Sun
-  - Neha Monga
-  - Xiaojiao Yu
-  - Richard Williamson
-  - Prakhar Mehrotra
-  date: '2026-10-01T00:00:00Z'
-  doi: ''
-  publishDate: '2026-10-01T00:00:00Z'
-  publication_types:
-  - '3'
-  publication: AAAI 2027 (Under Review)
-  publication_short: AAAI 2027 (Under Review)
-  abstract: 'Preprint: Lossless multilingual context compression through pictorial
-    intermediate representations.'
-  tags:
-  - Context Compression
-  - Multilingual
-  - First Author
-  featured: false
-  links:
-  - name: Scholar
-    url: https://scholar.google.com/scholar?q=A%20Picture%20is%20Worth%20a%20Thousand%20Tokens%3A%20Lossless%20Multilingual%20Context%20Compression%20via%20Pictorial%20Intermediate%20Representations
-  bibtex: "@misc{karanjai2026,\n  title={A Picture is Worth a Thousand Tokens: Lossless\
-    \ Multilingual Context Compression via Pictorial Intermediate Representations},\n\
-    \  author={Karanjai, Rabimba and Hada, Suryabhan Singh and Madhavarao, Hemanth\
-    \ Hegadehalli and George, Libin N. and Gu, Qun and Sun, Wenhuan and Monga, Neha\
-    \ and Yu, Xiaojiao and Williamson, Richard and Mehrotra, Prakhar},\n  howpublished={AAAI\
-    \ 2027 (Under Review)},\n  year={2026}\n}"
 - slug: specialists-hold-routing
   title: 'Specialists Hold, Generalists Discount: Asymmetric Equilibrium in LLM Routing
     Auctions'
@@ -373,6 +317,7 @@
   publishDate: '2026-09-27T00:00:00Z'
   publication_types:
   - '1'
+  status: accepted
   publication: The Fortieth Annual Conference on Neural Information Processing Systems
     (NeurIPS 2026)
   publication_short: NeurIPS 2026
@@ -403,7 +348,6 @@
   - LLMs
   - Game Theory
   - Routing
-  - Distinguished
   featured: true
   links:
   - name: OpenReview
@@ -429,6 +373,7 @@
   publishDate: '2026-08-30T00:00:00Z'
   publication_types:
   - '3'
+  status: preprint
   publication: arXiv preprint arXiv:2608.30041
   publication_short: arXiv:2608.30041
   abstract: 'Large language model agents place outputs from external skills into their
@@ -479,6 +424,7 @@
   publishDate: '2026-08-18T00:00:00Z'
   publication_types:
   - '1'
+  status: accepted
   publication: BRAINS 2026 (To appear)
   publication_short: BRAINS 2026
   abstract: 'AI agents increasingly act rather than merely read: across the Model
@@ -518,7 +464,7 @@
   - Rabimba Karanjai
   - Yang Lu
   - Richard Williamson
-  - Hemanth Hm
+  - Hemanth Hegadehalli Madhavarao
   - Prakhar Mehrotra
   - Lei Xu
   - Weidong Shi
@@ -527,6 +473,7 @@
   publishDate: '2026-08-18T00:00:00Z'
   publication_types:
   - '1'
+  status: accepted
   publication: BRAINS 2026 (To appear)
   publication_short: BRAINS 2026
   abstract: Autonomous AI agents are emerging as interfaces for decentralized finance
@@ -556,9 +503,9 @@
     url: https://arxiv.org/pdf/2608.17220
   bibtex: "@inproceedings{karanjai2026,\n  title={PACE: Policy-Attested Contract Execution\
     \ for Safe AI Agents in Decentralized Finance},\n  author={Karanjai, Rabimba and\
-    \ Lu, Yang and Williamson, Richard and Hm, Hemanth and Mehrotra, Prakhar and Xu,\
-    \ Lei and Shi, Weidong},\n  booktitle={BRAINS 2026 (To appear)},\n  year={2026},\n\
-    \  eprint={2608.17220},\n  archivePrefix={arXiv}\n}"
+    \ Lu, Yang and Williamson, Richard and Madhavarao, Hemanth Hegadehalli and Mehrotra,\
+    \ Prakhar and Xu, Lei and Shi, Weidong},\n  booktitle={BRAINS 2026 (To appear)},\n\
+    \  year={2026},\n  eprint={2608.17220},\n  archivePrefix={arXiv}\n}"
 - slug: allocation-before-ranking
   title: 'Allocation Before Ranking: Decoupled Token Compression for OmniLLMs'
   authors:
@@ -575,8 +522,9 @@
   publishDate: '2026-08-03T00:00:00Z'
   publication_types:
   - '3'
-  publication: NeurIPS 2026 (Under Review)
-  publication_short: NeurIPS 2026 (Under Review)
+  status: under-review
+  publication: Manuscript under review
+  publication_short: Under review
   abstract: 'Token compression in OmniLLMs is typically posed as a single saliency-ranking
     problem: score each multimodal token, keep the top-K. We argue this abstraction
     is mis-specified. The same attention score simultaneously decides two things:
@@ -619,6 +567,7 @@
   citations: 1
   publication_types:
   - '1'
+  status: published
   publication: 35th USENIX Security Symposium (USENIX Security 2026)
   publication_short: USENIX Security 2026
   abstract: 'Large Language Models are increasingly deployed in Security Operations
@@ -641,7 +590,6 @@
   - LLMs
   - Network Security
   - First Author
-  - Distinguished
   featured: true
   links:
   - name: Video
@@ -679,11 +627,13 @@
   publishDate: '2026-07-08T00:00:00Z'
   publication_types:
   - '1'
+  status: published
   publication: ICEDEG 2026
   publication_short: ICEDEG 2026
-  abstract: Introduces I-BRIDGE, an access-adjusted benchmarking framework for evaluating
-    synthetic AI-assisted immigration decision systems to advance equity, transparency,
-    and inclusive e-governance.
+  abstract: We introduce I-BRIDGE, an access-adjusted benchmarking framework for evaluating
+    synthetic AI-assisted immigration decision systems. I-BRIDGE measures not only
+    decision quality but also how system access and assistance are distributed across
+    applicant populations, advancing equity, transparency, and inclusive e-governance.
   tags:
   - Benchmark
   - eDemocracy
@@ -711,6 +661,7 @@
   publishDate: '2026-05-01T00:00:00Z'
   publication_types:
   - '1'
+  status: published
   publication: IEEE ICBC 2026
   publication_short: IEEE ICBC 2026
   abstract: In this era, significant transformations in industries and tool utilization
@@ -734,8 +685,6 @@
   featured: false
   links:
   - name: DOI
-    url: https://ieeexplore.ieee.org/document/11575548
-  - name: DOI
     url: https://doi.org/10.1109/icbc67748.2026.11575548
   bibtex: "@inproceedings{karanjai2026,\n  title={Empowering Smart Contracts with\
     \ Real-time On-Chain AI Inferences},\n  author={Karanjai, Rabimba and Lu, Yang\
@@ -753,6 +702,7 @@
   doi: ''
   publication_types:
   - '3'
+  status: preprint
   publication: arXiv preprint arXiv:2604.22026
   publication_short: arXiv:2604.22026
   abstract: AI research pipelines can now generate academic work that may satisfy
@@ -785,7 +735,7 @@
     Near-Term Quantum Devices'
   authors:
   - Rabimba Karanjai
-  - Hemanth Madhavarao
+  - Hemanth Hegadehalli Madhavarao
   - Lei Xu
   - Weidong Shi
   date: '2026-02-01T00:00:00Z'
@@ -794,20 +744,20 @@
   citations: 1
   publication_types:
   - '1'
+  status: published
   publication: International Workshop on Quantum Computing and Artificial Intelligence
   publication_short: QC+AI 2026
-  abstract: We present QuCoWE a framework that learns quantumnative word embeddings
-    by training shallow hardwareefficient parameterized quantum circuits PQCs with
-    a contrastive skipgram objective Words are encoded by datareuploading circuits
-    with controlled ring entanglement similarity is computed via quantum state fidelity
-    and passed through a logitfidelity head that aligns scores with the shiftedPMI
-    scale of SGNSNoiseContrastive Estimation To maintain trainability we introduce
-    an entanglementbudget regularizer based on singlequbit purity that mitigates barren
-    plateaus On Text8 and WikiText2 QuCoWE attains competitive intrinsic WordSim353
-    SimLex999 and extrinsic SST2 TREC6 performance versus 50100d classical baselines
-    while using fewer learned parameters per token All experiments are run in classical
-    simulation we analyze depolarizingreadout noise and include errormitigation hooks
-    zeronoise extrapolation randomized compiling to facilitate hardware deployment
+  abstract: We present QuCoWE, a framework that learns quantum-native word embeddings
+    by training parameterized quantum circuits (PQCs) with a contrastive skip-gram
+    objective. Words are mapped to shallow, hardware-efficient circuits with data
+    re-uploading and controlled ring entanglement; similarity is computed via quantum
+    state overlap (fidelity) and passed through a logit-fidelity scoring head that
+    recovers the shifted PMI semantics of SGNS/Noise-Contrastive Estimation. We introduce
+    an entanglement-budget regularizer based on single-qubit purities to keep circuits
+    trainable (mitigating barren plateaus), with a noise analysis for depolarizing
+    and readout errors. On Text8/WikiText-2 pretraining, QuCoWE reaches competitive
+    intrinsic (WordSim-353, SimLex-999) and extrinsic (SST-2, TREC-6) performance
+    versus classical baselines while using fewer learned parameters per token.
   tags:
   - Quantum Computing
   - NLP
@@ -817,18 +767,16 @@
   links:
   - name: PDF
     url: /uploads/publications/qucowe.pdf
-  - name: DOI
-    url: https://link.springer.com/chapter/10.1007/978-3-032-17625-7_6
   - name: arXiv
     url: https://arxiv.org/pdf/2511.10179
   - name: DOI
     url: https://doi.org/10.1007/978-3-032-17625-7_6
   bibtex: "@inproceedings{karanjai2026,\n  title={QuCoWE: Quantum Contrastive Word\
     \ Embeddings with Variational Circuits for Near-Term Quantum Devices},\n  author={Karanjai,\
-    \ Rabimba and Madhavarao, Hemanth and Xu, Lei and Shi, Weidong},\n  booktitle={International\
-    \ Workshop on Quantum Computing and Artificial Intelligence},\n  year={2026},\n\
-    \  doi={10.1007/978-3-032-17625-7_6},\n  eprint={2511.10179},\n  archivePrefix={arXiv}\n\
-    }"
+    \ Rabimba and Madhavarao, Hemanth Hegadehalli and Xu, Lei and Shi, Weidong},\n\
+    \  booktitle={International Workshop on Quantum Computing and Artificial Intelligence},\n\
+    \  year={2026},\n  doi={10.1007/978-3-032-17625-7_6},\n  eprint={2511.10179},\n\
+    \  archivePrefix={arXiv}\n}"
 - slug: causalgraphx
   title: 'CausalGraphX: A Counterfactual Graph Neural Network Framework for Explainable
     Systemic Risk Assessment'
@@ -842,6 +790,7 @@
   publishDate: '2026-02-01T00:00:00Z'
   publication_types:
   - '1'
+  status: published
   publication: AAAI 2026 (AI4Finance)
   publication_short: AAAI 2026 (AI4Finance)
   abstract: The interconnected nature of global financial systems makes them vulnerable
@@ -892,6 +841,7 @@
   citations: 1
   publication_types:
   - '3'
+  status: preprint
   publication: arXiv preprint arXiv:2601.06667
   publication_short: arXiv
   abstract: Ransomware is still one of the most serious cybersecurity threats. Victims
@@ -920,35 +870,6 @@
     \ Xinyu and Lu, Yang and Karanjai, Rabimba and Xu, Lei and Shi, Weidong},\n  howpublished={arXiv\
     \ preprint arXiv:2601.06667},\n  year={2026},\n  eprint={2601.06667},\n  archivePrefix={arXiv}\n\
     }"
-- slug: closing-cost-gap-rl
-  title: 'Closing the Cost Gap in Verifier-Guided RL: A Smart Contract Case Study'
-  authors:
-  - Rabimba Karanjai
-  - Yang Lu
-  - Lei Xu
-  - Weidong Shi
-  date: '2026-01-01T00:00:00Z'
-  doi: ''
-  publishDate: '2026-01-01T00:00:00Z'
-  publication_types:
-  - '3'
-  publication: NeurIPS 2026 (Under Review)
-  publication_short: NeurIPS 2026 (Under Review)
-  abstract: 'Preprint: Reinforcement learning structures utilizing formal verification
-    constraints as runtime guides to secure code compilation.'
-  tags:
-  - LLMs
-  - Reinforcement Learning
-  - Formal Verification
-  - First Author
-  featured: false
-  links:
-  - name: Scholar
-    url: https://scholar.google.com/scholar?q=Closing%20the%20Cost%20Gap%20in%20Verifier-Guided%20RL%3A%20A%20Smart%20Contract%20Case%20Study
-  bibtex: "@misc{karanjai2026,\n  title={Closing the Cost Gap in Verifier-Guided RL:\
-    \ A Smart Contract Case Study},\n  author={Karanjai, Rabimba and Lu, Yang and\
-    \ Xu, Lei and Shi, Weidong},\n  howpublished={NeurIPS 2026 (Under Review)},\n\
-    \  year={2026}\n}"
 - slug: rules-that-govern
   title: 'Rules That Govern: A Per-Property Analysis of Multi-Agent LLM Deliberation'
   authors:
@@ -962,10 +883,11 @@
   publishDate: '2026-01-01T00:00:00Z'
   publication_types:
   - '3'
-  publication: EMNLP 2026 (Under Review)
-  publication_short: EMNLP 2026 (Under Review)
-  abstract: 'Preprint: Detailed modeling of rules and policy properties that constrain
-    multi-agent discussion spaces.'
+  status: under-review
+  publication: Manuscript under review
+  publication_short: Manuscript under review
+  abstract: 'Under review: a per-property analysis of the rules and policy properties
+    that govern multi-agent LLM deliberation quality.'
   tags:
   - Agents
   - Multi-Agent Systems
@@ -978,68 +900,9 @@
     \ LLM Deliberation},\n  author={Lu, Yang and Karanjai, Rabimba and Alsagheer,\
     \ Dana and Xu, Lei and Shi, Weidong},\n  howpublished={EMNLP 2026 (Under Review)},\n\
     \  year={2026}\n}"
-- slug: vision-language-models-anchor
-  title: Aligning Vision Language Models via anchor
-  authors:
-  - Yilin Yang
-  - Yuke Wang
-  - Rabimba Karanjai
-  - Weidong Shi
-  - Chengming Zhang
-  date: '2026-01-01T00:00:00Z'
-  doi: ''
-  publishDate: '2026-01-01T00:00:00Z'
-  publication_types:
-  - '3'
-  publication: NeurIPS 2026 (Under Review)
-  publication_short: NeurIPS 2026 (Under Review)
-  abstract: 'Preprint: Aligning visual tokens with semantic text anchors to enhance
-    multi-modal reasoning capabilities.'
-  tags:
-  - Computer Vision
-  - Multi-Modal
-  - AI Alignment
-  featured: false
-  links:
-  - name: Scholar
-    url: https://scholar.google.com/scholar?q=Aligning%20Vision%20Language%20Models%20via%20anchor
-  bibtex: "@misc{yang2026,\n  title={Aligning Vision Language Models via anchor},\n\
-    \  author={Yang, Yilin and Wang, Yuke and Karanjai, Rabimba and Shi, Weidong and\
-    \ Zhang, Chengming},\n  howpublished={NeurIPS 2026 (Under Review)},\n  year={2026}\n\
-    }"
-- slug: verifygen-x
-  title: 'VerifyGen-X: Secure Cross-Chain Smart Contract Generation via Scalable Reinforcement
-    Learning from Formal Verification Feedback'
-  authors:
-  - Rabimba Karanjai
-  - Lei Xu
-  - Yang Lu
-  - Weidong Shi
-  date: '2026-01-01T00:00:00Z'
-  doi: ''
-  publishDate: '2026-01-01T00:00:00Z'
-  publication_types:
-  - '3'
-  publication: NeurIPS 2026 (Under Review)
-  publication_short: NeurIPS 2026 (Under Review)
-  abstract: 'Preprint: We use formal verification proofs in RL loops to ensure generated
-    cross-chain contracts are bug-free.'
-  tags:
-  - Blockchain
-  - Generative AI
-  - Formal Verification
-  - First Author
-  featured: false
-  links:
-  - name: Scholar
-    url: https://scholar.google.com/scholar?q=VerifyGen-X%3A%20Secure%20Cross-Chain%20Smart%20Contract%20Generation%20via%20Scalable%20Reinforcement%20Learning%20from%20Formal%20Verification%20Feedback
-  bibtex: "@misc{karanjai2026,\n  title={VerifyGen-X: Secure Cross-Chain Smart Contract\
-    \ Generation via Scalable Reinforcement Learning from Formal Verification Feedback},\n\
-    \  author={Karanjai, Rabimba and Xu, Lei and Lu, Yang and Shi, Weidong},\n  howpublished={NeurIPS\
-    \ 2026 (Under Review)},\n  year={2026}\n}"
-- slug: profiler-persona
-  title: 'Profiler: Per-Question Persona Conditioning of Frozen LLMs via Retrieval
-    and Fusion of Synthesized Profiles'
+- slug: routing-between-learned-reward-verifier
+  title: 'Routing Between a Learned Reward and a Formal Verifier: Single-Pass Smart
+    Contract Generation in Three Languages'
   authors:
   - Rabimba Karanjai
   - Yang Lu
@@ -1050,50 +913,29 @@
   publishDate: '2026-01-01T00:00:00Z'
   publication_types:
   - '3'
-  publication: EMNLP 2026 (Under Review)
-  publication_short: EMNLP 2026 (Under Review)
-  abstract: 'Preprint: A retrieval-augmented persona generation architecture that
-    conditions frozen models dynamically.'
+  status: under-review
+  publication: NAACL 2027 (Under Review)
+  publication_short: NAACL 2027 (Under Review)
+  abstract: 'Under review: a routing framework that arbitrates between a learned reward
+    model and a formal verifier to produce single-pass, constraint-satisfying smart
+    contract generation across Solidity, Move, and Rust, avoiding the cost of multi-round
+    verifier-guided reinforcement learning.'
   tags:
   - LLMs
-  - Persona Tuning
+  - Reinforcement Learning
+  - Formal Verification
+  - Smart Contracts
   - First Author
   featured: false
   links:
   - name: Scholar
-    url: https://scholar.google.com/scholar?q=Profiler%3A%20Per-Question%20Persona%20Conditioning%20of%20Frozen%20LLMs%20via%20Retrieval%20and%20Fusion%20of%20Synthesized%20Profiles
-  bibtex: "@misc{karanjai2026,\n  title={Profiler: Per-Question Persona Conditioning\
-    \ of Frozen LLMs via Retrieval and Fusion of Synthesized Profiles},\n  author={Karanjai,\
-    \ Rabimba and Lu, Yang and Xu, Lei and Shi, Weidong},\n  howpublished={EMNLP 2026\
+    url: https://scholar.google.com/scholar?q=Routing%20Between%20a%20Learned%20Reward%20and%20a%20Formal%20Verifier
+  bibtex: "@misc{karanjai2026,\n  title={Routing Between a Learned Reward and a Formal\
+    \ Verifier: Single-Pass Smart Contract Generation in Three Languages},\n  author={Karanjai,\
+    \ Rabimba and Lu, Yang and Xu, Lei and Shi, Weidong},\n  howpublished={NAACL 2027\
     \ (Under Review)},\n  year={2026}\n}"
-- slug: training-llms-decentralized
-  title: Hype or Hope? Training LLMs on Decentralized GPU Clouds
-  authors:
-  - Rabimba Karanjai
-  - Yang Lu
-  - Lei Xu
-  - Weidong Shi
-  date: '2026-01-01T00:00:00Z'
-  doi: ''
-  publishDate: '2026-01-01T00:00:00Z'
-  publication_types:
-  - '3'
-  publication: Middleware 2026 (Under Review)
-  publication_short: Middleware 2026 (Under Review)
-  abstract: 'Preprint: Benchmarking distributed deep learning pipelines across heterogeneous
-    networks, auditing latency and security overhead.'
-  tags:
-  - Decentralized Systems
-  - GPU Clouds
-  - First Author
-  featured: false
-  links:
-  - name: Scholar
-    url: https://scholar.google.com/scholar?q=Hype%20or%20Hope%3F%20Training%20LLMs%20on%20Decentralized%20GPU%20Clouds
-  bibtex: "@misc{karanjai2026,\n  title={Hype or Hope? Training LLMs on Decentralized\
-    \ GPU Clouds},\n  author={Karanjai, Rabimba and Lu, Yang and Xu, Lei and Shi,\
-    \ Weidong},\n  howpublished={Middleware 2026 (Under Review)},\n  year={2026}\n\
-    }"
+  aliases:
+  - /publication/closing-cost-gap-rl/
 - slug: bridging-confidentiality-reliability
   title: 'Bridging Confidentiality and Reliability: Open-Weight Agents for Legal Reasoning'
   authors:
@@ -1107,10 +949,12 @@
   publishDate: '2026-01-01T00:00:00Z'
   publication_types:
   - '3'
-  publication: ACM Symposium on Computer Science and Law 2026 (Under Review)
-  publication_short: ACM Symposium on Computer Science and Law 2026 (Under Review)
-  abstract: 'Preprint: Deploying open-weight local model instances to perform legal
-    brief review without leakage.'
+  status: under-review
+  publication: Manuscript under review
+  publication_short: Manuscript under review
+  abstract: 'Under review: open-weight agent architectures for legal reasoning that
+    keep client data confidential while preserving reliability guarantees of proprietary-model
+    pipelines.'
   tags:
   - AI Governance
   - Security
@@ -1124,6 +968,40 @@
     \ Yang and Xu, Lei and Shi, Weidong and Karanjai, Rabimba},\n  howpublished={ACM\
     \ Symposium on Computer Science and Law 2026 (Under Review)},\n  year={2026}\n\
     }"
+- slug: cost-of-going-wide
+  title: 'The Cost of Going Wide: LLM Training across Geo-Distributed GPU Networks'
+  authors:
+  - Rabimba Karanjai
+  - Yang Lu
+  - Lei Xu
+  - Weidong Shi
+  date: '2026-01-01T00:00:00Z'
+  doi: ''
+  publishDate: '2026-01-01T00:00:00Z'
+  publication_types:
+  - '3'
+  status: under-review
+  publication: IEEE IPDPS 2027 (Under Review)
+  publication_short: IEEE IPDPS 2027 (Under Review)
+  abstract: 'Under review: a measurement and modeling study of geo-distributed LLM
+    training across wide-area GPU networks, quantifying where decentralized training
+    pipelines pay off and where latency, bandwidth, and synchronization overheads
+    erase the gains.'
+  tags:
+  - Decentralized Systems
+  - GPU Clouds
+  - LLM Training
+  - First Author
+  featured: false
+  links:
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=The%20Cost%20of%20Going%20Wide%3A%20LLM%20Training%20across%20Geo-Distributed%20GPU%20Networks
+  bibtex: "@misc{karanjai2026,\n  title={The Cost of Going Wide: LLM Training across\
+    \ Geo-Distributed GPU Networks},\n  author={Karanjai, Rabimba and Lu, Yang and\
+    \ Xu, Lei and Shi, Weidong},\n  howpublished={IEEE IPDPS 2027 (Under Review)},\n\
+    \  year={2026}\n}"
+  aliases:
+  - /publication/training-llms-decentralized/
 - slug: unlocking-onchain-intelligence
   title: 'Unlocking On-Chain Intelligence: A Practical Framework for GenAI-Powered
     Smart Contracts'
@@ -1137,6 +1015,7 @@
   publishDate: '2025-11-01T00:00:00Z'
   publication_types:
   - '1'
+  status: published
   publication: BRAINS 2025
   publication_short: BRAINS 2025
   abstract: Generative AI and modern Machine Learning are rapidly transforming industries,
@@ -1175,8 +1054,9 @@
   citations: 15
   publication_types:
   - '1'
-  publication: ACM AIWare 2025
-  publication_short: ACM AIWare 2025
+  status: published
+  publication: IEEE/ACM AIware 2025
+  publication_short: IEEE/ACM AIware 2025
   abstract: The rapid growth of the blockchain ecosystem and the increasing value
     locked in smart contracts necessitate robust security measures. While languages
     like Solidity and Move aim to improve smart contract security, vulnerabilities
@@ -1230,8 +1110,9 @@
   citations: 2
   publication_types:
   - '1'
-  publication: ACM AIWare 2025
-  publication_short: ACM AIWare 2025
+  status: published
+  publication: IEEE/ACM AIware 2025
+  publication_short: IEEE/ACM AIware 2025
   abstract: Unit testing in High-Performance Computing (HPC) is critical but challenged
     by parallelism, complex algorithms, and diverse hardware. Traditional methods
     often fail to address non-deterministic behavior and synchronization issues in
@@ -1280,6 +1161,7 @@
   publishDate: '2025-08-01T00:00:00Z'
   publication_types:
   - '1'
+  status: published
   publication: KDD - Agentic & GenAI Evaluation 2025
   publication_short: KDD - Agentic & GenAI Evaluation 2025
   abstract: The rapid advancement of large language model (LLM) technology has led
@@ -1325,10 +1207,13 @@
   publishDate: '2025-07-25T00:00:00Z'
   publication_types:
   - '7'
+  status: published
   publication: PhD Thesis, University of Houston
   publication_short: PhD Thesis, University of Houston
-  abstract: My doctoral dissertation addresses methods and frameworks for secure and
-    private code generation and reasoning in LLMs.
+  abstract: 'Doctoral dissertation (University of Houston, defended July 2025; Dan
+    E. Wells Outstanding Dissertation Award): methods and frameworks for secure, private,
+    and verifiable LLM reasoning and code generation — spanning verifier-guided smart
+    contract synthesis, confidential inference, and decentralized infrastructure.'
   tags:
   - PhD Thesis
   - AI Reasoning
@@ -1337,6 +1222,8 @@
   - Confidentiality
   featured: false
   links:
+  - name: Thesis (UH Repository)
+    url: https://hdl.handle.net/10657/20698
   - name: Scholar
     url: https://scholar.google.com/scholar?q=Teaching%20AIs%20to%20Reason%20and%20Code%2C%20Confidentially
   bibtex: "@phdthesis{karanjai2025,\n  title={Teaching AIs to Reason and Code, Confidentially},\n\
@@ -1362,6 +1249,7 @@
   citations: 2
   publication_types:
   - '3'
+  status: preprint
   publication: arXiv preprint arXiv:2506.21580
   publication_short: arXiv
   abstract: Recent advancements in Large Language Models (LLMs) have demonstrated
@@ -1402,6 +1290,7 @@
   citations: 7
   publication_types:
   - '1'
+  status: published
   publication: ACM Foundations of Software Engineering (FSE) 2025
   publication_short: ACM Foundations of Software Engineering (FSE) 2025
   abstract: This paper introduces UniTranslator, a visionary framework that re-imagines
@@ -1421,7 +1310,6 @@
   - Software Engineering
   - Code Translation
   - First Author
-  - Distinguished
   featured: true
   links:
   - name: PDF
@@ -1445,27 +1333,26 @@
   - Lei Xu
   - Weidong Shi
   date: '2025-05-01T00:00:00Z'
-  doi: ''
+  doi: 10.1109/ICBC64466.2025.11114675
   publishDate: '2025-05-01T00:00:00Z'
   publication_types:
   - '1'
+  status: published
   publication: IEEE ICBC 2025
   publication_short: IEEE ICBC 2025
   abstract: Ransomware attacks have become increasingly sophisticated and dangerous,
     severely impacting individuals and businesses. Traditional ransomware payout models
-    lack trust and security, leaving victims vulnerable to extortion even after paying
-    the ransom. We proposes Ransomware 3.0, a novel blockchain-based ransomware framework
-    that leverages zero-knowledge proofs and smart contracts to overcome these challenges.
-    By integrating these cryptographic techniques, Ransomware 3.0 ensures secure and
-    verifiable data recovery for victims while reducing the risk of data exposure
-    or resale by ransomware attackers. This framework also introduces a contract-based
-    multi-round payment scheme that allows victims to optimize their payout strategy
-    based on the evolving value of their data over time. Counterintuitively, both
-    attackers and victims are motivated to adopt the new model, as the victim is motivated
-    to pay when uncertainty is reduced. We also explore the theoretical decision-making
-    foundations of Ransomware 3.0, analyze its potential benefits and limitations,
-    and discuss its implications for ransomware risk management and mitigation strategies.
-    Index Terms—ransomware, ZKPs, smart contract
+    lack trust and security, leaving victims vulnerable to extortion even after paying.
+    We propose Ransomware 3.0, a blockchain-based ransomware framework that leverages
+    zero-knowledge proofs and smart contracts to overcome these challenges, ensuring
+    secure and verifiable data recovery while reducing the risk of data exposure or
+    resale by attackers. The framework introduces a contract-based multi-round payment
+    scheme that lets victims optimize their payout strategy based on the evolving
+    value of their data over time. Counterintuitively, both attackers and victims
+    are motivated to adopt the new model, as victims are motivated to pay when uncertainty
+    is reduced. We explore the theoretical decision-making foundations of Ransomware
+    3.0 and analyze its benefits, limitations, and implications for ransomware risk
+    management.
   tags:
   - Blockchain
   - Security
@@ -1497,6 +1384,7 @@
   citations: 11
   publication_types:
   - '1'
+  status: published
   publication: ICEDEG 2025
   publication_short: ICEDEG 2025
   abstract: 'This paper investigates the use of Large Language Models (LLMs) to synthesize
@@ -1546,6 +1434,7 @@
   citations: 10
   publication_types:
   - '1'
+  status: published
   publication: ACM SAC 2025
   publication_short: ACM SAC 2025
   abstract: Logs are critical resources that record events, activities, or messages
@@ -1595,6 +1484,7 @@
   citations: 3
   publication_types:
   - '3'
+  status: preprint
   publication: arXiv preprint arXiv:2502.17604
   publication_short: arXiv
   abstract: In this era, significant transformations in industries and tool utilization
@@ -1635,11 +1525,21 @@
   publishDate: '2025-02-01T00:00:00Z'
   citations: 7
   publication_types:
-  - '1'
-  publication: SynBio 2025, MDPI
+  - '2'
+  status: published
+  publication: SynBio (MDPI), Vol. 3, No. 1, 2025
   publication_short: SynBio 2025
-  abstract: We detail an AI framework that parses gut microbiota signatures to design
-    personalized dietary or medical interventions for atherosclerosis.
+  abstract: Atherosclerosis remains a major driver for cardiovascular disease (CVD),
+    despite advancements in traditional risk factor management therapies. Recent evidence
+    emphasizes the crucial role of the gut microbiome in the progression of atherosclerosis
+    and plaque rupture, highlighting a promising therapeutic avenue. This review focuses
+    on the intertwined relationship between the gut microbiome, its metabolites, and
+    atherosclerosis and CVD, also highlighting the potential therapeutic role of probiotics
+    and prebiotics. Given the diverse and unique gut microbiota signatures among individuals,
+    a one-size-fits-all therapeutic approach is unlikely to be effective. Here, we
+    discuss how Artificial Intelligence (AI) can be leveraged to analyze individual
+    gut microbiome profiles from microbiome sequencing, predict treatment response,
+    and optimize therapeutic strategies for individual patients.
   tags:
   - AI
   - Bioinformatics
@@ -1667,6 +1567,7 @@
   citations: 4
   publication_types:
   - '3'
+  status: preprint
   publication: arXiv preprint arXiv:2412.12513
   publication_short: arXiv
   abstract: The growing adoption of formal verification for smart contracts has spurred
@@ -1695,7 +1596,7 @@
     \ Shi, Weidong},\n  howpublished={arXiv preprint arXiv:2412.12513},\n  year={2024},\n\
     \  eprint={2412.12513},\n  archivePrefix={arXiv}\n}"
 - slug: smart-contract-translation
-  title: Smart Contract Code Translation based on Concepts
+  title: 'SolMover: Smart Contract Code Translation Based on Concepts'
   authors:
   - Rabimba Karanjai
   - Lei Xu
@@ -1706,8 +1607,10 @@
   citations: 13
   publication_types:
   - '1'
-  publication: ACM Foundations of Software Engineering (FSE) 2024
-  publication_short: ACM Foundations of Software Engineering (FSE) 2024
+  status: published
+  publication: ACM International Conference on AI-Powered Software (AIware @ FSE)
+    2024
+  publication_short: AIware @ FSE 2024
   abstract: The advent of large language models (LLMs) has marked a significant milestone
     in the realm of artificial intelligence, with their capabilities often matching
     or surpassing human expertise in various domains. Among these achievements, their
@@ -1735,7 +1638,6 @@
   - Blockchain
   - Code Translation
   - First Author
-  - Distinguished
   featured: true
   links:
   - name: PDF
@@ -1769,8 +1671,9 @@
   citations: 7
   publication_types:
   - '1'
-  publication: MICRO 2024
-  publication_short: MICRO 2024
+  status: published
+  publication: ACM/IEEE HASP @ IEEE/ACM MICRO 2024 (Best Paper Award)
+  publication_short: HASP @ MICRO 2024
   abstract: Cryptographic schemes like Fully Homomorphic Encryption (FHE) and Zero-Knowledge
     Proofs (ZKPs), while offering powerful privacy-preserving capabilities, are often
     hindered by their computational complexity. Polynomial multiplication, a core
@@ -1791,6 +1694,7 @@
   - First Author
   - Distinguished
   featured: true
+  distinguished: true
   links:
   - name: PDF
     url: /uploads/publications/cryptographic-accelerator.pdf
@@ -1817,6 +1721,7 @@
   publishDate: '2024-09-01T00:00:00Z'
   publication_types:
   - '1'
+  status: published
   publication: International Symposium on Stabilization, Safety, and Security of Distributed
     Systems (SSS) 2024
   publication_short: International Symposium on Stabilization, Safety, and Security
@@ -1851,8 +1756,6 @@
   links:
   - name: PDF
     url: /uploads/publications/adding-flavors-rng.pdf
-  - name: DOI
-    url: https://link.springer.com/chapter/10.1007/978-3-031-74498-3_21
   - name: arXiv
     url: https://arxiv.org/pdf/2510.12062
   - name: DOI
@@ -1879,6 +1782,7 @@
   citations: 16
   publication_types:
   - '3'
+  status: preprint
   publication: arXiv preprint arXiv:2407.05202
   publication_short: arXiv
   abstract: Unit testing is crucial in software engineering for ensuring quality.
@@ -1923,6 +1827,7 @@
   citations: 3
   publication_types:
   - '1'
+  status: published
   publication: ACM CHI HEAL 2024
   publication_short: ACM CHI HEAL 2024
   abstract: This paper delves into the dynamic landscape of artificial intelligence,
@@ -1963,10 +1868,12 @@
   publishDate: '2024-05-01T00:00:00Z'
   publication_types:
   - '1'
+  status: published
   publication: 3rd Annual AI in Health Conference, Rice University
   publication_short: 3rd Annual AI in Health Conference, Rice University
-  abstract: 'Workshop Paper: Deep learning classifier pipelines designed to analyze
-    histopathological tissue slides for diagnosing vascular disease.'
+  abstract: 'Workshop presentation (3rd Annual AI in Health Conference, Ken Kennedy
+    Institute, Rice University, 2024): deep learning classifier pipelines for analyzing
+    histopathological tissue slides to support vascular disease diagnosis.'
   tags:
   - AI
   - Health
@@ -1991,10 +1898,16 @@
   citations: 15
   publication_types:
   - '1'
+  status: published
   publication: IEEE ICBC 2024
   publication_short: IEEE ICBC 2024
-  abstract: We propose a trust framework using smart contracts to audit and verify
-    edge-computed LLM inference outputs.
+  abstract: As MLOps matures and the need for secure on-chain computation grows, we
+    introduce a framework that integrates blockchain technology — particularly the
+    Cosmos SDK — to facilitate distributed AI inferences on edge devices. Built on
+    WebAssembly, the system enables interchain communication and deployment of WASM
+    modules executing AI inferences across multiple blockchain nodes. We critically
+    assess its safety, scalability, and model security, with a focus on portability
+    and engine/model-agnostic deployment on edge devices.
   tags:
   - LLMs
   - Smart Contracts
@@ -2019,10 +1932,12 @@
   publishDate: '2024-05-01T00:00:00Z'
   publication_types:
   - '1'
+  status: published
   publication: 3rd Annual AI in Health Conference, Rice University
   publication_short: 3rd Annual AI in Health Conference, Rice University
-  abstract: 'Workshop Paper: We address medical hallucination mitigation in conversational
-    diagnostic models through structured knowledge reinforcement.'
+  abstract: 'Workshop presentation (3rd Annual AI in Health Conference, Ken Kennedy
+    Institute, Rice University, 2024): mitigating hallucinations in conversational
+    AI-driven medical diagnostic models through structured knowledge reinforcement.'
   tags:
   - AI
   - Health
@@ -2047,6 +1962,7 @@
   citations: 6
   publication_types:
   - '1'
+  status: published
   publication: 2024 IEEE International Conference on Blockchain and Cryptocurrency
     (ICBC)
   publication_short: IEEE ICBC 2024
@@ -2068,6 +1984,8 @@
   - First Author
   featured: false
   links:
+  - name: PDF
+    url: /uploads/publications/solmover-feasibility-icbc.pdf
   - name: DOI
     url: https://doi.org/10.1109/ICBC59979.2024.10634392
   bibtex: "@inproceedings{karanjai2024,\n  title={SolMover: Feasibility of Using LLMs\
@@ -2092,6 +2010,7 @@
   citations: 2
   publication_types:
   - '1'
+  status: published
   publication: 2024 Tenth International Conference on eDemocracy & eGovernment (ICEDEG)
   publication_short: IEEE ICEDEG 2024
   abstract: In democratic societies, the people elect the government and it is expected
@@ -2134,6 +2053,7 @@
   citations: 4
   publication_types:
   - '3'
+  status: preprint
   publication: arXiv preprint arXiv:2403.10824
   publication_short: arXiv
   abstract: Artificial General Intelligence falls short when communicating role specific
@@ -2172,19 +2092,16 @@
   citations: 3
   publication_types:
   - '1'
+  status: published
   publication: ACM SAC 2024
   publication_short: ACM SAC 2024
-  abstract: Function-as-a-Service (FaaS) offers a streamlined cloud computing paradigm,
-    but existing centralized systems suffer from vendor lock-in and single points
-    of failure. We propose DeFaaS, a decentralized FaaS system leveraging blockchain
-    technology and decentralized API management. DeFaaS addresses these limitations
-    by establishing a secure, transparent registry of functions on a blockchain and
-    enabling applications to discover and invoke them. This approach fosters scalability,
-    flexibility, enhanced security, and improved reliability. Furthermore, DeFaaS's
-    architecture extends beyond decentralized FaaS, supporting other distributed computing
-    scenarios like dApps, volunteer computing, and multi-cloud service meshes. DeFaaS
-    represents a significant advancement in decentralized computing with the potential
-    to unlock a multitude of novel applications and use cases.
+  abstract: Most existing FaaS systems are centralized, binding users to a single
+    provider and creating a single point of failure. We propose DeFaaS, which uses
+    blockchain and decentralized API management to build a decentralized FaaS system
+    across multiple clouds. DeFaaS maintains a blockchain-based decentralized registry
+    of available functions and manages their execution; applications discover and
+    invoke functions securely and transparently. Beyond decentralized FaaS, DeFaaS
+    supports dApps, volunteer computing, and multi-cloud service mesh scenarios.
   tags:
   - Decentralized Systems
   - FaaS
@@ -2217,10 +2134,16 @@
   citations: 10
   publication_types:
   - '2'
+  status: published
   publication: IEEE TNSM 2023
   publication_short: IEEE TNSM 2023
-  abstract: We propose DlaC, a system that uses smart contracts to securely manage
-    and audit cloud infrastructure deployment configurations.
+  abstract: Legacy infrastructure-as-code tools built for centrally managed clouds
+    are challenged by decentralized, blockchain-enabled computing environments. We
+    extend the mature TOSCA domain-specific language so that smart contracts can specify
+    and manage decentralized computing infrastructures for Dapps, reusing existing
+    IaC tooling to deploy and manage decentralized applications. The result is blockchain-based
+    orchestration and automation for decentralized cloud environments — re-imagining
+    infrastructure as code using blockchain.
   tags:
   - Blockchain
   - Infrastructure as Code
@@ -2248,6 +2171,7 @@
   citations: 20
   publication_types:
   - '1'
+  status: published
   publication: BRAINS 2023
   publication_short: BRAINS 2023
   abstract: The introduction of large language models (LLMs) like ChatGPT and Google
@@ -2297,6 +2221,7 @@
   publishDate: '2023-06-08T00:00:00Z'
   publication_types:
   - '3'
+  status: preprint
   publication: arXiv preprint arXiv:2306.07984
   publication_short: arXiv
   abstract: 'Bribery is a perilous issue in the real world, especially in an economical
@@ -2317,8 +2242,6 @@
   - Smart Contracts
   featured: false
   links:
-  - name: DOI
-    url: https://doi.org/10.1007/978-3-030-24299-2_11
   - name: arXiv
     url: https://arxiv.org/pdf/2306.07984
   bibtex: "@misc{tran2023,\n  title={Cross Chain Bribery Contracts: Majority vs Mighty\
@@ -2341,6 +2264,7 @@
   citations: 11
   publication_types:
   - '1'
+  status: published
   publication: IEEE ICBC 2023
   publication_short: IEEE ICBC 2023
   abstract: Trusted execution environment (TEE) technology has many uses, such as
@@ -2384,6 +2308,7 @@
   citations: 2
   publication_types:
   - '1'
+  status: published
   publication: IEEE ICBC 2023
   publication_short: IEEE ICBC 2023
   abstract: Researchers have started to recognize the necessity for a well-defined
@@ -2426,8 +2351,9 @@
   citations: 12
   publication_types:
   - '1'
-  publication: ACM AsiaCCS 2023
-  publication_short: ACM AsiaCCS 2023
+  status: published
+  publication: BSCI Workshop @ ACM AsiaCCS 2023
+  publication_short: BSCI @ AsiaCCS 2023
   abstract: Trusted execution environment (TEE) technology has found many applications
     in mitigating various security risks in an efficient manner, which is attractive
     for critical infrastructure protection. First, the natural of critical infrastructure
@@ -2467,7 +2393,7 @@
     \ Weidong and Xu, Lei},\n  booktitle={ACM AsiaCCS 2023},\n  year={2023},\n  doi={10.1145/3594556.3594626},\n\
     \  eprint={2308.01474},\n  archivePrefix={arXiv}\n}"
 - slug: faas-decentralized
-  title: 'DeFaaS: Decentralized Function-as-a-Service for Emerging dApps and Web'
+  title: 'DeFaaS: Decentralized Function-as-a-Service for Emerging dApps and Web3'
   authors:
   - Rabimba Karanjai
   - Lei Xu
@@ -2480,19 +2406,16 @@
   citations: 14
   publication_types:
   - '1'
+  status: published
   publication: IEEE ICBC 2023
   publication_short: IEEE ICBC 2023
-  abstract: Function-as-a-Service (FaaS) offers a streamlined cloud computing paradigm,
-    but existing centralized systems suffer from vendor lock-in and single points
-    of failure. We propose DeFaaS, a decentralized FaaS system leveraging blockchain
-    technology and decentralized API management. DeFaaS addresses these limitations
-    by establishing a secure, transparent registry of functions on a blockchain and
-    enabling applications to discover and invoke them. This approach fosters scalability,
-    flexibility, enhanced security, and improved reliability. Furthermore, DeFaaS's
-    architecture extends beyond decentralized FaaS, supporting other distributed computing
-    scenarios like dApps, volunteer computing, and multi-cloud service meshes. DeFaaS
-    represents a significant advancement in decentralized computing with the potential
-    to unlock a multitude of novel applications and use cases.
+  abstract: Function-as-a-service (FaaS) offers scalability and flexibility, but existing
+    FaaS systems are owned by single cloud providers — incompatible with the decentralization
+    principle of dApp/Web3 applications. We propose DeFaaS, a system for decentralized
+    FaaS managed by multiple cloud service providers using blockchain technology and
+    decentralized API management, where functions execute on a distributed network
+    of multi-cloud data centers rather than a centralized server, improving scalability,
+    flexibility, security, and reliability.
   tags:
   - FaaS
   - Blockchain
@@ -2505,7 +2428,7 @@
   - name: DOI
     url: https://doi.org/10.1109/ICBC56567.2023.10174945
   bibtex: "@inproceedings{karanjai2023,\n  title={DeFaaS: Decentralized Function-as-a-Service\
-    \ for Emerging dApps and Web},\n  author={Karanjai, Rabimba and Xu, Lei and Diallo,\
+    \ for Emerging dApps and Web3},\n  author={Karanjai, Rabimba and Xu, Lei and Diallo,\
     \ Nour and Chen, Lin and Shi, Weidong},\n  booktitle={IEEE ICBC 2023},\n  year={2023},\n\
     \  doi={10.1109/ICBC56567.2023.10174945}\n}"
 - slug: targeted-phishing-llms
@@ -2518,6 +2441,7 @@
   citations: 67
   publication_types:
   - '3'
+  status: preprint
   publication: arXiv preprint arXiv:2301.00665
   publication_short: arXiv
   abstract: In this research, we aim to explore the potential of natural language
@@ -2562,6 +2486,7 @@
   citations: 1
   publication_types:
   - '3'
+  status: preprint
   publication: Available at SSRN 4141949
   publication_short: SSRN Preprint
   abstract: Recently, cryptocurrencies have been introduced to enhance the privacy
@@ -2612,17 +2537,22 @@
   citations: 7
   publication_types:
   - '1'
+  status: published
   publication: IEEE ICBC 2022
   publication_short: IEEE ICBC 2022
-  abstract: We introduce secure frameworks for modeling decentralized application
-    deployment using smart contracts, earning the Distinguished Paper Award.
+  abstract: Legacy modeling and orchestration tools built for centrally managed cloud
+    ICT infrastructures are challenged by decentralized, blockchain-enabled computing
+    environments, which must support increasingly complex Dapp use cases. Rather than
+    building automation and modeling tools from scratch, we extend the mature TOSCA
+    domain-specific language to support smart contract specification of decentralized
+    computing infrastructures, where smart contracts or chain codes manage the environment.
+    The result is blockchain-based orchestration and automation for decentralized
+    cloud environments — a step toward full decentralization of general-purpose computing.
   tags:
-  - Distinguished
   - Blockchain
   - Smart Contracts
   - First Author
   featured: true
-  distinguished: true
   links:
   - name: PDF
     url: /uploads/publications/decentralized-apps.pdf
@@ -2648,10 +2578,17 @@
   citations: 7
   publication_types:
   - '1'
+  status: published
   publication: ACM Middleware 2021
   publication_short: ACM Middleware 2021
-  abstract: We detail a middleware layer that guarantees transactional privacy in
-    distributed event-driven architectures.
+  abstract: We present the design and implementation of a privacy-preserving event-based
+    UTXO transaction system. Unlike approaches that lock digital assets in a vault
+    and release them on event triggers, our system encodes event outcomes as part
+    of the UTXO note and shields them with zero-knowledge-proof-based protocols, hiding
+    associations between notes and events from validators. Event processing is separated
+    from transaction processing, so conditional UTXOs can be transferred freely with
+    full privacy in an asynchronous manner. We extend the Zerocoin data model and
+    protocols, implemented and evaluated using xJsnark.
   tags:
   - Privacy
   - Distributed Transactions
@@ -2683,10 +2620,17 @@
   citations: 17
   publication_types:
   - '1'
+  status: published
   publication: ACM HASP 2021
   publication_short: ACM HASP 2021
-  abstract: We survey the integration of TEEs in smart contract execution environments,
-    identifying practical security pitfalls and performance trade-offs.
+  abstract: Modern computer systems rely on large trusted computing bases (TCBs).
+    To address TCB bloating, hardware vendors have developed trusted execution environments
+    (TEEs) in which critical software can execute securely in isolation, even when
+    the host OS is compromised. This promise has driven adoption for access control,
+    PKI, and IoT use cases, including blockchain-related applications — but not without
+    implementation challenges and pitfalls. We examine the assumptions, security models,
+    and operational environments of proposed TEE use cases for blockchain-based applications,
+    identifying open challenges and opportunities for the hardware TEE research community.
   tags:
   - TEE
   - Blockchain
@@ -2721,10 +2665,17 @@
   citations: 21
   publication_types:
   - '1'
+  status: published
   publication: ACM DEBS 2021
   publication_short: ACM DEBS 2021
-  abstract: We build an asynchronous event-driven system to schedule and execute smart
-    contract actions, increasing ledger throughput.
+  abstract: Blockchain-based smart contract platforms have traditionally employed
+    a transaction-driven execution model. We present EDSC, an event-driven framework
+    for smart contract execution that tackles scalability and performance challenges.
+    Based on the Ethereum template and readily portable to other platforms, our experimental
+    implementation shows on average 2.2 to 4.6 times reduced total latency for event-triggered
+    smart contracts, demonstrating effectiveness for time-sensitive applications.
+    We also analyze the design's security aspects and demonstrate utility through
+    use cases.
   tags:
   - Blockchain
   - Event Driven
@@ -2753,6 +2704,7 @@
   date: '2021-06-01T00:00:00Z'
   publication_types:
   - '8'
+  status: published
   publication: US Patent US11025643B2
   publication_short: US Patent US11025643B2
   abstract: Techniques for mobile multi-party digitally signed documents that allow
@@ -2794,10 +2746,19 @@
   citations: 9
   publication_types:
   - '1'
+  status: published
   publication: IEEE ICBC 2021
   publication_short: IEEE ICBC 2021
-  abstract: We design a cryptosystem that enables conditional transfers on public
-    ledgers without revealing user balances or identity links.
+  abstract: We present the design and implementation of a conditional cryptocurrency
+    system with privacy protection. Unlike existing approaches that depend on smart
+    contracts where cryptocurrencies are locked in a vault and released by event triggers,
+    our system encodes event outcomes as part of a cryptocurrency note in a UTXO-based
+    system. Without relying on any triggering mechanism, event processing is separated
+    from conditional coin transaction processing, so conditional notes can be transferred
+    freely and asynchronously, with asset values conditional on the linked event outcomes.
+    This enables free trade of conditional assets and prevents assets from being locked.
+    We demonstrate confidential conditional coins by extending the Zerocoin data model
+    and protocol, implemented and evaluated using xJsnark.
   tags:
   - Blockchain
   - Cryptocurrency
@@ -2822,10 +2783,16 @@
   publishDate: '2018-05-01T00:00:00Z'
   publication_types:
   - '7'
+  status: published
   publication: Masters Thesis, Rice University
   publication_short: Masters Thesis, Rice University
-  abstract: My masters thesis explores optimizing resource rendering and memory models
-    for Web VR systems built on WebGL and Three.js.
+  abstract: 'M.S. thesis (Rice University, 2018): performance has long been the factor
+    slowing adoption of virtual reality, and while hardware has caught up, gains still
+    depend on both hardware and software platforms. With mobile phones as primary
+    media devices and WebGL enabling WebVR experiences directly in browsers, JavaScript-based
+    immersive applications must run at near-native performance. This thesis optimizes
+    web virtual reality through JavaScript parallelization, WebAssembly offloading,
+    and non-blocking GPU object/texture pipelines for resource-constrained headsets.'
   tags:
   - Virtual Reality
   - Web Technologies

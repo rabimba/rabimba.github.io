@@ -11,6 +11,7 @@ publishDate: '2023-10-01T00:00:00Z'
 citations: 20
 publication_types:
 - '1'
+status: published
 publication: BRAINS 2023
 publication_short: BRAINS 2023
 abstract: The introduction of large language models (LLMs) like ChatGPT and Google

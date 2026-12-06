@@ -10,11 +10,11 @@ doi: 10.3390/synbio3010002
 publishDate: '2025-02-01T00:00:00Z'
 citations: 7
 publication_types:
-- '1'
-publication: SynBio 2025, MDPI
+- '2'
+status: published
+publication: SynBio (MDPI), Vol. 3, No. 1, 2025
 publication_short: SynBio 2025
-abstract: We detail an AI framework that parses gut microbiota signatures to design
-  personalized dietary or medical interventions for atherosclerosis.
+abstract: 'Atherosclerosis remains a major driver for cardiovascular disease (CVD), despite advancements in traditional risk factor management therapies. Recent evidence emphasizes the crucial role of the gut microbiome in the progression of atherosclerosis and plaque rupture, highlighting a promising therapeutic avenue. This review focuses on the intertwined relationship between the gut microbiome, its metabolites, and atherosclerosis and CVD, also highlighting the potential therapeutic role of probiotics and prebiotics. Given the diverse and unique gut microbiota signatures among individuals, a one-size-fits-all therapeutic approach is unlikely to be effective. Here, we discuss how Artificial Intelligence (AI) can be leveraged to analyze individual gut microbiome profiles from microbiome sequencing, predict treatment response, and optimize therapeutic strategies for individual patients.'
 tags:
 - AI
 - Bioinformatics

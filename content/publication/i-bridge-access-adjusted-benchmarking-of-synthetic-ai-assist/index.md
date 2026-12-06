@@ -13,11 +13,10 @@ doi: 10.1109/icedeg70169.2026.11695570
 publishDate: '2026-07-08T00:00:00Z'
 publication_types:
 - '1'
+status: published
 publication: ICEDEG 2026
 publication_short: ICEDEG 2026
-abstract: Introduces I-BRIDGE, an access-adjusted benchmarking framework for evaluating
-  synthetic AI-assisted immigration decision systems to advance equity, transparency,
-  and inclusive e-governance.
+abstract: 'We introduce I-BRIDGE, an access-adjusted benchmarking framework for evaluating synthetic AI-assisted immigration decision systems. I-BRIDGE measures not only decision quality but also how system access and assistance are distributed across applicant populations, advancing equity, transparency, and inclusive e-governance.'
 tags:
 - Benchmark
 - eDemocracy

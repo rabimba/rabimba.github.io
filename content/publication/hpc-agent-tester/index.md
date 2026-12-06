@@ -10,8 +10,9 @@ publishDate: '2025-11-01T00:00:00Z'
 citations: 2
 publication_types:
 - '1'
-publication: ACM AIWare 2025
-publication_short: ACM AIWare 2025
+status: published
+publication: IEEE/ACM AIware 2025
+publication_short: IEEE/ACM AIware 2025
 abstract: Unit testing in High-Performance Computing (HPC) is critical but challenged
   by parallelism, complex algorithms, and diverse hardware. Traditional methods often
   fail to address non-deterministic behavior and synchronization issues in HPC applications.

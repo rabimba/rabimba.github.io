@@ -69,7 +69,9 @@
       <div class="pub-filter-buttons">
         <button class="pub-filter-btn active" data-status="all">All</button>
         <button class="pub-filter-btn" data-status="published">Published</button>
+        <button class="pub-filter-btn" data-status="accepted">Accepted</button>
         <button class="pub-filter-btn" data-status="under-review">Under Review</button>
+        <button class="pub-filter-btn" data-status="preprint">Preprint</button>
       </div>
     </div>
     <div class="pub-filter-row">
@@ -129,16 +131,27 @@
       {{ $searchAttr := (delimit $searchPieces " " | plainify | lower) }}
       {{ $isFirstAuthor := and (gt (len .Params.authors) 0) (eq (index .Params.authors 0) "Rabimba Karanjai") }}
 
-      {{ $isUnderReview := or (in .Params.publication "Under Review") (in .Params.publication "To Appear") }}
+      {{/* Status precedence: explicit front-matter `status:` field wins;
+           legacy fallback matches venue text (case-insensitive). */}}
+      {{ $statusParam := .Params.status | default "" | lower }}
+      {{ $venue := .Params.publication | default "" | lower }}
       {{ $statusSlug := "published" }}
-      {{ if $isUnderReview }}{{ $statusSlug = "under-review" }}{{ end }}
+      {{ $statusLabel := "" }}
+      {{ if eq $statusParam "under-review" }}{{ $statusSlug = "under-review" }}{{ $statusLabel = "Under Review" }}
+      {{ else if eq $statusParam "accepted" }}{{ $statusSlug = "accepted" }}{{ $statusLabel = "Accepted" }}
+      {{ else if eq $statusParam "preprint" }}{{ $statusSlug = "preprint" }}{{ $statusLabel = "Preprint" }}
+      {{ else if eq $statusParam "published" }}{{ $statusSlug = "published" }}
+      {{ else if in $venue "under review" }}{{ $statusSlug = "under-review" }}{{ $statusLabel = "Under Review" }}
+      {{ else if in $venue "to appear" }}{{ $statusSlug = "accepted" }}{{ $statusLabel = "Accepted" }}
+      {{ end }}
+      {{ $isUnderReview := eq $statusSlug "under-review" }}
 
       <article class="pub-browser-item{{ if .Params.distinguished }} distinguished{{ end }}{{ if $isUnderReview }} under-review{{ end }}" data-card data-year="{{ $year }}" data-type="{{ $typeSlug }}" data-status="{{ $statusSlug }}" data-tags="{{ $tagAttr }}" data-search="{{ $searchAttr }}" data-title="{{ .Title | plainify | lower }}">
         <div class="pub-browser-meta">
           <span class="pub-browser-badge pub-browser-badge-type">{{ $typeLabel }}</span>
           <span class="pub-browser-badge pub-browser-badge-year">{{ $year }}</span>
           {{ with .Params.citations }}<span class="pub-browser-badge pub-browser-badge-cited">Cited by {{ . }}</span>{{ end }}
-          {{ if $isUnderReview }}<span class="pub-browser-badge pub-browser-badge-review">Under Review</span>{{ end }}
+          {{ with $statusLabel }}<span class="pub-browser-badge pub-browser-badge-review">{{ . }}</span>{{ end }}
           {{ if .Params.distinguished }}<span class="pub-browser-badge pub-browser-badge-distinguished">Distinguished</span>{{ end }}
           {{ if $isFirstAuthor }}<span class="pub-browser-badge pub-browser-badge-first">1st Author</span>{{ end }}
         </div>

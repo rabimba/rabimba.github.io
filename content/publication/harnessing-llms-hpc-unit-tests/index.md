@@ -14,6 +14,7 @@ publishDate: '2024-07-06T00:00:00Z'
 citations: 16
 publication_types:
 - '3'
+status: preprint
 publication: arXiv preprint arXiv:2407.05202
 publication_short: arXiv
 abstract: Unit testing is crucial in software engineering for ensuring quality. However,

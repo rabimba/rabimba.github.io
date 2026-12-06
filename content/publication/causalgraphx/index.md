@@ -11,6 +11,7 @@ doi: ''
 publishDate: '2026-02-01T00:00:00Z'
 publication_types:
 - '1'
+status: published
 publication: AAAI 2026 (AI4Finance)
 publication_short: AAAI 2026 (AI4Finance)
 abstract: The interconnected nature of global financial systems makes them vulnerable

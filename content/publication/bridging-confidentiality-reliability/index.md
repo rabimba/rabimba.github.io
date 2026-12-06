@@ -11,10 +11,10 @@ doi: ''
 publishDate: '2026-01-01T00:00:00Z'
 publication_types:
 - '3'
-publication: ACM Symposium on Computer Science and Law 2026 (Under Review)
-publication_short: ACM Symposium on Computer Science and Law 2026 (Under Review)
-abstract: 'Preprint: Deploying open-weight local model instances to perform legal
-  brief review without leakage.'
+status: under-review
+publication: Manuscript under review
+publication_short: Manuscript under review
+abstract: 'Under review: open-weight agent architectures for legal reasoning that keep client data confidential while preserving reliability guarantees of proprietary-model pipelines.'
 tags:
 - AI Governance
 - Security

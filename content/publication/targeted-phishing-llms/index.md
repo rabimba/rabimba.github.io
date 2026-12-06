@@ -8,6 +8,7 @@ publishDate: '2022-12-30T00:00:00Z'
 citations: 67
 publication_types:
 - '3'
+status: preprint
 publication: arXiv preprint arXiv:2301.00665
 publication_short: arXiv
 abstract: In this research, we aim to explore the potential of natural language models

@@ -11,10 +11,10 @@ doi: ''
 publishDate: '2026-10-01T00:00:00Z'
 publication_types:
 - '3'
-publication: AAAI 2027 (Under Review)
-publication_short: AAAI 2027 (Under Review)
-abstract: 'Preprint: Motivated reasoning in LLM judges — how chain-of-thought can
-  reduce scrutiny and bias evaluations.'
+status: under-review
+publication: Manuscript under review
+publication_short: Manuscript under review
+abstract: 'Under review: an analysis of motivated reasoning in LLM judges — how chain-of-thought can reduce scrutiny of favored answers and distort evaluation outcomes.'
 tags:
 - LLM Evaluation
 - Reasoning

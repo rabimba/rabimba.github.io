@@ -15,6 +15,7 @@ publishDate: '2024-04-01T00:00:00Z'
 citations: 2
 publication_types:
 - '1'
+status: published
 publication: 2024 Tenth International Conference on eDemocracy & eGovernment (ICEDEG)
 publication_short: IEEE ICEDEG 2024
 abstract: In democratic societies, the people elect the government and it is expected

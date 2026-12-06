@@ -19,9 +19,8 @@ links:
 
 My research on LLMs spans reasoning evaluation, automated code/test generation, and reliability. Key contributions include:
 
-- **AgentTester** &mdash; A multi-agent framework for automated unit test generation that significantly improves software reliability (AIWare 2025).
-- **HPCAgentTester** &mdash; Extending multi-agent test generation to high-performance computing environments.
-- **LogBabylon** &mdash; A unified framework for cross-log file integration and analysis using LLMs.
+- **HPCAgentTester** &mdash; A multi-agent LLM framework for enhanced unit test generation in high-performance computing environments (IEEE/ACM AIware 2025).
+- **LogBabylon** &mdash; A unified framework for cross-log file integration and analysis using LLMs (ACM SAC 2025).
 - **Hallucination Mitigation** &mdash; Techniques for reducing AI hallucinations in diagnostic and clinical contexts.
 - **Evaluating LLM Rationality & Randomness** &mdash; Benchmarking the quality of reasoning and entropy in LLM-supported tasks.
 - **Synthesizing Public Opinions** &mdash; Using LLMs to synthesize democratic discourse (IEEE ICEDEG 2025).

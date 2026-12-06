@@ -11,8 +11,9 @@ publishDate: '2025-11-01T00:00:00Z'
 citations: 15
 publication_types:
 - '1'
-publication: ACM AIWare 2025
-publication_short: ACM AIWare 2025
+status: published
+publication: IEEE/ACM AIware 2025
+publication_short: IEEE/ACM AIware 2025
 abstract: The rapid growth of the blockchain ecosystem and the increasing value locked
   in smart contracts necessitate robust security measures. While languages like Solidity
   and Move aim to improve smart contract security, vulnerabilities persist. This paper

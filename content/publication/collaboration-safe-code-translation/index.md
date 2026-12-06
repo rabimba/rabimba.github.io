@@ -11,6 +11,7 @@ publishDate: '2025-06-01T00:00:00Z'
 citations: 7
 publication_types:
 - '1'
+status: published
 publication: ACM Foundations of Software Engineering (FSE) 2025
 publication_short: ACM Foundations of Software Engineering (FSE) 2025
 abstract: This paper introduces UniTranslator, a visionary framework that re-imagines
@@ -30,7 +31,6 @@ tags:
 - Software Engineering
 - Code Translation
 - First Author
-- Distinguished
 featured: true
 links:
 - name: PDF

@@ -11,6 +11,7 @@ doi: 10.1007/978-3-031-74498-3_21
 publishDate: '2024-09-01T00:00:00Z'
 publication_types:
 - '1'
+status: published
 publication: International Symposium on Stabilization, Safety, and Security of Distributed
   Systems (SSS) 2024
 publication_short: International Symposium on Stabilization, Safety, and Security
@@ -44,8 +45,6 @@ featured: false
 links:
 - name: PDF
   url: /uploads/publications/adding-flavors-rng.pdf
-- name: DOI
-  url: https://link.springer.com/chapter/10.1007/978-3-031-74498-3_21
 - name: arXiv
   url: https://arxiv.org/pdf/2510.12062
 - name: DOI

@@ -13,10 +13,10 @@ publishDate: '2021-05-01T00:00:00Z'
 citations: 9
 publication_types:
 - '1'
+status: published
 publication: IEEE ICBC 2021
 publication_short: IEEE ICBC 2021
-abstract: We design a cryptosystem that enables conditional transfers on public ledgers
-  without revealing user balances or identity links.
+abstract: 'We present the design and implementation of a conditional cryptocurrency system with privacy protection. Unlike existing approaches that depend on smart contracts where cryptocurrencies are locked in a vault and released by event triggers, our system encodes event outcomes as part of a cryptocurrency note in a UTXO-based system. Without relying on any triggering mechanism, event processing is separated from conditional coin transaction processing, so conditional notes can be transferred freely and asynchronously, with asset values conditional on the linked event outcomes. This enables free trade of conditional assets and prevents assets from being locked. We demonstrate confidential conditional coins by extending the Zerocoin data model and protocol, implemented and evaluated using xJsnark.'
 tags:
 - Blockchain
 - Cryptocurrency

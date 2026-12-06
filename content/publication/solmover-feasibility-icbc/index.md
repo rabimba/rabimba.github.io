@@ -10,6 +10,7 @@ publishDate: '2024-05-01T00:00:00Z'
 citations: 6
 publication_types:
 - '1'
+status: published
 publication: 2024 IEEE International Conference on Blockchain and Cryptocurrency (ICBC)
 publication_short: IEEE ICBC 2024
 abstract: We investigate the feasibility of employing large language models (LLMs)
@@ -30,6 +31,8 @@ tags:
 - First Author
 featured: false
 links:
+- name: PDF
+  url: /uploads/publications/solmover-feasibility-icbc.pdf
 - name: DOI
   url: https://doi.org/10.1109/ICBC59979.2024.10634392
 bibtex: "@inproceedings{karanjai2024,\n  title={SolMover: Feasibility of Using LLMs\

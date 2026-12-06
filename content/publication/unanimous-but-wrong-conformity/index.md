@@ -11,10 +11,10 @@ doi: ''
 publishDate: '2026-10-01T00:00:00Z'
 publication_types:
 - '3'
-publication: AAAI 2027 (Under Review)
-publication_short: AAAI 2027 (Under Review)
-abstract: 'Preprint: How conformity pressure in multi-agent LLM audit deliberation
-  produces unanimous but incorrect verdicts.'
+status: under-review
+publication: Manuscript under review
+publication_short: Manuscript under review
+abstract: 'Under review: how conformity pressure in multi-agent LLM audit deliberation can produce unanimous but wrong verdicts, and what breaks it.'
 tags:
 - Agents
 - Multi-Agent Systems

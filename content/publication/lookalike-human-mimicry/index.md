@@ -9,6 +9,7 @@ publishDate: '2024-03-16T00:00:00Z'
 citations: 4
 publication_types:
 - '3'
+status: preprint
 publication: arXiv preprint arXiv:2403.10824
 publication_short: arXiv
 abstract: Artificial General Intelligence falls short when communicating role specific

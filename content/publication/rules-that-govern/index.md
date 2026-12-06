@@ -11,10 +11,10 @@ doi: ''
 publishDate: '2026-01-01T00:00:00Z'
 publication_types:
 - '3'
-publication: EMNLP 2026 (Under Review)
-publication_short: EMNLP 2026 (Under Review)
-abstract: 'Preprint: Detailed modeling of rules and policy properties that constrain
-  multi-agent discussion spaces.'
+status: under-review
+publication: Manuscript under review
+publication_short: Manuscript under review
+abstract: 'Under review: a per-property analysis of the rules and policy properties that govern multi-agent LLM deliberation quality.'
 tags:
 - Agents
 - Multi-Agent Systems

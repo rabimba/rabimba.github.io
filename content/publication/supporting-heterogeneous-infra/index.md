@@ -15,8 +15,9 @@ publishDate: '2023-05-01T00:00:00Z'
 citations: 12
 publication_types:
 - '1'
-publication: ACM AsiaCCS 2023
-publication_short: ACM AsiaCCS 2023
+status: published
+publication: BSCI Workshop @ ACM AsiaCCS 2023
+publication_short: BSCI @ AsiaCCS 2023
 abstract: Trusted execution environment (TEE) technology has found many applications
   in mitigating various security risks in an efficient manner, which is attractive
   for critical infrastructure protection. First, the natural of critical infrastructure

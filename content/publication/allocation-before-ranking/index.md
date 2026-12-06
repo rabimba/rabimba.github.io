@@ -14,8 +14,9 @@ doi: ''
 publishDate: '2026-08-03T00:00:00Z'
 publication_types:
 - '3'
-publication: NeurIPS 2026 (Under Review)
-publication_short: NeurIPS 2026 (Under Review)
+status: under-review
+publication: Manuscript under review
+publication_short: Under review
 abstract: 'Token compression in OmniLLMs is typically posed as a single saliency-ranking
   problem: score each multimodal token, keep the top-K. We argue this abstraction
   is mis-specified. The same attention score simultaneously decides two things: how

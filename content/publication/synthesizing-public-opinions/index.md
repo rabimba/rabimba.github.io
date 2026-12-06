@@ -15,6 +15,7 @@ publishDate: '2025-04-01T00:00:00Z'
 citations: 11
 publication_types:
 - '1'
+status: published
 publication: ICEDEG 2025
 publication_short: ICEDEG 2025
 abstract: 'This paper investigates the use of Large Language Models (LLMs) to synthesize

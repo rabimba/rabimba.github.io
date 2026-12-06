@@ -5,7 +5,7 @@ authors:
 - Rabimba Karanjai
 - Yang Lu
 - Richard Williamson
-- Hemanth Hm
+- Hemanth Hegadehalli Madhavarao
 - Prakhar Mehrotra
 - Lei Xu
 - Weidong Shi
@@ -14,6 +14,7 @@ doi: ''
 publishDate: '2026-08-18T00:00:00Z'
 publication_types:
 - '1'
+status: accepted
 publication: BRAINS 2026 (To appear)
 publication_short: BRAINS 2026
 abstract: Autonomous AI agents are emerging as interfaces for decentralized finance
@@ -43,7 +44,7 @@ links:
   url: https://arxiv.org/pdf/2608.17220
 bibtex: "@inproceedings{karanjai2026,\n  title={PACE: Policy-Attested Contract Execution\
   \ for Safe AI Agents in Decentralized Finance},\n  author={Karanjai, Rabimba and\
-  \ Lu, Yang and Williamson, Richard and Hm, Hemanth and Mehrotra, Prakhar and Xu,\
+  \ Lu, Yang and Williamson, Richard and Madhavarao, Hemanth Hegadehalli and Mehrotra, Prakhar and Xu,\
   \ Lei and Shi, Weidong},\n  booktitle={BRAINS 2026 (To appear)},\n  year={2026},\n\
   \  eprint={2608.17220},\n  archivePrefix={arXiv}\n}"
 ---

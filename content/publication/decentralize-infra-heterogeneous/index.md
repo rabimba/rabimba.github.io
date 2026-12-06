@@ -14,6 +14,7 @@ publishDate: '2023-05-01T00:00:00Z'
 citations: 11
 publication_types:
 - '1'
+status: published
 publication: IEEE ICBC 2023
 publication_short: IEEE ICBC 2023
 abstract: Trusted execution environment (TEE) technology has many uses, such as protecting

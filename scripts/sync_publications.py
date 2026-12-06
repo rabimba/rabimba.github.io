@@ -159,6 +159,23 @@ def fetch_openalex():
     return out
 
 
+def doi_belongs_to_author(doi, surname="karanjai"):
+    """Verify via Crossref that a DOI's author list contains the given surname.
+
+    Returns True only on a positive match; returns False on any error or
+    non-match (fail closed). Prevents assigning publisher DOIs of same-titled
+    works by other authors (observed: OpenAlex merged-record mismatch).
+    """
+    try:
+        r = http_get(f"https://api.crossref.org/works/{doi}", timeout=30)
+        if r.status_code != 200:
+            return False
+        authors = r.json().get("message", {}).get("author", [])
+        return any(surname in (a.get("family") or "").lower() for a in authors)
+    except Exception:
+        return False
+
+
 def reconstruct_abstract(inv):
     if not inv:
         return ""
@@ -331,22 +348,25 @@ def enrich_existing(feed_works, dry_run=False):
             )
             if best_doi:
                 doi_url = f"https://doi.org/{best_doi}"
-                if re.search(r"^links:\s*\n", updated, re.M):
-                    updated = re.sub(
-                        r"^(links:\s*\n)",
-                        f"\\1- name: DOI\n  url: {doi_url}\n",
-                        updated,
-                        count=1,
-                        flags=re.M,
-                    )
+                if not doi_belongs_to_author(best_doi):
+                    print(f"  SKIP-DOI [{d}] {best_doi} (not authored by site owner per Crossref)")
                 else:
-                    updated = re.sub(
-                        r"\n---\s*$",
-                        f"\nlinks:\n- name: DOI\n  url: {doi_url}\n---\n",
-                        updated,
-                        count=1,
-                    )
-                changes.append(f"DOI={best_doi}")
+                    if re.search(r"^links:\s*\n", updated, re.M):
+                        updated = re.sub(
+                            r"^(links:\s*\n)",
+                            f"\\1- name: DOI\n  url: {doi_url}\n",
+                            updated,
+                            count=1,
+                            flags=re.M,
+                        )
+                    else:
+                        updated = re.sub(
+                            r"\n---\s*$",
+                            f"\nlinks:\n- name: DOI\n  url: {doi_url}\n---\n",
+                            updated,
+                            count=1,
+                        )
+                    changes.append(f"DOI={best_doi}")
 
         # 2. Enrich missing arXiv link
         if "arxiv.org" not in updated.lower():

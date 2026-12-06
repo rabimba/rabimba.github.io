@@ -13,6 +13,7 @@ publishDate: '2026-08-01T00:00:00Z'
 citations: 1
 publication_types:
 - '1'
+status: published
 publication: 35th USENIX Security Symposium (USENIX Security 2026)
 publication_short: USENIX Security 2026
 abstract: 'Large Language Models are increasingly deployed in Security Operations
@@ -35,7 +36,6 @@ tags:
 - LLMs
 - Network Security
 - First Author
-- Distinguished
 featured: true
 links:
 - name: Video

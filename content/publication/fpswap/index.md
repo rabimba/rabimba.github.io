@@ -14,6 +14,7 @@ publishDate: '2022-06-21T00:00:00Z'
 citations: 1
 publication_types:
 - '3'
+status: preprint
 publication: Available at SSRN 4141949
 publication_short: SSRN Preprint
 abstract: Recently, cryptocurrencies have been introduced to enhance the privacy provided

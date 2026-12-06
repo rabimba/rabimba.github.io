@@ -14,10 +14,10 @@ publishDate: '2021-06-01T00:00:00Z'
 citations: 21
 publication_types:
 - '1'
+status: published
 publication: ACM DEBS 2021
 publication_short: ACM DEBS 2021
-abstract: We build an asynchronous event-driven system to schedule and execute smart
-  contract actions, increasing ledger throughput.
+abstract: 'Blockchain-based smart contract platforms have traditionally employed a transaction-driven execution model. We present EDSC, an event-driven framework for smart contract execution that tackles scalability and performance challenges. Based on the Ethereum template and readily portable to other platforms, our experimental implementation shows on average 2.2 to 4.6 times reduced total latency for event-triggered smart contracts, demonstrating effectiveness for time-sensitive applications. We also analyze the design''s security aspects and demonstrate utility through use cases.'
 tags:
 - Blockchain
 - Event Driven

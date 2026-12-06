@@ -12,19 +12,10 @@ publishDate: '2024-03-01T00:00:00Z'
 citations: 3
 publication_types:
 - '1'
+status: published
 publication: ACM SAC 2024
 publication_short: ACM SAC 2024
-abstract: Function-as-a-Service (FaaS) offers a streamlined cloud computing paradigm,
-  but existing centralized systems suffer from vendor lock-in and single points of
-  failure. We propose DeFaaS, a decentralized FaaS system leveraging blockchain technology
-  and decentralized API management. DeFaaS addresses these limitations by establishing
-  a secure, transparent registry of functions on a blockchain and enabling applications
-  to discover and invoke them. This approach fosters scalability, flexibility, enhanced
-  security, and improved reliability. Furthermore, DeFaaS's architecture extends beyond
-  decentralized FaaS, supporting other distributed computing scenarios like dApps,
-  volunteer computing, and multi-cloud service meshes. DeFaaS represents a significant
-  advancement in decentralized computing with the potential to unlock a multitude
-  of novel applications and use cases.
+abstract: 'Most existing FaaS systems are centralized, binding users to a single provider and creating a single point of failure. We propose DeFaaS, which uses blockchain and decentralized API management to build a decentralized FaaS system across multiple clouds. DeFaaS maintains a blockchain-based decentralized registry of available functions and manages their execution; applications discover and invoke functions securely and transparently. Beyond decentralized FaaS, DeFaaS supports dApps, volunteer computing, and multi-cloud service mesh scenarios.'
 tags:
 - Decentralized Systems
 - FaaS

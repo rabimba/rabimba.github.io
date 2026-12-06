@@ -8,10 +8,10 @@ doi: ''
 publishDate: '2024-05-01T00:00:00Z'
 publication_types:
 - '1'
+status: published
 publication: 3rd Annual AI in Health Conference, Rice University
 publication_short: 3rd Annual AI in Health Conference, Rice University
-abstract: 'Workshop Paper: We address medical hallucination mitigation in conversational
-  diagnostic models through structured knowledge reinforcement.'
+abstract: 'Workshop presentation (3rd Annual AI in Health Conference, Ken Kennedy Institute, Rice University, 2024): mitigating hallucinations in conversational AI-driven medical diagnostic models through structured knowledge reinforcement.'
 tags:
 - AI
 - Health

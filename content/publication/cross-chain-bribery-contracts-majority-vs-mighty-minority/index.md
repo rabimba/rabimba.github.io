@@ -12,6 +12,7 @@ doi: ''
 publishDate: '2023-06-08T00:00:00Z'
 publication_types:
 - '3'
+status: preprint
 publication: arXiv preprint arXiv:2306.07984
 publication_short: arXiv
 abstract: 'Bribery is a perilous issue in the real world, especially in an economical
@@ -32,8 +33,6 @@ tags:
 - Smart Contracts
 featured: false
 links:
-- name: DOI
-  url: https://doi.org/10.1007/978-3-030-24299-2_11
 - name: arXiv
   url: https://arxiv.org/pdf/2306.07984
 bibtex: "@misc{tran2023,\n  title={Cross Chain Bribery Contracts: Majority vs Mighty\

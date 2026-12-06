@@ -1,5 +1,5 @@
 ---
-title: Smart Contract Code Translation based on Concepts
+title: 'SolMover: Smart Contract Code Translation Based on Concepts'
 authors:
 - Rabimba Karanjai
 - Lei Xu
@@ -10,8 +10,9 @@ publishDate: '2024-11-01T00:00:00Z'
 citations: 13
 publication_types:
 - '1'
-publication: ACM Foundations of Software Engineering (FSE) 2024
-publication_short: ACM Foundations of Software Engineering (FSE) 2024
+status: published
+publication: ACM International Conference on AI-Powered Software (AIware @ FSE) 2024
+publication_short: AIware @ FSE 2024
 abstract: The advent of large language models (LLMs) has marked a significant milestone
   in the realm of artificial intelligence, with their capabilities often matching
   or surpassing human expertise in various domains. Among these achievements, their
@@ -38,7 +39,6 @@ tags:
 - Blockchain
 - Code Translation
 - First Author
-- Distinguished
 featured: true
 links:
 - name: PDF

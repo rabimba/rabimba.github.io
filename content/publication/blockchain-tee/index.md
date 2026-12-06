@@ -14,10 +14,10 @@ publishDate: '2021-11-01T00:00:00Z'
 citations: 17
 publication_types:
 - '1'
+status: published
 publication: ACM HASP 2021
 publication_short: ACM HASP 2021
-abstract: We survey the integration of TEEs in smart contract execution environments,
-  identifying practical security pitfalls and performance trade-offs.
+abstract: 'Modern computer systems rely on large trusted computing bases (TCBs). To address TCB bloating, hardware vendors have developed trusted execution environments (TEEs) in which critical software can execute securely in isolation, even when the host OS is compromised. This promise has driven adoption for access control, PKI, and IoT use cases, including blockchain-related applications — but not without implementation challenges and pitfalls. We examine the assumptions, security models, and operational environments of proposed TEE use cases for blockchain-based applications, identifying open challenges and opportunities for the hardware TEE research community.'
 tags:
 - TEE
 - Blockchain
