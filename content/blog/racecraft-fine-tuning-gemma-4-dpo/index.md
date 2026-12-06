@@ -4,6 +4,7 @@ date: '2026-08-02T00:00:00Z'
 publishDate: '2026-08-02T00:00:00Z'
 authors:
 - admin
+summary: 'How we distilled expert human motorsport coaching into a 12MB Gemma 4 LoRA adapter using Direct Preference Optimization (DPO)—cutting NPU TTFT to 149ms and locking sub-5-word root-cause cues at high speed.'
 tags:
 - AI
 - android
@@ -15,8 +16,8 @@ tags:
 - techspeaker
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2026/08/racecraft-fine-tuning-gemma-4-with-dpo.html
+    url: https://blog.rabimba.fyi/2026/08/racecraft-fine-tuning-gemma-4-with-dpo.html
 type: blog
 ---
 
-[Read full post →](https://rkrants.blogspot.com/2026/08/racecraft-fine-tuning-gemma-4-with-dpo.html)
+[Read full post →](https://blog.rabimba.fyi/2026/08/racecraft-fine-tuning-gemma-4-with-dpo.html)

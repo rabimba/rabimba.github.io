@@ -10,8 +10,8 @@ tags:
 - Blog
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2018/11/visualizing-large-scale-uber-movement.html
+    url: https://blog.rabimba.fyi/2018/11/visualizing-large-scale-uber-movement.html
 type: blog
 ---
 
-[Read full post →](https://rkrants.blogspot.com/2018/11/visualizing-large-scale-uber-movement.html)
+[Read full post →](https://blog.rabimba.fyi/2018/11/visualizing-large-scale-uber-movement.html)

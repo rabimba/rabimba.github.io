@@ -13,8 +13,8 @@ tags:
 - LLM
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2025/04/google-adk.html
+    url: https://blog.rabimba.fyi/2025/04/google-adk.html
 type: blog
 ---
 
-[Read full post →](https://rkrants.blogspot.com/2025/04/google-adk.html)
+[Read full post →](https://blog.rabimba.fyi/2025/04/google-adk.html)

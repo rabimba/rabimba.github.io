@@ -9,8 +9,8 @@ tags:
 - Blog
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2026/05/the-hidden-performance-trap-in-causal.html
+    url: https://blog.rabimba.fyi/2026/05/the-hidden-performance-trap-in-causal.html
 type: blog
 ---
 
-[Read full post →](https://rkrants.blogspot.com/2026/05/the-hidden-performance-trap-in-causal.html)
+[Read full post →](https://blog.rabimba.fyi/2026/05/the-hidden-performance-trap-in-causal.html)

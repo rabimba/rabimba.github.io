@@ -14,9 +14,9 @@ tags:
 - VS Code
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2025/11/colab-gpu-in-vs-code.html
+    url: https://blog.rabimba.fyi/2025/11/colab-gpu-in-vs-code.html
 type: blog
 ---
 
 
-[Read full post →](https://rkrants.blogspot.com/2025/11/colab-gpu-in-vs-code.html)
+[Read full post →](https://blog.rabimba.fyi/2025/11/colab-gpu-in-vs-code.html)

@@ -10,8 +10,8 @@ tags:
 - Blog
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2026/06/the-blind-spot-horizon-why-your-ai.html
+    url: https://blog.rabimba.fyi/2026/06/the-blind-spot-horizon-why-your-ai.html
 type: blog
 ---
 
-[Read full post →](https://rkrants.blogspot.com/2026/06/the-blind-spot-horizon-why-your-ai.html)
+[Read full post →](https://blog.rabimba.fyi/2026/06/the-blind-spot-horizon-why-your-ai.html)

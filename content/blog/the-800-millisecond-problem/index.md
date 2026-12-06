@@ -13,10 +13,10 @@ tags:
 - story
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2026/06/the-800-millisecond-problem.html
+    url: https://blog.rabimba.fyi/2026/06/the-800-millisecond-problem.html
 type: blog
 ---
 
 
 
-[Read full post →](https://rkrants.blogspot.com/2026/06/the-800-millisecond-problem.html)
+[Read full post →](https://blog.rabimba.fyi/2026/06/the-800-millisecond-problem.html)

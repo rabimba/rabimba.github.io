@@ -23,7 +23,7 @@ links:
 - icon: blog
   icon_pack: fas
   name: Blog Post
-  url: https://rkrants.blogspot.com/2026/05/my-partners-mri-didnt-come-with-manual.html
+  url: https://blog.rabimba.fyi/2026/05/my-partners-mri-didnt-come-with-manual.html
 ---
 
 Dr.MRI.AI is a web-based DICOM viewer built on a simple observation: the hard part of medical AI isn't the model, it's knowing what to send it. A typical MRI study contains 200+ slices, but only a handful carry the signal. Dr.MRI.AI plans the slice selection before any multimodal analysis runs.

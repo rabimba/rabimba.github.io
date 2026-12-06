@@ -10,8 +10,8 @@ tags:
 - Blog
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2024/03/moviebuff-dive-deeper-into-movies-with.html
+    url: https://blog.rabimba.fyi/2024/03/moviebuff-dive-deeper-into-movies-with.html
 type: blog
 ---
 
-[Read full post →](https://rkrants.blogspot.com/2024/03/moviebuff-dive-deeper-into-movies-with.html)
+[Read full post →](https://blog.rabimba.fyi/2024/03/moviebuff-dive-deeper-into-movies-with.html)

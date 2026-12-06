@@ -11,8 +11,8 @@ tags:
 - censorship
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2019/08/blocking-communication-breaking-out.html
+    url: https://blog.rabimba.fyi/2019/08/blocking-communication-breaking-out.html
 type: blog
 ---
 
-[Read full post →](https://rkrants.blogspot.com/2019/08/blocking-communication-breaking-out.html)
+[Read full post →](https://blog.rabimba.fyi/2019/08/blocking-communication-breaking-out.html)

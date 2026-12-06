@@ -24,7 +24,7 @@ links:
 - name: Google Developers Blog
   url: https://developers.googleblog.com/bridging-the-domain-gap-ai-race-coach-built-with-antigravity-and-gemini/
 - name: My Blog Post
-  url: https://rkrants.blogspot.com/2026/06/racecraft-project-koru-prologue-origin.html
+  url: https://blog.rabimba.fyi/2026/06/racecraft-project-koru-prologue-origin.html
 - name: Trustable AI Codelab
   url: https://codelabs.developers.google.com/codelabs/trustable-at-100-mph#0
 ---

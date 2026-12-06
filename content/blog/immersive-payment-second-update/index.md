@@ -4,14 +4,13 @@ date: '2022-01-12T00:00:00Z'
 publishDate: '2022-01-12T00:00:00Z'
 authors:
 - admin
-summary: This is the second update to the Immersive Payment project update under the Grant For Web Fellowship. You can read the last report here:&nbsp; /blog/immersive-payment-first-update/
-  Background Technically, WebXR is a device API that makes it possible to distribute VR/AR...
+summary: 'Second update on the Immersive Payment project under the Grant for the Web fellowship — progress on Web Monetization for immersive VR/AR content since the first report.'
 tags:
 - Blog
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2022/01/immersive-payment-second-update.html
+    url: https://blog.rabimba.fyi/2022/01/immersive-payment-second-update.html
 type: blog
 ---
 
-[Read full post →](https://rkrants.blogspot.com/2022/01/immersive-payment-second-update.html)
+[Read full post →](https://blog.rabimba.fyi/2022/01/immersive-payment-second-update.html)

@@ -13,8 +13,8 @@ tags:
 - google
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2025/04/deep-dive-into-google-agent-development.html
+    url: https://blog.rabimba.fyi/2025/04/deep-dive-into-google-agent-development.html
 type: blog
 ---
 
-[Read full post →](https://rkrants.blogspot.com/2025/04/deep-dive-into-google-agent-development.html)
+[Read full post →](https://blog.rabimba.fyi/2025/04/deep-dive-into-google-agent-development.html)

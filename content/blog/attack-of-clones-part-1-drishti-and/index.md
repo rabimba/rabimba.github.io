@@ -10,8 +10,8 @@ tags:
 - Blog
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2020/07/attack-of-clones-part-1-drishti-and.html
+    url: https://blog.rabimba.fyi/2020/07/attack-of-clones-part-1-drishti-and.html
 type: blog
 ---
 
-[Read full post →](https://rkrants.blogspot.com/2020/07/attack-of-clones-part-1-drishti-and.html)
+[Read full post →](https://blog.rabimba.fyi/2020/07/attack-of-clones-part-1-drishti-and.html)

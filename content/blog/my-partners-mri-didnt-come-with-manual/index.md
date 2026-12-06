@@ -4,17 +4,17 @@ date: '2026-05-18T00:00:00Z'
 publishDate: '2026-05-18T00:00:00Z'
 authors:
 - admin
-summary: 'The other was a flimsy paper sleeve containing a CD-ROM. This, we were told, held the actual images from her MRI scan. The ground truth. And we couldn''t even look at it.'
+summary: 'It started with two envelopes. One contained a single sheet of paper, a radiologist''s report for my friend. It was a wall of text that might as well have been written in another language.'
 tags:
 - AI
 - gemma4
 - MRI
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2026/05/my-partners-mri-didnt-come-with-manual.html
+    url: https://blog.rabimba.fyi/2026/05/my-partners-mri-didnt-come-with-manual.html
 type: blog
 ---
 
 
 
-[Read full post →](https://rkrants.blogspot.com/2026/05/my-partners-mri-didnt-come-with-manual.html)
+[Read full post →](https://blog.rabimba.fyi/2026/05/my-partners-mri-didnt-come-with-manual.html)

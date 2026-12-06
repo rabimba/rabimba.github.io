@@ -18,8 +18,8 @@ tags:
 - Python Tutorial
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2025/06/from-models-to-agents-shipping.html
+    url: https://blog.rabimba.fyi/2025/06/from-models-to-agents-shipping.html
 type: blog
 ---
 
-[Read full post →](https://rkrants.blogspot.com/2025/06/from-models-to-agents-shipping.html)
+[Read full post →](https://blog.rabimba.fyi/2025/06/from-models-to-agents-shipping.html)

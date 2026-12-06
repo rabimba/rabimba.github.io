@@ -10,8 +10,8 @@ tags:
 - Blog
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2025/11/the-context-trap-why-scaling-laws-cant.html
+    url: https://blog.rabimba.fyi/2025/11/the-context-trap-why-scaling-laws-cant.html
 type: blog
 ---
 
-[Read full post →](https://rkrants.blogspot.com/2025/11/the-context-trap-why-scaling-laws-cant.html)
+[Read full post →](https://blog.rabimba.fyi/2025/11/the-context-trap-why-scaling-laws-cant.html)

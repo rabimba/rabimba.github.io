@@ -13,13 +13,13 @@ tags:
 - google-io
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2026/06/racecraft-project-koru-prologue-origin.html
+    url: https://blog.rabimba.fyi/2026/06/racecraft-project-koru-prologue-origin.html
 type: blog
 ---
 
 I wrote about Project Koru (Racecraft) and how we built an AI Race Coach at Sonoma Raceway with Google Developer Experts. The post covers the origin story, the technical stack, and what we learned building real-time AI coaching at 100 mph.
 
-[Read full post →](https://rkrants.blogspot.com/2026/06/racecraft-project-koru-prologue-origin.html)
+[Read full post →](https://blog.rabimba.fyi/2026/06/racecraft-project-koru-prologue-origin.html)
 
 Featured by Google:
 

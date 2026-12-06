@@ -9,10 +9,10 @@ tags:
 - Blog
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2026/04/the-gemma-4-e2b-fine-tuning-cookbook.html
+    url: https://blog.rabimba.fyi/2026/04/the-gemma-4-e2b-fine-tuning-cookbook.html
 type: blog
 ---
 
 
 
-[Read full post →](https://rkrants.blogspot.com/2026/04/the-gemma-4-e2b-fine-tuning-cookbook.html)
+[Read full post →](https://blog.rabimba.fyi/2026/04/the-gemma-4-e2b-fine-tuning-cookbook.html)

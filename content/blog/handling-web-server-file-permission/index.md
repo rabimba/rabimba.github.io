@@ -10,8 +10,8 @@ tags:
 - Blog
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2020/06/handling-web-server-file-permission.html
+    url: https://blog.rabimba.fyi/2020/06/handling-web-server-file-permission.html
 type: blog
 ---
 
-[Read full post →](https://rkrants.blogspot.com/2020/06/handling-web-server-file-permission.html)
+[Read full post →](https://blog.rabimba.fyi/2020/06/handling-web-server-file-permission.html)

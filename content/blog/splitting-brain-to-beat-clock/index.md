@@ -14,10 +14,10 @@ tags:
 - story
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2026/06/splitting-brain-to-beat-clock.html
+    url: https://blog.rabimba.fyi/2026/06/splitting-brain-to-beat-clock.html
 type: blog
 ---
 
 
 
-[Read full post →](https://rkrants.blogspot.com/2026/06/splitting-brain-to-beat-clock.html)
+[Read full post →](https://blog.rabimba.fyi/2026/06/splitting-brain-to-beat-clock.html)

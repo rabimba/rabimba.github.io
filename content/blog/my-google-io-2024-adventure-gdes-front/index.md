@@ -9,10 +9,10 @@ tags:
 - Blog
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2024/06/my-google-io-2024-adventure-gdes-front.html
+    url: https://blog.rabimba.fyi/2024/06/my-google-io-2024-adventure-gdes-front.html
 type: blog
 ---
 
 
 
-[Read full post →](https://rkrants.blogspot.com/2024/06/my-google-io-2024-adventure-gdes-front.html)
+[Read full post →](https://blog.rabimba.fyi/2024/06/my-google-io-2024-adventure-gdes-front.html)

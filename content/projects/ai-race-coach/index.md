@@ -20,7 +20,7 @@ links:
 - icon: blog
   icon_pack: fas
   name: Origin Story
-  url: https://rkrants.blogspot.com/2026/06/racecraft-project-koru-prologue-origin.html
+  url: https://blog.rabimba.fyi/2026/06/racecraft-project-koru-prologue-origin.html
 - icon: terminal
   icon_pack: fas
   name: Codelab

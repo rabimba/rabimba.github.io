@@ -14,10 +14,10 @@ tags:
 - story
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2026/06/teaching-coach-to-read-driver.html
+    url: https://blog.rabimba.fyi/2026/06/teaching-coach-to-read-driver.html
 type: blog
 ---
 
 
 
-[Read full post →](https://rkrants.blogspot.com/2026/06/teaching-coach-to-read-driver.html)
+[Read full post →](https://blog.rabimba.fyi/2026/06/teaching-coach-to-read-driver.html)

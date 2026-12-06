@@ -4,15 +4,15 @@ date: '2026-03-23T00:00:00Z'
 publishDate: '2026-03-23T00:00:00Z'
 authors:
 - admin
-summary: End-to-End Gemma 2B LoRA Fine-Tuning and Serving on GPU &amp TPU If you have ever prototyped a Large Language Model LLM on your local GPU and then s......
+summary: 'End-to-end Gemma 2B LoRA fine-tuning and serving across GPU and TPU — if you have prototyped an LLM on a local GPU and then stared at a TPU quota page wondering where to start, this walkthrough is for you.'
 tags:
 - Blog
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2026/03/write-once-scale-everywhere.html
+    url: https://blog.rabimba.fyi/2026/03/write-once-scale-everywhere.html
 type: blog
 ---
 
 
 
-[Read full post →](https://rkrants.blogspot.com/2026/03/write-once-scale-everywhere.html)
+[Read full post →](https://blog.rabimba.fyi/2026/03/write-once-scale-everywhere.html)

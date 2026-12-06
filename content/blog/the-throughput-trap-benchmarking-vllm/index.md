@@ -19,8 +19,8 @@ tags:
 - XLA
 links:
   - type: site
-    url: https://rkrants.blogspot.com/2026/06/the-throughput-trap-benchmarking-vllm.html
+    url: https://blog.rabimba.fyi/2026/06/the-throughput-trap-benchmarking-vllm.html
 type: blog
 ---
 
-[Read full post →](https://rkrants.blogspot.com/2026/06/the-throughput-trap-benchmarking-vllm.html)
+[Read full post →](https://blog.rabimba.fyi/2026/06/the-throughput-trap-benchmarking-vllm.html)

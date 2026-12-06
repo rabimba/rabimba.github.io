@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sync blog posts from Blogger Atom feed (rkrants.blogspot.com) into content/blog/.
+"""Sync blog posts from Blogger Atom feed (blog.rabimba.fyi) into content/blog/.
 
 Fetches recent posts from Blogger, skips posts already present in content/blog/
 (while repairing any corrupted CSS/HTML-comment summaries in existing posts),
@@ -19,9 +19,9 @@ import xml.etree.ElementTree as ET
 
 import requests
 
-BLOG_FEED_URL = "https://www.blogger.com/feeds/3488546968680955600/posts/default?max-results=50"
+BLOG_FEED_URL = "https://www.blogger.com/feeds/3488546968680955600/posts/default"
 BLOG_DIR = os.path.join(os.path.dirname(__file__), "..", "content", "blog")
-HEADERS = {"User-Agent": "rabimba-site-blog-sync/1.0 (mailto:contact@rabimba.me)"}
+HEADERS = {"User-Agent": "rabimba-site-blog-sync/1.1 (+https://rabimba.fyi)"}
 INSECURE = False
 
 CORRUPT_SUMMARY_PATTERNS = [
@@ -104,38 +104,51 @@ def is_corrupt_summary(s):
 
 
 def fetch_blogger_feed():
-    r = http_get(BLOG_FEED_URL)
-    r.raise_for_status()
-    root = ET.fromstring(r.content)
+    """Fetch the full Blogger feed with pagination.
+
+    Blogger silently caps full-content responses (~38 entries regardless of
+    max-results), so we page with start-index until an empty page returns.
+    """
     ns = {"atom": "http://www.w3.org/2005/Atom"}
     posts = []
-    for entry in root.findall("atom:entry", ns):
-        title_el = entry.find("atom:title", ns)
-        pub_el = entry.find("atom:published", ns)
-        content_el = entry.find("atom:content", ns)
-        title = html.unescape(" ".join((title_el.text if title_el is not None and title_el.text else "").split()))
-        if not title:
-            continue
-        published = (pub_el.text if pub_el is not None and pub_el.text else "2026-01-01")[:10]
-        raw_html = content_el.text if content_el is not None and content_el.text else ""
-        alt_url = ""
-        for link in entry.findall("atom:link", ns):
-            if link.attrib.get("rel") == "alternate":
-                alt_url = link.attrib.get("href", "")
-                break
-        tags = [
-            c.attrib.get("term").strip()
-            for c in entry.findall("atom:category", ns)
-            if c.attrib.get("term")
-        ]
-        posts.append({
-            "title": title,
-            "date": published,
-            "url": alt_url,
-            "tags": tags or ["Blog"],
-            "summary": extract_summary(raw_html, title),
-            "image_url": extract_first_image(raw_html),
-        })
+    start = 1
+    while True:
+        # Blogger caps full-content pages (~38 entries) regardless of
+        # max-results; keep paging until an empty page comes back.
+        r = http_get(BLOG_FEED_URL, params={"max-results": 150, "start-index": start})
+        r.raise_for_status()
+        root = ET.fromstring(r.content)
+        entries = root.findall("atom:entry", ns)
+        if not entries:
+            break
+        for entry in entries:
+            title_el = entry.find("atom:title", ns)
+            pub_el = entry.find("atom:published", ns)
+            content_el = entry.find("atom:content", ns)
+            title = html.unescape(" ".join((title_el.text if title_el is not None and title_el.text else "").split()))
+            if not title:
+                continue
+            published = (pub_el.text if pub_el is not None and pub_el.text else "2026-01-01")[:10]
+            raw_html = content_el.text if content_el is not None and content_el.text else ""
+            alt_url = ""
+            for link in entry.findall("atom:link", ns):
+                if link.attrib.get("rel") == "alternate":
+                    alt_url = link.attrib.get("href", "")
+                    break
+            tags = [
+                c.attrib.get("term").strip()
+                for c in entry.findall("atom:category", ns)
+                if c.attrib.get("term")
+            ]
+            posts.append({
+                "title": title,
+                "date": published,
+                "url": alt_url,
+                "tags": tags or ["Blog"],
+                "summary": extract_summary(raw_html, title),
+                "image_url": extract_first_image(raw_html),
+            })
+        start += len(entries)
     return posts
 
 
@@ -253,17 +266,29 @@ def main():
     by_url, by_norm_title = existing_blog_index()
     used_slugs = set(os.listdir(BLOG_DIR)) if os.path.isdir(BLOG_DIR) else set()
 
+    # Never backfill older than the oldest post already on the site
+    # (the pre-2018-11 archive is intentionally excluded).
+    existing_dates = []
+    for f in list(by_url.values()) + list(by_norm_title.values()):
+        txt = open(f, encoding="utf-8").read()
+        dm = re.search(r"^date:\s*'?(\d{4}-\d{2}-\d{2})", txt, re.M)
+        if dm:
+            existing_dates.append(dm.group(1))
+    min_existing = min(existing_dates) if existing_dates else "0000-00-00"
+
     new_count = 0
     repaired_count = 0
 
     for p in posts:
         existing_file = match_existing_file(p, by_url, by_norm_title)
         if existing_file:
-            # Check if existing file has a corrupt summary we can repair
+            # Repair corrupt summaries, and backfill a summary when the page
+            # has none at all (older syncs could emit pages without one).
             txt = open(existing_file, encoding="utf-8").read()
             sm = re.search(r"^summary:\s*([^\n]+(?:\n  [^\n]+)*)", txt, re.M)
             cur_sum = sm.group(1).strip().strip("'\"") if sm else ""
-            if sm and is_corrupt_summary(cur_sum) and p.get("summary") and not is_corrupt_summary(p["summary"]):
+            good_new = p.get("summary") and not is_corrupt_summary(p["summary"])
+            if sm and is_corrupt_summary(cur_sum) and good_new:
                 clean_sum = p["summary"].replace("'", "''")
                 updated = re.sub(r"^summary:\s*[^\n]+(?:\n  [^\n]+)*", f"summary: '{clean_sum}'", txt, count=1, flags=re.M)
                 if updated != txt:
@@ -273,9 +298,21 @@ def main():
                     if not args.dry_run:
                         with open(existing_file, "w", encoding="utf-8") as out_f:
                             out_f.write(updated)
+            elif not sm and good_new:
+                clean_sum = p["summary"].replace("'", "''")
+                updated = re.sub(r"^(authors:\n(?:- [^\n]+\n)+)", f"\\1summary: '{clean_sum}'\n", txt, count=1, flags=re.M)
+                if updated != txt:
+                    repaired_count += 1
+                    slug_name = os.path.basename(os.path.dirname(existing_file))
+                    print(f"  BACKFILL-SUMMARY [{slug_name}]")
+                    if not args.dry_run:
+                        with open(existing_file, "w", encoding="utf-8") as out_f:
+                            out_f.write(updated)
             continue
 
         slug = make_slug(p["title"], p.get("url") or "")
+        if p["date"] < min_existing:
+            continue
         base, i = slug, 2
         while slug in used_slugs:
             slug = f"{base}-{i}"
