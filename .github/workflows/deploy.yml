@@ -47,17 +47,13 @@ jobs:
 
     - name: Install dependencies
       run: |
-        # Install Tailwind CLI if package.json exists
+        # Install Tailwind CLI if package.json exists.
+        # .npmrc sets prefer-symlinked-executables=true so pnpm links
+        # node_modules/.bin/tailwindcss to the node script Hugo's
+        # css.TailwindCSS requires (gohugoio/hugo#14852).
         if [ -f "package.json" ]; then
           echo "Installing Tailwind dependencies..."
           pnpm install || npm install
-          # Hugo v0.161+ requires node_modules/.bin/tailwindcss to have a node shebang
-          mkdir -p node_modules/.bin
-          cat << 'EOF' > node_modules/.bin/tailwindcss
-#!/usr/bin/env node
-import "../@tailwindcss/cli/dist/index.mjs";
-EOF
-          chmod +x node_modules/.bin/tailwindcss
         fi
 
     - name: Setup Hugo
