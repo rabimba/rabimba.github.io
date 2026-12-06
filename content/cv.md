@@ -1,6 +1,6 @@
 ---
 title: Curriculum Vitae
-date: 2026-09-27
+date: 2026-12-06
 type: page
 ---
 
@@ -12,7 +12,7 @@ type: page
     <h1>Rabimba Karanjai</h1>
     <p class="cv-hero-tagline">Staff Agentic AI Researcher · PhD · Google Developer Expert</p>
     <div class="cv-hero-links">
-      <a href="/uploads/resume.pdf" class="cv-btn cv-btn-primary" target="_blank">
+      <a href="/uploads/resume.pdf?v=20261206" class="cv-btn cv-btn-primary" target="_blank">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
         Download Full CV (PDF)
       </a>
@@ -141,7 +141,7 @@ type: page
     <div class="cv-chapter-content">
       <div class="cv-chapter-year">2025 – Present</div>
       <h2>PayPal: Production AI at Scale</h2>
-      <p>Staff Agentic AI Researcher at <strong>PayPal Research</strong> (San Jose). Lead technical strategy for production-scale agentic AI: built a voice-to-voice model with <strong>NVIDIA</strong> and a frontier multimodal model with <strong>Google</strong> (lead author on both), invented the <strong>CM-DPO</strong> preference-optimization framework, and train frontier LLMs up to 120B parameters. Designed a multi-agent adversarial evaluation arena; filed 3 U.S. patents.</p>
+      <p>Staff Agentic AI Researcher at <strong>PayPal Research</strong> (San Jose). Lead technical strategy for 19 agentic AI and evaluation workstreams across PayPal AI Labs: built a sub-second full-duplex voice runtime with <strong>NVIDIA</strong> and camera/screen-grounded multimodal agent with <strong>Google</strong>, formulated <strong>SynPlan-R</strong> (verifier-grounded preference planner), and train frontier LLMs up to 120B parameters. Designed multi-agent adversarial evaluation arena; filed <strong>8 U.S. patent applications</strong> (5 First-Named incl. 1 Sole Inventor).</p>
       <div class="cv-chapter-tags">
         <span class="cv-tag">Voice Commerce</span>
         <span class="cv-tag">Agentic AI</span>
@@ -160,8 +160,8 @@ type: page
     <div class="cv-stat-label">Publications (41 published)</div>
   </div>
   <div class="cv-stat-card">
-    <div class="cv-stat-number">1 + 6</div>
-    <div class="cv-stat-label">US Patents (1 issued, 6 filed/pending)</div>
+    <div class="cv-stat-number">1 + 8</div>
+    <div class="cv-stat-label">US Patents (1 issued, 8 filed/pending)</div>
   </div>
   <div class="cv-stat-card">
     <div class="cv-stat-number">85+</div>
@@ -241,7 +241,7 @@ type: page
 <!-- CV Download CTA -->
 <div class="cv-cta">
   <p>Want the full detailed CV with publications, references, and complete work history?</p>
-  <a href="/uploads/resume.pdf" class="cv-btn cv-btn-primary" target="_blank">
+  <a href="/uploads/resume.pdf?v=20261206" class="cv-btn cv-btn-primary" target="_blank">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
     Download Full CV (PDF)
   </a>

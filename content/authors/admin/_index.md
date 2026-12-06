@@ -72,13 +72,13 @@ work:
     date_start: 2025-09-01
     date_end: ''
     summary: |
-      Lead the technical strategy and deployment of production-scale agentic AI systems on massive-scale multimodal data for user engagement and financial applications. Spearheaded an in-house voice-to-voice model with NVIDIA and a frontier multimodal model with Google (lead author on both). Designed an agentic development loop using novel preference optimization (CM-DPO), and built automated training, evaluation, and feedback pipelines for frontier LLMs up to 120B parameters. Designed a multi-agent adversarial evaluation arena for robustness benchmarking. Filed 3 U.S. patents in emerging AI technologies.
+      Lead the technical strategy and deployment of production-scale agentic AI systems on massive-scale multimodal data for user engagement and financial applications. Spearheaded an in-house voice-to-voice model with NVIDIA and a frontier multimodal model with Google (lead author on both). Designed an agentic development loop using novel preference optimization (CM-DPO), and built automated training, evaluation, and feedback pipelines for frontier LLMs up to 120B parameters. Designed a multi-agent adversarial evaluation arena for robustness benchmarking. Filed 8 U.S. patent applications in emerging AI technologies.
   - position: Research Assistant
     company_name: University of Houston
     company_url: 'https://www.uh.edu/'
     icon: ''
     date_start: 2021-09-01
-    date_end: 2026-08-31
+    date_end: 2025-07-31
     summary: |
       Conducted research in AI reasoning, smart contract translation, code generation, medical diagnosis, and decentralized infrastructures (DlaC, FaaS).
   - position: Senior Software Engineer
