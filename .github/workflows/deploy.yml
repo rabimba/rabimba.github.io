@@ -51,6 +51,13 @@ jobs:
         if [ -f "package.json" ]; then
           echo "Installing Tailwind dependencies..."
           pnpm install || npm install
+          # Hugo v0.161+ requires node_modules/.bin/tailwindcss to have a node shebang
+          mkdir -p node_modules/.bin
+          cat << 'EOF' > node_modules/.bin/tailwindcss
+#!/usr/bin/env node
+import "../@tailwindcss/cli/dist/index.mjs";
+EOF
+          chmod +x node_modules/.bin/tailwindcss
         fi
 
     - name: Setup Hugo
@@ -59,15 +66,12 @@ jobs:
         hugo-version: ${{ env.WC_HUGO_VERSION }}
         extended: true
 
-      # Cache dependencies (Go modules, node_modules) - stable, rarely changes
+      # Cache dependencies (Go modules) - stable, rarely changes
     - uses: actions/cache@v4
       with:
         path: |
           /tmp/hugo_cache_runner/
-          node_modules/
-          modules/*/node_modules/
-        key: ${{ runner.os }}-hugo-deps-${{ hashFiles('**/go.mod', '**/package-lock.json',
-          '**/pnpm-lock.yaml') }}
+        key: ${{ runner.os }}-hugo-deps-${{ hashFiles('**/go.mod') }}
         restore-keys: |
           ${{ runner.os }}-hugo-deps-
 
