@@ -14,4 +14,6 @@
 {{ if gt (len $upcoming) 3 }}
 <div style="text-align:center; margin-top: 1rem;"><a class="evt-link evt-link-secondary" href="/events/">All upcoming talks &rarr;</a></div>
 {{ end }}
+{{ else }}
+<p style="text-align:center; opacity:0.6;">No upcoming talks scheduled right now — see <a href="/events/">past talks and events</a>.</p>
 {{ end }}

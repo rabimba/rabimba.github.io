@@ -1,0 +1,3 @@
+{{/* Usage: {{< stat "publications.peer_reviewed" >}} — reads data/profile.yaml */}}
+{{- $parts := split (.Get 0) "." -}}
+{{- index site.Data.profile $parts -}}

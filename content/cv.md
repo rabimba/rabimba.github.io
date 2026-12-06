@@ -50,7 +50,7 @@ type: page
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
     </div>
     <div class="cv-chapter-content">
-      <div class="cv-chapter-year">2014 – 2015</div>
+      <div class="cv-chapter-year">2014</div>
       <h2>Watson & The Research Lab</h2>
       <p>Joined <strong>IBM T.J. Watson Research Lab</strong>. Embedded cognitive computing and NLP into Watson solutions. Trained custom NLP models before "LLM" was a buzzword.</p>
       <div class="cv-chapter-tags">
@@ -69,7 +69,7 @@ type: page
     <div class="cv-chapter-content">
       <div class="cv-chapter-year">2015 – 2018</div>
       <h2>VR, Browsers & a Master's Degree</h2>
-      <p>MS at <strong>Rice University</strong>. Research Assistant parallelizing JavaScript for VR headsets at Mozilla Research. Optimized WebGL and Three.js for wearable VR. Earned a Mozilla Research Fellowship.</p>
+      <p>MS at <strong>Rice University</strong> (advisor: Prof. Vivek Sarkar). Graduate Research Assistant on high-performance JavaScript parallelization; Research Associate at <strong>Mozilla Research</strong> optimizing WebGL and Three.js latency for wearable VR headsets — the foundation of my M.S. thesis. Earned a Mozilla Research Fellowship.</p>
       <div class="cv-chapter-tags">
         <span class="cv-tag">WebVR</span>
         <span class="cv-tag">WebGL</span>
@@ -87,7 +87,7 @@ type: page
     <div class="cv-chapter-content">
       <div class="cv-chapter-year">2015 & 2017</div>
       <h2>Patents at IBM Almaden</h2>
-      <p>Two summer internships at <strong>IBM Almaden Research Center</strong>. Invented a multi-factor authentication system using biometrics + blockchain — awarded <strong>US Patent US11025643B2</strong>. Built tamper-evident systems with ARM TrustZone.</p>
+      <p>Two summer internships at <strong>IBM Almaden Research Center</strong>. Co-invented a tamper-evident multi-party biometric and blockchain document authentication system — awarded <strong>US Patent US11025643B2</strong>. Built tamper-evident systems with ARM TrustZone.</p>
       <div class="cv-chapter-tags">
         <span class="cv-tag">Patent</span>
         <span class="cv-tag">Blockchain</span>
@@ -105,7 +105,7 @@ type: page
     <div class="cv-chapter-content">
       <div class="cv-chapter-year">2020</div>
       <h2>The Startup Life</h2>
-      <p>Machine Learning Lead at <strong>Fireflies.ai</strong> — built the on-premise ASR engine used by 10M+ users. Then Senior Engineer at <strong>Clearedin</strong>, designing phishing detection and URL scanning pipelines.</p>
+      <p>Machine Learning Lead at <strong>Fireflies.ai</strong> — founded the first ML team and directed the ASR and conversational NLP roadmap serving 10M+ users. Then Senior Engineer (ML) at <strong>Clearedin</strong>, designing phishing detection and URL scanning pipelines.</p>
       <div class="cv-chapter-tags">
         <span class="cv-tag">ASR</span>
         <span class="cv-tag">DeepSpeech</span>
@@ -122,8 +122,8 @@ type: page
     <div class="cv-chapter-content">
       <div class="cv-chapter-year">2020 – 2025</div>
       <h2>The PhD Quest: Teaching AI to Reason</h2>
-      <p>PhD at <strong>University of Houston</strong>, advised by Prof. Weidong Shi. Dissertation: "Teaching AIs to Reason and Code, Confidentially." Won the <strong>Dan E. Wells Outstanding Dissertation Award</strong> and <strong>UH Best Dissertation Award</strong>.</p>
-      <p class="cv-highlight">40+ publications (41 published, 28 first-author). 4x research grants. ACM SIGSOFT Distinguished Paper Award. Best Dissertation Award. Google Cloud Research Innovator. NeurIPS 2026.</p>
+      <p>PhD at <strong>University of Houston</strong>, advised by Prof. Weidong Shi. Dissertation: "Teaching AIs to Reason and Code, Confidentially." Won the <strong>Dan E. Wells Outstanding Dissertation Award</strong>.</p>
+      <p class="cv-highlight">38 peer-reviewed publications (29 first-author). $90K in research grants as Principal Investigator (4x). ACM SIGSOFT Distinguished Paper Award. HASP @ MICRO Best Paper Award. Google Cloud Research Innovator.</p>
       <div class="cv-chapter-tags">
         <span class="cv-tag">LLM Reasoning</span>
         <span class="cv-tag">Smart Contracts</span>
@@ -141,7 +141,7 @@ type: page
     <div class="cv-chapter-content">
       <div class="cv-chapter-year">2025 – Present</div>
       <h2>PayPal: Production AI at Scale</h2>
-      <p>Staff Agentic AI Researcher at <strong>PayPal Research</strong> (San Jose). Lead technical strategy for 19 agentic AI and evaluation workstreams across PayPal AI Labs: built a sub-second full-duplex voice runtime with <strong>NVIDIA</strong> and camera/screen-grounded multimodal agent with <strong>Google</strong>, formulated <strong>SynPlan-R</strong> (verifier-grounded preference planner), and train frontier LLMs up to 120B parameters. Designed multi-agent adversarial evaluation arena; filed <strong>8 U.S. patent applications</strong> (5 First-Named incl. 1 Sole Inventor).</p>
+      <p>Staff Agentic AI Researcher at <strong>PayPal Research</strong> (San Jose). Define multi-quarter research strategy and lead 19 agentic AI and evaluation workstreams across PayPal AI Labs; architect 120B-parameter post-training loops and deterministic verification oracles; formulated <strong>SynPlan-R</strong>, a verifier-grounded preference-learning planner (NAACL 2027 submission); engineered sub-second full-duplex voice and multimodal agent runtimes; and directed Google TPU vs. NVIDIA B200 LLM benchmarks. Filed <strong>8 U.S. patent applications</strong> (5 first-named, incl. 1 sole inventor).</p>
       <div class="cv-chapter-tags">
         <span class="cv-tag">Voice Commerce</span>
         <span class="cv-tag">Agentic AI</span>
@@ -156,20 +156,20 @@ type: page
 <!-- Stats Grid -->
 <div class="cv-stats">
   <div class="cv-stat-card">
-    <div class="cv-stat-number">41+</div>
-    <div class="cv-stat-label">Publications (41 published)</div>
+    <div class="cv-stat-number">38</div>
+    <div class="cv-stat-label">Peer-Reviewed Publications (29 first-author)</div>
   </div>
   <div class="cv-stat-card">
     <div class="cv-stat-number">1 + 8</div>
-    <div class="cv-stat-label">US Patents (1 issued, 8 filed/pending)</div>
+    <div class="cv-stat-label">US Patents (1 granted, 8 filed)</div>
   </div>
   <div class="cv-stat-card">
-    <div class="cv-stat-number">85+</div>
+    <div class="cv-stat-number">90+</div>
     <div class="cv-stat-label">Invited Talks</div>
   </div>
   <div class="cv-stat-card">
-    <div class="cv-stat-number">$90K+</div>
-    <div class="cv-stat-label">Research Grants (4x)</div>
+    <div class="cv-stat-number">$90K</div>
+    <div class="cv-stat-label">Research Grants (4x, all as PI)</div>
   </div>
 </div>
 
@@ -186,16 +186,20 @@ type: page
       <span>ACM SIGSOFT Distinguished Paper Award</span>
     </div>
     <div class="cv-award">
+      <span class="cv-award-icon">🥇</span>
+      <span>Best Paper Award — HASP @ MICRO 2024</span>
+    </div>
+    <div class="cv-award">
       <span class="cv-award-icon">⭐</span>
-      <span>Google Developer Expert (Web & ML)</span>
+      <span>Google Developer Expert (AI/Cloud; Web/Chrome 2018–2024)</span>
     </div>
     <div class="cv-award">
       <span class="cv-award-icon">🌐</span>
-      <span>Google Cloud Research Innovator</span>
+      <span>Google Cloud Research Innovator (2023–2024)</span>
     </div>
     <div class="cv-award">
-      <span class="cv-award-icon">🎓</span>
-      <span>UH Best Dissertation Award</span>
+      <span class="cv-award-icon">📜</span>
+      <span>Distinguished Paper Candidate (Top 5) — IEEE ICBC 2022</span>
     </div>
     <div class="cv-award">
       <span class="cv-award-icon">🔥</span>
@@ -211,7 +215,7 @@ type: page
     </div>
     <div class="cv-award">
       <span class="cv-award-icon">🎖️</span>
-      <span>HPE DSI AI Showcase — 3rd Place (2023)</span>
+      <span>HPE DSI AI Showcase — 3rd Place (2023–2024)</span>
     </div>
   </div>
 </div>
@@ -221,13 +225,16 @@ type: page
   <h3>Service & Community</h3>
   <div class="cv-service-list">
     <div class="cv-service-item">
-      <strong>Associate Chair</strong> — AAAI 2027 & ACM CSCW 2026 · <strong>Track Chair</strong> — ICEDEG 2026
+      <strong>Associate Chair</strong> — AAAI 2027 & ACM CSCW 2026 · <strong>Track Chair</strong> — IEEE ICEDEG 2026 · <strong>Program Committee</strong> — QNLPAI 2026
     </div>
     <div class="cv-service-item">
       <strong>Scientific Advisory Committee</strong> — Texas Quantum Initiative
     </div>
     <div class="cv-service-item">
-      <strong>Google Developer Expert</strong> — Web Technologies (2018–present), Google Cloud (2024–present) · <strong>Google TPU Builders</strong> (2026)
+      <strong>Google Developer Expert</strong> — AI / Google Cloud (2024–present), Web / Chrome (2018–2024) · <strong>Google TPU Builders</strong> (2026)
+    </div>
+    <div class="cv-service-item">
+      <strong>Mentor</strong> — Google Solutions Challenge & Women Developer Academy (2024) · <strong>Judge</strong> — MIT Solve (2020)
     </div>
     <div class="cv-service-item">
       <strong>Reviewer (Journals)</strong> — PLOS One, Frontiers in Blockchain, ACM DLT, ACM TALLIP, Connection Science, ACM TWEB

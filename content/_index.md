@@ -31,14 +31,14 @@ sections:
       title: 'Research Overview'
       subtitle: ''
       text: |-
-        I am a Staff Agent Researcher at PayPal and a PhD graduate from the University of Houston, advised by Prof. Weidong (Larry) Shi. My research sits at the intersection of **AI reasoning**, **decentralized systems**, and **software security**.
+        I am a Staff Agentic AI Researcher at PayPal Research and a PhD graduate from the University of Houston, advised by Prof. Weidong (Larry) Shi. My research sits at the intersection of **trustworthy & verifiable AI**, **decentralized systems**, and **software security**.
 
         **Core research areas:**
-        - **LLM Reasoning & Code Generation** &mdash; Multi-agent architectures for reliable code/test generation (AgentTester, LogBabylon) and hallucination mitigation
-        - **Blockchain & Smart Contract Security** &mdash; Cross-chain vulnerability detection, decentralized infrastructure, and formal verification of smart contracts
-        - **Quantum-Enhanced ML** &mdash; Quantum contrastive embeddings for near-term devices (QuCoWE, AAAI 2026)
+        - **Agentic AI & Verifier-Grounded Planning** &mdash; verifier-grounded preference learning (SynPlan-R), multi-agent evaluation arenas, and 120B-parameter post-training pipelines
+        - **LLM Security & Smart Contract Assurance** &mdash; passive prompt injection in security telemetry (USENIX Security 2026), agentic vulnerability repair (IEEE/ACM AIware 2025, ACM SIGSOFT Distinguished Paper Award), and formal-verifier routing
+        - **Decentralized Systems & Hardware Acceleration** &mdash; decentralized infrastructure (IEEE TNSM), heterogeneous TEEs, and TPU-as-cryptographic-accelerator (HASP @ MICRO 2024, Best Paper Award)
 
-        I am a [Google Developer Expert](https://developers.google.com/community/experts) in Web Technologies & ML, a 3x Sui Foundation Research Award recipient, and serve as Associate Chair for AAAI 2027 and ACM CSCW 2026.
+        I am a [Google Developer Expert](https://developers.google.com/community/experts) in AI / Google Cloud (2024&ndash;present; previously Web / Chrome 2018&ndash;2024), a 3x Sui Foundation Academic Research Award recipient, and serve as Associate Chair for AAAI 2027 and ACM CSCW 2026.
     design:
       columns: '1'
   - block: markdown
@@ -49,39 +49,44 @@ sections:
       text: |-
         <div class="achievements-grid" role="list">
         <div class="achievement-card" role="listitem">
-        <div class="achievement-number">41</div>
+        <div class="achievement-number">{{< stat "publications.peer_reviewed" >}}</div>
         <div class="achievement-label">Peer-Reviewed Publications</div>
-        <div class="achievement-detail">28 as first author across NeurIPS, USENIX Security, AAAI, ACM FSE, MICRO, IEEE ICBC, KDD — 14 more under review</div>
+        <div class="achievement-detail">{{< stat "publications.first_author" >}} as first author across USENIX Security, ACM FSE, IEEE/ACM AIware, ACM SAC, IEEE ICBC — {{< stat "publications.under_review" >}} first-author manuscripts under review</div>
         </div>
         <div class="achievement-card" role="listitem">
-        <div class="achievement-number">1</div>
-        <div class="achievement-label">Issued US Patent</div>
-        <div class="achievement-detail">US11025643B2 — multi-factor authentication combining biometrics and blockchain (IBM)</div>
+        <div class="achievement-number">1 + 8</div>
+        <div class="achievement-label">US Patents</div>
+        <div class="achievement-detail">1 granted (US11025643B2, IBM) + 8 applications filed at PayPal Research (5 first-named, incl. 1 sole inventor)</div>
         </div>
         <div class="achievement-card" role="listitem">
         <div class="achievement-number">4x</div>
         <div class="achievement-label">Research Grants</div>
-        <div class="achievement-detail">$90K+ from Sui Foundation (3x) and Grant for Web as Principal Investigator</div>
+        <div class="achievement-detail">$90K total as Principal Investigator — Sui Academic Research Award (2023–2025) + Grant for the Web</div>
         </div>
         <div class="achievement-card" role="listitem">
-        <div class="achievement-number">85+</div>
+        <div class="achievement-number">{{< stat "talks" >}}</div>
         <div class="achievement-label">Invited Talks</div>
-        <div class="achievement-detail">Google I/O, OSCON, NDC Sydney, FOSDEM, KubeCon, Stanford, MIT, Berkeley RDI, and more</div>
+        <div class="achievement-detail">Google I/O, OSCON, NDC Sydney, FOSDEM, KubeCon, MIT, Columbia, Berkeley RDI, and more</div>
         </div>
         <div class="achievement-card achievement-award">
         <div class="achievement-icon">🏆</div>
         <div class="achievement-label">ACM SIGSOFT Distinguished Paper Award</div>
-        <div class="achievement-detail">ACM AIWare 2025 — Securing the Multi-Chain Ecosystem</div>
+        <div class="achievement-detail">IEEE/ACM AIware 2025 — Unified agentic framework for smart-contract vulnerability repair</div>
+        </div>
+        <div class="achievement-card achievement-award">
+        <div class="achievement-icon">🥇</div>
+        <div class="achievement-label">Best Paper Award</div>
+        <div class="achievement-detail">ACM/IEEE HASP @ MICRO 2024 — TPU as Cryptographic Accelerator</div>
         </div>
         <div class="achievement-card achievement-award">
         <div class="achievement-icon">🎓</div>
-        <div class="achievement-label">Best Dissertation Award</div>
-        <div class="achievement-detail">Dan E. Wells Outstanding Dissertation Award & UH CS Best Dissertation (2025)</div>
+        <div class="achievement-label">Dan E. Wells Outstanding Dissertation Award</div>
+        <div class="achievement-detail">University of Houston, Fall 2025</div>
         </div>
         <div class="achievement-card achievement-award">
         <div class="achievement-icon">⭐</div>
         <div class="achievement-label">Google Developer Expert</div>
-        <div class="achievement-detail">Web Technologies (2018–present) & Google Cloud AI/ML (2024–present)</div>
+        <div class="achievement-detail">AI / Google Cloud (2024–present) & Web / Chrome (2018–2024)</div>
         </div>
         <div class="achievement-card achievement-award">
         <div class="achievement-icon">🔥</div>
@@ -139,7 +144,7 @@ sections:
   - block: collection
     id: papers
     content:
-      title: Distinguished Publications
+      title: Featured Publications
       count: 10
       filters:
         folders:
@@ -154,9 +159,9 @@ sections:
       title: 'Grants & Funding'
       subtitle: ''
       text: |-
-        - **Sui Foundation Academic Research Award** (2023, 2024, 2025) &mdash; Primary Investigator, $25,000/year for research on decentralized infrastructure and smart contract security
-        - **Grant for Web** &mdash; Primary Investigator, $15,000 for advancing privacy-preserving and decentralized web technologies
-        - **Google Cloud Research Innovator** (2023, 2024) &mdash; Cloud credits and research support for AI/ML projects
+        - **Sui Foundation Academic Research Award** (2023, 2024, 2025) &mdash; Principal Investigator, $25,000/year for research on decentralized infrastructure and smart contract security
+        - **Grant for the Web** &mdash; Principal Investigator, $15,000 for advancing privacy-preserving and decentralized web technologies
+        - **Google Cloud Research Innovator** (2023&ndash;2024) &mdash; Cloud credits and research support for AI/ML projects
     design:
       columns: '1'
   - block: collection
@@ -248,8 +253,8 @@ sections:
         - **Co-author** of Google's official [Building Trustable AI at 100 MPH](https://codelabs.developers.google.com/codelabs/trustable-at-100-mph) codelab with a global GDE cohort
         - **Workshop Instructor** at **LA Tech Week 2026** (Google for Developers & Google for Startups) alongside Kiruthika Subramani, delivering hands-on codelabs on [Location Intelligence ADK Agents with MCP](https://codelabs.developers.google.com/adk-mcp-bigquery-maps) and [Command & Control with Gemini & Antigravity](https://codelabs.developers.google.com/gemini-mcp-agy)
         - **Invited speaker** at Google I/O Field Tests (Sonoma Raceway 2026), OpenXLA DevLab Summer 2026, and the GDE Summit at Google I/O 2025
-        - **Mentor & Coach** for startup founders at the **Google for Startups Accelerator** in San Francisco; judge for Google Solutions Challenge and Women Techmakers Academy
-        - **Google Cloud Research Innovator** (2023) and **Google Cloud Champions Innovator** (2023&ndash;2025)
+        - **Mentor & Coach** for startup founders at the **Google for Startups Accelerator** in San Francisco; Mentor, Google Solutions Challenge & Women Developer Academy (2024); Judge, MIT Solve (2020)
+        - **Google Cloud Research Innovator** (2023&ndash;2024) and **Google Cloud Champions Innovator** (2023&ndash;2025)
         - **Google TPU Builders** (2026) and **NVIDIA Developer Champion** (2026); earlier **Mozilla Tech Speaker** and Mozilla Research Fellowship (2018)
   - block: collection
     content:
@@ -296,9 +301,9 @@ sections:
       title: 'Professional Service'
       subtitle: ''
       text: |-
-        - **Associate Chair**, AAAI 2027 and ACM CSCW 2026; **Track Chair**, ICEDEG 2026
+        - **Associate Chair**, AAAI 2027 and ACM CSCW 2026; **Track Chair**, IEEE ICEDEG 2026; **Program Committee**, QNLPAI 2026
         - **Scientific Advisory Committee**, Texas Quantum Initiative (2025)
-        - **Google Developer Expert**, Web Technologies (2018-present) & Google Cloud (2024-present)
+        - **Google Developer Expert**, AI / Google Cloud (2024&ndash;present) & Web / Chrome (2018&ndash;2024)
         - **Reviewer (Journals)**: PLOS One, Frontiers in Blockchain, ACM DLT, ACM TALLIP, Connection Science, ACM TWEB
         - **Reviewer (Conferences)**: CHI 2026, IEEE VR 2026, AAAI 2025, ICLR 2024, IEEE ICEDEG 2025
     design:
@@ -311,7 +316,7 @@ sections:
       text: |-
         <p style="text-align:center; max-width: 42rem; margin: 0 auto 1.25rem; opacity: 0.75;">Happy to talk about research collaborations, industry problems, talks, or the GDE program. The fastest way to reach me is email or LinkedIn.</p>
         <div class="contact-grid">
-        <a class="contact-btn contact-primary" href="#" data-email-user="rkaranjai" data-email-domain="uh.edu">&#9993; Email</a>
+        <a class="contact-btn contact-primary" href="#" data-email-user="rabimba" data-email-domain="gmail.com">&#9993; Email</a>
         <a class="contact-btn" href="https://www.linkedin.com/in/rabimba/" target="_blank" rel="noopener">LinkedIn</a>
         <a class="contact-btn" href="https://github.com/rabimba" target="_blank" rel="noopener">GitHub</a>
         <a class="contact-btn" href="https://scholar.google.com/citations?user=PYmmdne2aRMC" target="_blank" rel="noopener">Google Scholar</a>

@@ -1,0 +1,22 @@
+# Canonical profile facts — single source for headline numbers used on the
+# homepage (content/_index.md) and CV page (content/cv.md) via {{< stat >}}.
+# Source of truth: CV_Rabimba_Academic/cv-studio/master/cv.tex
+# Update this file (not the pages) when numbers change.
+updated: "2026-12-06"
+
+publications:
+  peer_reviewed: 38        # J1-J2, C1-C26, S1-S7, W1-W3
+  first_author: 29         # peer-reviewed first-author
+  under_review: 4          # first-author manuscripts under review (master [U1]-[U4])
+
+patents:
+  granted: 1               # US 11,025,643 B2 (IBM)
+  filed: 8                 # PayPal Research 2025-2026 (5 first-named incl. 1 sole inventor)
+
+talks: "90+"
+
+grants:
+  count: 4                 # Sui Academic Research Award 2023/2024/2025 + Grant for the Web
+  total_usd: 90000         # all as Principal Investigator
+
+gde: "AI / Google Cloud (2024-present), Web / Chrome (2018-2024)"
