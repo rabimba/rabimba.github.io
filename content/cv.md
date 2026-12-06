@@ -12,7 +12,7 @@ type: page
     <h1>Rabimba Karanjai</h1>
     <p class="cv-hero-tagline">Staff Agentic AI Researcher · PhD · Google Developer Expert</p>
     <div class="cv-hero-links">
-      <a href="/uploads/resume.pdf?v=20261206" class="cv-btn cv-btn-primary" target="_blank">
+      <a href="/uploads/resume.pdf?v=946ec3370089fc7aa29cdd62bb73078e" class="cv-btn cv-btn-primary" target="_blank">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
         Download Full CV (PDF)
       </a>
@@ -241,7 +241,7 @@ type: page
 <!-- CV Download CTA -->
 <div class="cv-cta">
   <p>Want the full detailed CV with publications, references, and complete work history?</p>
-  <a href="/uploads/resume.pdf?v=20261206" class="cv-btn cv-btn-primary" target="_blank">
+  <a href="/uploads/resume.pdf?v=946ec3370089fc7aa29cdd62bb73078e" class="cv-btn cv-btn-primary" target="_blank">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
     Download Full CV (PDF)
   </a>

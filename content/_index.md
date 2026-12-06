@@ -15,7 +15,7 @@ sections:
       text: ''
       button:
         text: Download CV
-        url: uploads/resume.pdf?v=20261206
+        url: uploads/resume.pdf?v=946ec3370089fc7aa29cdd62bb73078e
       headings:
         about: 'About Me'
         education: ''
