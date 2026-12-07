@@ -25,6 +25,10 @@ links:
   icon_pack: fas
   name: Codelab
   url: https://codelabs.developers.google.com/codelabs/trustable-at-100-mph#0
+- icon: github
+  icon_pack: fab
+  name: GitHub
+  url: https://github.com/rabimba/speedracer-AI
 ---
 
 The AI Race Coach (Project Koru) is a real-time coaching system for motorsports, developed during the Google I/O GDE Field Test at Sonoma Raceway. The project demonstrated how agentic AI can bridge domain gaps between software engineering and racing expertise.

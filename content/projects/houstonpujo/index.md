@@ -13,10 +13,10 @@ links:
 - icon: globe
   icon_pack: fas
   name: Live Site
-  url: https://rabimba.github.io/houstonpujo/
+  url: https://rabimba.fyi/houstonpujo/
 ---
 
-[Houston Pujo Parikrama](https://rabimba.github.io/houstonpujo/) is a community-driven portal and route planner mapping Durga Puja celebrations across Greater Houston, Texas.
+[Houston Pujo Parikrama](https://rabimba.fyi/houstonpujo/) is a community-driven portal and route planner mapping Durga Puja celebrations across Greater Houston, Texas.
 
 **Key Features:**
 - **Regional Coverage** — includes major Houston institutions including Houston Durga Bari Society (Biswa Bangla Sarad Samman winner), SDKKM Temple, Mantra Pearland, and Maitri in Houston

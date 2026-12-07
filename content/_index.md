@@ -222,9 +222,19 @@ sections:
         <div class="oss-meta">Python &middot; USENIX Security 26</div>
         </div>
         <div class="oss-card" role="listitem">
-        <div class="oss-name"><a href="https://github.com/rabimba/trustable-ai-codelab" target="_blank" rel="noopener">trustable-ai-codelab</a></div>
+        <div class="oss-name"><a href="https://github.com/ykro/trustable-ai-codelab" target="_blank" rel="noopener">trustable-ai-codelab</a></div>
         <div class="oss-desc">Co-authored Google codelab &ldquo;Building Trustable AI at 100 MPH&rdquo; — split-brain architecture, telemetry streaming, guardrails, and Gemini strategy layers.</div>
         <div class="oss-meta">TypeScript &middot; <a href="https://codelabs.developers.google.com/codelabs/trustable-at-100-mph" target="_blank" rel="noopener">Official codelab</a></div>
+        </div>
+        <div class="oss-card" role="listitem">
+        <div class="oss-name"><a href="https://github.com/rabimba/torchtpu-lens" target="_blank" rel="noopener">torchtpu-lens</a></div>
+        <div class="oss-desc">Interactive TorchTPU developer playground — zero-recompile serving, BF16 LoRA fine-tuning, Pallas jax_op sampler, and pure-Python visual XProf on free Colab TPUs.</div>
+        <div class="oss-meta">Python &middot; <a href="/blog/torchtpu-lens-serving-lora-fine-tuning/">Blog post</a></div>
+        </div>
+        <div class="oss-card" role="listitem">
+        <div class="oss-name"><a href="https://github.com/rabimba/fp8blockdiff" target="_blank" rel="noopener">fp8blockdiff</a></div>
+        <div class="oss-desc">FP8 block-diffusion speculative decoding on Cloud TPU v7 (Ironwood) systolic arrays — TorchTPU, vllm-torchtpu, Pallas jax_op kernels, and roofline analysis.</div>
+        <div class="oss-meta">Python &middot; TPU v7x</div>
         </div>
         <div class="oss-card oss-more" role="listitem">
         <div class="oss-name"><a href="https://github.com/rabimba?tab=repositories" target="_blank" rel="noopener">More on GitHub &rarr;</a></div>

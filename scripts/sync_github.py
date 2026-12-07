@@ -15,7 +15,7 @@ import requests
 
 GITHUB_USER = "rabimba"
 ROOT_DIR = os.path.join(os.path.dirname(__file__), "..")
-HEADERS = {"User-Agent": "rabimba-site-github-sync/1.0 (mailto:contact@rabimba.me)"}
+HEADERS = {"User-Agent": "rabimba-site-github-sync/1.1 (+https://rabimba.fyi)"}
 INSECURE = False
 
 IGNORE_REPOS = {
@@ -51,30 +51,41 @@ def existing_github_repos():
 
 
 def fetch_github_repos(min_year=2026):
-    url = f"https://api.github.com/users/{GITHUB_USER}/repos?sort=updated&per_page=50"
-    r = http_get(url)
-    r.raise_for_status()
+    """Fetch all non-fork repos, sorted by last push (not metadata update) so
+    active-but-older repos (e.g. noconnect) never fall off the first page."""
     out = []
-    for repo in r.json():
-        if repo.get("fork") or repo.get("archived"):
-            continue
-        name = repo.get("name") or ""
-        if name.lower() in {x.lower() for x in IGNORE_REPOS}:
-            continue
-        updated = (repo.get("updated_at") or "")[:10]
-        pushed = (repo.get("pushed_at") or "")[:10]
-        if pushed and int(pushed[:4]) < min_year:
-            continue
-        out.append({
-            "name": name,
-            "html_url": repo.get("html_url") or f"https://github.com/{GITHUB_USER}/{name}",
-            "description": repo.get("description") or "",
-            "language": repo.get("language") or "",
-            "stars": repo.get("stargazers_count") or 0,
-            "pushed_at": pushed,
-            "updated_at": updated,
-            "homepage": repo.get("homepage") or "",
-        })
+    page = 1
+    while True:
+        url = (f"https://api.github.com/users/{GITHUB_USER}/repos"
+               f"?sort=pushed&direction=desc&per_page=100&page={page}")
+        r = http_get(url)
+        r.raise_for_status()
+        batch = r.json()
+        if not batch:
+            break
+        for repo in batch:
+            if repo.get("fork") or repo.get("archived"):
+                continue
+            name = repo.get("name") or ""
+            if name.lower() in {x.lower() for x in IGNORE_REPOS}:
+                continue
+            updated = (repo.get("updated_at") or "")[:10]
+            pushed = (repo.get("pushed_at") or "")[:10]
+            if pushed and int(pushed[:4]) < min_year:
+                continue
+            out.append({
+                "name": name,
+                "html_url": repo.get("html_url") or f"https://github.com/{GITHUB_USER}/{name}",
+                "description": repo.get("description") or "",
+                "language": repo.get("language") or "",
+                "stars": repo.get("stargazers_count") or 0,
+                "pushed_at": pushed,
+                "updated_at": updated,
+                "homepage": repo.get("homepage") or "",
+            })
+        page += 1
+        if len(batch) < 100:
+            break
     return out
 
 
