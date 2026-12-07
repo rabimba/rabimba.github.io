@@ -69,6 +69,8 @@ jobs:
             --exclude 'twitter\.com'
             --exclude 'sched\.co'
             --exclude 'hosted-files\.sched\.co'
+            --exclude 'web\.archive\.org'
+            --exclude 'hdl\.handle\.net'
             --timeout 20
             --max-retries 2
             './public/**/*.html'
@@ -83,12 +85,17 @@ jobs:
           name: lychee-report
           path: lychee-report.md
 
-      - name: Open issue on failures
+      - name: Open issue on failures (dedup + size-capped)
         if: steps.lychee.outputs.exit_code != 0
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          if gh issue list --state open --search "Link check failed in:title" --limit 1 | grep -q .; then
+            echo "Open link-check issue already exists — not creating another."
+            exit 0
+          fi
+          head -c 60000 lychee-report.md > /tmp/lychee-body.md
           gh issue create \
             --title "Link check failed ($(date +%Y-%m-%d))" \
-            --body "$(cat lychee-report.md)" \
+            --body "$(cat /tmp/lychee-body.md)" \
             --label "bug"

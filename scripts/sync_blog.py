@@ -112,7 +112,7 @@ def fetch_blogger_feed():
     ns = {"atom": "http://www.w3.org/2005/Atom"}
     posts = []
     start = 1
-    while True:
+    for _ in range(20):  # hard cap: ~150 posts/page, never loop forever
         # Blogger caps full-content pages (~38 entries) regardless of
         # max-results; keep paging until an empty page comes back.
         r = http_get(BLOG_FEED_URL, params={"max-results": 150, "start-index": start})

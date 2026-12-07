@@ -28,7 +28,7 @@ import re, sys
 import pypdf
 path = sys.argv[1]
 text = ''.join(p.extract_text() or '' for p in pypdf.PdfReader(path).pages)
-leaks = sorted(set(re.findall(r'\(\d{3}\)\s?\d{3}-\d{4}|[\w.+-]+@[\w-]+\.[\w.]+', text)))
+leaks = sorted(set(re.findall(r'\(\d{3}\)\s?\d{3}-\d{4}|\b\d{3}-\d{3}-\d{4}\b|[\w.+-]+@[\w-]+\.[\w.]+', text)))
 if leaks:
     print('REFUSING TO PUBLISH — contact details found in public PDF:')
     for leak in leaks:

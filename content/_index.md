@@ -51,7 +51,7 @@ sections:
         <div class="achievement-card" role="listitem">
         <div class="achievement-number">{{< stat "publications.peer_reviewed" >}}</div>
         <div class="achievement-label">Peer-Reviewed Publications</div>
-        <div class="achievement-detail">{{< stat "publications.first_author" >}} as first author across USENIX Security, ACM FSE, IEEE/ACM AIware, ACM SAC, IEEE ICBC — {{< stat "publications.under_review" >}} first-author manuscripts under review</div>
+        <div class="achievement-detail">{{< stat "publications.first_author" >}} as first author across USENIX Security, ACM FSE, IEEE/ACM AIware, ACM SAC, IEEE ICBC — 4+ first-author manuscripts under review</div>
         </div>
         <div class="achievement-card" role="listitem">
         <div class="achievement-number">1 + 8</div>
