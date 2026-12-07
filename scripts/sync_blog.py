@@ -171,36 +171,80 @@ def existing_blog_index():
     return by_url, by_norm_title
 
 
+def _is_blank_frame(png_path):
+    """True if every RGB channel min is >= 240 (near-white fade-in frame)."""
+    try:
+        from PIL import Image
+        extrema = Image.open(png_path).convert("RGB").getextrema()
+        return min(lo for lo, _hi in extrema) >= 240
+    except Exception:
+        return False
+
+
+def _gif_to_png(gif_bytes, out_png):
+    """Convert a GIF to PNG, skipping white fade-in frames.
+
+    Prefers a mid-animation frame when early frames are near-blank; falls
+    back to sips/ImageMagick first-frame conversion when PIL is missing.
+    """
+    try:
+        import io
+
+        from PIL import Image, ImageSequence
+        im = Image.open(io.BytesIO(gif_bytes))
+        frames = [f.convert("RGB") for f in ImageSequence.Iterator(im)]
+        # check last frame first (fully faded in), then scan forward
+        candidates = [frames[-1]] + frames[1:]
+        for fr in candidates:
+            fr.save(out_png)
+            if not _is_blank_frame(out_png):
+                return True
+        return True
+    except ImportError:
+        with tempfile.NamedTemporaryFile(suffix=".gif", delete=False) as tmp:
+            tmp.write(gif_bytes)
+            tmp_path = tmp.name
+        try:
+            if shutil.which("sips"):
+                subprocess.run(["sips", "-s", "format", "png", tmp_path, "--out", out_png],
+                               check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                return True
+            if shutil.which("convert"):
+                subprocess.run(["convert", f"{tmp_path}[0]", out_png],
+                               check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                return True
+        finally:
+            if os.path.exists(tmp_path):
+                os.unlink(tmp_path)
+    return False
+
+
 def save_featured_image(image_url, dest_dir):
     if not image_url:
         return None
     try:
+        lower_url = image_url.lower().split("?")[0]
+        # Many posts embed fade-in GIFs whose first frame is blank; a sibling
+        # .png poster (same path, .png extension) is the intended still image.
+        if lower_url.endswith(".gif"):
+            poster_url = image_url[: image_url.lower().rfind(".gif")] + ".png"
+            try:
+                head = http_get(poster_url, timeout=15)
+                if head.status_code == 200 and head.content:
+                    dest_path = os.path.join(dest_dir, "featured.png")
+                    with open(dest_path, "wb") as f:
+                        f.write(head.content)
+                    return dest_path
+            except Exception:
+                pass
         r = http_get(image_url, timeout=30)
         if r.status_code != 200 or not r.content:
             return None
-        lower_url = image_url.lower().split("?")[0]
         ext = ".jpg" if lower_url.endswith((".jpg", ".jpeg")) else ".png"
         if lower_url.endswith(".gif"):
-            # Convert GIF first frame to PNG on macOS (sips) or ImageMagick (convert) for Hugo compatibility
-            with tempfile.NamedTemporaryFile(suffix=".gif", delete=False) as tmp:
-                tmp.write(r.content)
-                tmp_path = tmp.name
             out_png = os.path.join(dest_dir, "featured.png")
-            try:
-                if shutil.which("sips"):
-                    subprocess.run(["sips", "-s", "format", "png", tmp_path, "--out", out_png],
-                                   check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-                    os.unlink(tmp_path)
-                    return out_png
-                elif shutil.which("convert"):
-                    subprocess.run(["convert", f"{tmp_path}[0]", out_png],
-                                   check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-                    os.unlink(tmp_path)
-                    return out_png
-            except Exception:
-                pass
-            if os.path.exists(tmp_path):
-                os.unlink(tmp_path)
+            if _gif_to_png(r.content, out_png):
+                return out_png
         dest_path = os.path.join(dest_dir, f"featured{ext}")
         with open(dest_path, "wb") as f:
             f.write(r.content)
