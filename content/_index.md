@@ -168,6 +168,7 @@ sections:
     id: projects
     content:
       title: Research Projects
+      count: 9
       filters:
         folders:
           - projects
