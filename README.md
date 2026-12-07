@@ -2,7 +2,7 @@
 
 Personal academic website for **Rabimba Karanjai**, Staff Agentic AI Researcher at PayPal and PhD graduate from the University of Houston.
 
-🌐 **Live Site:** [rabimba.github.io](https://rabimba.github.io)
+🌐 **Live Site:** [rabimba.fyi](https://rabimba.fyi)
 
 ---
 
@@ -88,7 +88,7 @@ hugo server -D
 
 ## Contact
 
-- 📧 Email: rkaranjai@uh.edu
+- 📧 Email: rabimba@gmail.com
 - 🐙 GitHub: [github.com/rabimba](https://github.com/rabimba)
 - 🔗 LinkedIn: [linkedin.com/in/rabimba](https://linkedin.com/in/rabimba)
 - 📚 Google Scholar: [Rabimba Karanjai](https://scholar.google.com/citations?user=PYmmdne2aRMC)

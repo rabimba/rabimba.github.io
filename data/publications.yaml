@@ -202,7 +202,7 @@
   - name: arXiv
     url: https://arxiv.org/pdf/2610.09219
   - name: Scholar
-    url: https://scholar.google.com/scholar?q=CM-DPO%3A%20Constraint-Margin%20Direct%20Preference%20Optimization%20for%20LLM%20Planning
+    url: https://scholar.google.com/scholar?q=SynPlan-R%3A%20Verifier-Grounded%20Preference%20Learning%20for%20Constraint-Satisfying%20Planning
   bibtex: "@misc{karanjai2026,\n  title={SynPlan-R: Verifier-Grounded Preference Learning\
     \ for Constraint-Satisfying Planning},\n  author={Karanjai, Rabimba and Gu, Qun\
     \ and Madhavarao, Hemanth Hegadehalli and Sun, Wenhuan and Yu, Xiaojiao and Hada,\

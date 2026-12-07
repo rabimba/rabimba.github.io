@@ -25,7 +25,7 @@ SEMANTICSCHOLAR_AUTHOR_IDS = ["74167114", "2335666645"]
 DBLP_PID = "283/5555"
 PUB_DIR = os.path.join(os.path.dirname(__file__), "..", "content", "publication")
 
-HEADERS = {"User-Agent": "rabimba-site-pub-sync/1.0 (mailto:contact@rabimba.me)"}
+HEADERS = {"User-Agent": "rabimba-site-pub-sync/1.0 (+https://rabimba.fyi)"}
 
 TAG_KEYWORDS = [
     ("LLMs", ["llm", "large language", "gpt", "language model"]),
