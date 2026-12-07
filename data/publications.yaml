@@ -209,6 +209,36 @@
     \ Suryabhan Singh and George, Libin N. and Kona, Uma and Williamson, Richard and\
     \ Pang, Linsey and Mehrotra, Prakhar},\n  howpublished={NAACL 2027 (Under Review)},\n\
     \  year={2026},\n  eprint={2610.09219},\n  archivePrefix={arXiv}\n}"
+- slug: motivated-cot-llm-judges
+  title: Motivated Chain-of-Thought and Reduced Scrutiny in LLM Judges
+  authors:
+  - Yang Lu
+  - Rabimba Karanjai
+  - Dana R Alsagheer
+  - Lei Xu
+  - Weidong Shi
+  date: '2026-10-01T00:00:00Z'
+  doi: ''
+  publishDate: '2026-10-01T00:00:00Z'
+  publication_types:
+  - '3'
+  status: under-review
+  publication: Manuscript under review
+  publication_short: Manuscript under review
+  abstract: 'Under review: an analysis of motivated reasoning in LLM judges — how
+    chain-of-thought can reduce scrutiny of favored answers and distort evaluation
+    outcomes.'
+  tags:
+  - LLM Evaluation
+  - Reasoning
+  featured: false
+  links:
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=Motivated%20Chain-of-Thought%20and%20Reduced%20Scrutiny%20in%20LLM%20Judges
+  bibtex: "@misc{lu2026,\n  title={Motivated Chain-of-Thought and Reduced Scrutiny\
+    \ in LLM Judges},\n  author={Lu, Yang and Karanjai, Rabimba and Alsagheer, Dana\
+    \ R and Xu, Lei and Shi, Weidong},\n  howpublished={AAAI 2027 (Under Review)},\n\
+    \  year={2026}\n}"
 - slug: unanimous-but-wrong-conformity
   title: 'Unanimous but Wrong: Conformity in Multi-Agent LLM Audit Deliberation'
   authors:
@@ -271,36 +301,6 @@
     \ and Welfare in LLM Routing Auctions},\n  author={Hou, Xinyu and Lu, Yang and\
     \ Karanjai, Rabimba and Pan, Pei-Chi and Lin, Sen and Xu, Lei and Shi, Weidong},\n\
     \  howpublished={AAAI 2027 (Under Review)},\n  year={2026}\n}"
-- slug: motivated-cot-llm-judges
-  title: Motivated Chain-of-Thought and Reduced Scrutiny in LLM Judges
-  authors:
-  - Yang Lu
-  - Rabimba Karanjai
-  - Dana R Alsagheer
-  - Lei Xu
-  - Weidong Shi
-  date: '2026-10-01T00:00:00Z'
-  doi: ''
-  publishDate: '2026-10-01T00:00:00Z'
-  publication_types:
-  - '3'
-  status: under-review
-  publication: Manuscript under review
-  publication_short: Manuscript under review
-  abstract: 'Under review: an analysis of motivated reasoning in LLM judges — how
-    chain-of-thought can reduce scrutiny of favored answers and distort evaluation
-    outcomes.'
-  tags:
-  - LLM Evaluation
-  - Reasoning
-  featured: false
-  links:
-  - name: Scholar
-    url: https://scholar.google.com/scholar?q=Motivated%20Chain-of-Thought%20and%20Reduced%20Scrutiny%20in%20LLM%20Judges
-  bibtex: "@misc{lu2026,\n  title={Motivated Chain-of-Thought and Reduced Scrutiny\
-    \ in LLM Judges},\n  author={Lu, Yang and Karanjai, Rabimba and Alsagheer, Dana\
-    \ R and Xu, Lei and Shi, Weidong},\n  howpublished={AAAI 2027 (Under Review)},\n\
-    \  year={2026}\n}"
 - slug: specialists-hold-routing
   title: 'Specialists Hold, Generalists Discount: Asymmetric Equilibrium in LLM Routing
     Auctions'
@@ -409,54 +409,6 @@
     \ Rabimba and Lu, Yang and Shi, Weidong and Xu, Lei},\n  howpublished={arXiv preprint\
     \ arXiv:2608.30041},\n  year={2026},\n  eprint={2608.30041},\n  archivePrefix={arXiv}\n\
     }"
-- slug: agents-web3-attack-surface
-  title: 'When Agents Act on Web3: An Attack-Surface Survey of MCP, Skills, and Tool
-    Calling'
-  authors:
-  - Rabimba Karanjai
-  - Yang Lu
-  - Nour Diallo
-  - Wujie Xiong
-  - Lei Xu
-  - Weidong Shi
-  date: '2026-08-18T00:00:00Z'
-  doi: ''
-  publishDate: '2026-08-18T00:00:00Z'
-  publication_types:
-  - '1'
-  status: accepted
-  publication: BRAINS 2026 (To appear)
-  publication_short: BRAINS 2026
-  abstract: 'AI agents increasingly act rather than merely read: across the Model
-    Context Protocol (MCP) ecosystem, the share of deployed tools that modify external
-    state has risen from 27% to 65% of tool use. When agents exercise this authority
-    on public blockchains through MCP, skills, and tool calling, the consequences
-    of an attack are governed by the blockchain execution layer rather than by conventional
-    software assumptions. This survey argues that four properties of that layer (irreversibility,
-    signing authority, continuous autonomy, and sequence-level composition) qualitatively
-    change the threat model, turning the recoverable failures of generic agent security
-    into a standing, irreversible loss. We organize the fragmented MCP-security literature
-    into an attack-surface taxonomy, then contribute a Web3 risk-mapping matrix that
-    ties each attack class to its amplified impact, the responsible amplifiers, a
-    representative mitigation, and the residual gap. We synthesize defenses, including
-    emerging blockchain-based mechanisms, and find them improving but insufficient:
-    measured protections stop fewer than 30% of attacks, and model-level safety refuses
-    fewer than 3%.'
-  tags:
-  - Security
-  - AI Agents
-  - Web3
-  - Survey
-  - First Author
-  featured: false
-  links:
-  - name: arXiv
-    url: https://arxiv.org/pdf/2608.17275
-  bibtex: "@inproceedings{karanjai2026,\n  title={When Agents Act on Web3: An Attack-Surface\
-    \ Survey of MCP, Skills, and Tool Calling},\n  author={Karanjai, Rabimba and Lu,\
-    \ Yang and Diallo, Nour and Xiong, Wujie and Xu, Lei and Shi, Weidong},\n  booktitle={BRAINS\
-    \ 2026 (To appear)},\n  year={2026},\n  eprint={2608.17275},\n  archivePrefix={arXiv}\n\
-    }"
 - slug: pace-policy-attested-contract-execution
   title: 'PACE: Policy-Attested Contract Execution for Safe AI Agents in Decentralized
     Finance'
@@ -506,6 +458,54 @@
     \ Lu, Yang and Williamson, Richard and Madhavarao, Hemanth Hegadehalli and Mehrotra,\
     \ Prakhar and Xu, Lei and Shi, Weidong},\n  booktitle={BRAINS 2026 (To appear)},\n\
     \  year={2026},\n  eprint={2608.17220},\n  archivePrefix={arXiv}\n}"
+- slug: agents-web3-attack-surface
+  title: 'When Agents Act on Web3: An Attack-Surface Survey of MCP, Skills, and Tool
+    Calling'
+  authors:
+  - Rabimba Karanjai
+  - Yang Lu
+  - Nour Diallo
+  - Wujie Xiong
+  - Lei Xu
+  - Weidong Shi
+  date: '2026-08-18T00:00:00Z'
+  doi: ''
+  publishDate: '2026-08-18T00:00:00Z'
+  publication_types:
+  - '1'
+  status: accepted
+  publication: BRAINS 2026 (To appear)
+  publication_short: BRAINS 2026
+  abstract: 'AI agents increasingly act rather than merely read: across the Model
+    Context Protocol (MCP) ecosystem, the share of deployed tools that modify external
+    state has risen from 27% to 65% of tool use. When agents exercise this authority
+    on public blockchains through MCP, skills, and tool calling, the consequences
+    of an attack are governed by the blockchain execution layer rather than by conventional
+    software assumptions. This survey argues that four properties of that layer (irreversibility,
+    signing authority, continuous autonomy, and sequence-level composition) qualitatively
+    change the threat model, turning the recoverable failures of generic agent security
+    into a standing, irreversible loss. We organize the fragmented MCP-security literature
+    into an attack-surface taxonomy, then contribute a Web3 risk-mapping matrix that
+    ties each attack class to its amplified impact, the responsible amplifiers, a
+    representative mitigation, and the residual gap. We synthesize defenses, including
+    emerging blockchain-based mechanisms, and find them improving but insufficient:
+    measured protections stop fewer than 30% of attacks, and model-level safety refuses
+    fewer than 3%.'
+  tags:
+  - Security
+  - AI Agents
+  - Web3
+  - Survey
+  - First Author
+  featured: false
+  links:
+  - name: arXiv
+    url: https://arxiv.org/pdf/2608.17275
+  bibtex: "@inproceedings{karanjai2026,\n  title={When Agents Act on Web3: An Attack-Surface\
+    \ Survey of MCP, Skills, and Tool Calling},\n  author={Karanjai, Rabimba and Lu,\
+    \ Yang and Diallo, Nour and Xiong, Wujie and Xu, Lei and Shi, Weidong},\n  booktitle={BRAINS\
+    \ 2026 (To appear)},\n  year={2026},\n  eprint={2608.17275},\n  archivePrefix={arXiv}\n\
+    }"
 - slug: allocation-before-ranking
   title: 'Allocation Before Ranking: Decoupled Token Compression for OmniLLMs'
   authors:
@@ -730,53 +730,6 @@
     \ for AI-Enabled Research},\n  author={Lu, Yang and Karanjai, Rabimba and Xu,\
     \ Lei and Shi, Weidong},\n  howpublished={arXiv preprint arXiv:2604.22026},\n\
     \  year={2026},\n  eprint={2604.22026},\n  archivePrefix={arXiv}\n}"
-- slug: qucowe
-  title: 'QuCoWE: Quantum Contrastive Word Embeddings with Variational Circuits for
-    Near-Term Quantum Devices'
-  authors:
-  - Rabimba Karanjai
-  - Hemanth Hegadehalli Madhavarao
-  - Lei Xu
-  - Weidong Shi
-  date: '2026-02-01T00:00:00Z'
-  doi: 10.1007/978-3-032-17625-7_6
-  publishDate: '2026-02-01T00:00:00Z'
-  citations: 1
-  publication_types:
-  - '1'
-  status: published
-  publication: International Workshop on Quantum Computing and Artificial Intelligence
-  publication_short: QC+AI 2026
-  abstract: We present QuCoWE, a framework that learns quantum-native word embeddings
-    by training parameterized quantum circuits (PQCs) with a contrastive skip-gram
-    objective. Words are mapped to shallow, hardware-efficient circuits with data
-    re-uploading and controlled ring entanglement; similarity is computed via quantum
-    state overlap (fidelity) and passed through a logit-fidelity scoring head that
-    recovers the shifted PMI semantics of SGNS/Noise-Contrastive Estimation. We introduce
-    an entanglement-budget regularizer based on single-qubit purities to keep circuits
-    trainable (mitigating barren plateaus), with a noise analysis for depolarizing
-    and readout errors. On Text8/WikiText-2 pretraining, QuCoWE reaches competitive
-    intrinsic (WordSim-353, SimLex-999) and extrinsic (SST-2, TREC-6) performance
-    versus classical baselines while using fewer learned parameters per token.
-  tags:
-  - Quantum Computing
-  - NLP
-  - Word Embeddings
-  - First Author
-  featured: false
-  links:
-  - name: PDF
-    url: /uploads/publications/qucowe.pdf
-  - name: arXiv
-    url: https://arxiv.org/pdf/2511.10179
-  - name: DOI
-    url: https://doi.org/10.1007/978-3-032-17625-7_6
-  bibtex: "@inproceedings{karanjai2026,\n  title={QuCoWE: Quantum Contrastive Word\
-    \ Embeddings with Variational Circuits for Near-Term Quantum Devices},\n  author={Karanjai,\
-    \ Rabimba and Madhavarao, Hemanth Hegadehalli and Xu, Lei and Shi, Weidong},\n\
-    \  booktitle={International Workshop on Quantum Computing and Artificial Intelligence},\n\
-    \  year={2026},\n  doi={10.1007/978-3-032-17625-7_6},\n  eprint={2511.10179},\n\
-    \  archivePrefix={arXiv}\n}"
 - slug: causalgraphx
   title: 'CausalGraphX: A Counterfactual Graph Neural Network Framework for Explainable
     Systemic Risk Assessment'
@@ -826,6 +779,53 @@
     \ Rabimba and Madhavarao, Hemanth Hegadehalli and Xu, Lei and Shi, Weidong},\n\
     \  booktitle={AAAI 2026 (AI4Finance)},\n  year={2026},\n  eprint={2607.14416},\n\
     \  archivePrefix={arXiv}\n}"
+- slug: qucowe
+  title: 'QuCoWE: Quantum Contrastive Word Embeddings with Variational Circuits for
+    Near-Term Quantum Devices'
+  authors:
+  - Rabimba Karanjai
+  - Hemanth Hegadehalli Madhavarao
+  - Lei Xu
+  - Weidong Shi
+  date: '2026-02-01T00:00:00Z'
+  doi: 10.1007/978-3-032-17625-7_6
+  publishDate: '2026-02-01T00:00:00Z'
+  citations: 1
+  publication_types:
+  - '1'
+  status: published
+  publication: International Workshop on Quantum Computing and Artificial Intelligence
+  publication_short: QC+AI 2026
+  abstract: We present QuCoWE, a framework that learns quantum-native word embeddings
+    by training parameterized quantum circuits (PQCs) with a contrastive skip-gram
+    objective. Words are mapped to shallow, hardware-efficient circuits with data
+    re-uploading and controlled ring entanglement; similarity is computed via quantum
+    state overlap (fidelity) and passed through a logit-fidelity scoring head that
+    recovers the shifted PMI semantics of SGNS/Noise-Contrastive Estimation. We introduce
+    an entanglement-budget regularizer based on single-qubit purities to keep circuits
+    trainable (mitigating barren plateaus), with a noise analysis for depolarizing
+    and readout errors. On Text8/WikiText-2 pretraining, QuCoWE reaches competitive
+    intrinsic (WordSim-353, SimLex-999) and extrinsic (SST-2, TREC-6) performance
+    versus classical baselines while using fewer learned parameters per token.
+  tags:
+  - Quantum Computing
+  - NLP
+  - Word Embeddings
+  - First Author
+  featured: false
+  links:
+  - name: PDF
+    url: /uploads/publications/qucowe.pdf
+  - name: arXiv
+    url: https://arxiv.org/pdf/2511.10179
+  - name: DOI
+    url: https://doi.org/10.1007/978-3-032-17625-7_6
+  bibtex: "@inproceedings{karanjai2026,\n  title={QuCoWE: Quantum Contrastive Word\
+    \ Embeddings with Variational Circuits for Near-Term Quantum Devices},\n  author={Karanjai,\
+    \ Rabimba and Madhavarao, Hemanth Hegadehalli and Xu, Lei and Shi, Weidong},\n\
+    \  booktitle={International Workshop on Quantum Computing and Artificial Intelligence},\n\
+    \  year={2026},\n  doi={10.1007/978-3-032-17625-7_6},\n  eprint={2511.10179},\n\
+    \  archivePrefix={arXiv}\n}"
 - slug: zkransomware
   title: 'zkRansomware: Proof-of-Data Recoverability and Multi-round Game Theoretic
     Modeling of Ransomware Decisions'
@@ -870,36 +870,6 @@
     \ Xinyu and Lu, Yang and Karanjai, Rabimba and Xu, Lei and Shi, Weidong},\n  howpublished={arXiv\
     \ preprint arXiv:2601.06667},\n  year={2026},\n  eprint={2601.06667},\n  archivePrefix={arXiv}\n\
     }"
-- slug: rules-that-govern
-  title: 'Rules That Govern: A Per-Property Analysis of Multi-Agent LLM Deliberation'
-  authors:
-  - Yang Lu
-  - Rabimba Karanjai
-  - Dana Alsagheer
-  - Lei Xu
-  - Weidong Shi
-  date: '2026-01-01T00:00:00Z'
-  doi: ''
-  publishDate: '2026-01-01T00:00:00Z'
-  publication_types:
-  - '3'
-  status: under-review
-  publication: Manuscript under review
-  publication_short: Manuscript under review
-  abstract: 'Under review: a per-property analysis of the rules and policy properties
-    that govern multi-agent LLM deliberation quality.'
-  tags:
-  - Agents
-  - Multi-Agent Systems
-  - Policy
-  featured: false
-  links:
-  - name: Scholar
-    url: https://scholar.google.com/scholar?q=Rules%20That%20Govern%3A%20A%20Per-Property%20Analysis%20of%20Multi-Agent%20LLM%20Deliberation
-  bibtex: "@misc{lu2026,\n  title={Rules That Govern: A Per-Property Analysis of Multi-Agent\
-    \ LLM Deliberation},\n  author={Lu, Yang and Karanjai, Rabimba and Alsagheer,\
-    \ Dana and Xu, Lei and Shi, Weidong},\n  howpublished={EMNLP 2026 (Under Review)},\n\
-    \  year={2026}\n}"
 - slug: routing-between-learned-reward-verifier
   title: 'Routing Between a Learned Reward and a Formal Verifier: Single-Pass Smart
     Contract Generation in Three Languages'
@@ -936,38 +906,6 @@
     \ (Under Review)},\n  year={2026}\n}"
   aliases:
   - /publication/closing-cost-gap-rl/
-- slug: bridging-confidentiality-reliability
-  title: 'Bridging Confidentiality and Reliability: Open-Weight Agents for Legal Reasoning'
-  authors:
-  - Dana Alsagheer
-  - Yang Lu
-  - Lei Xu
-  - Weidong Shi
-  - Rabimba Karanjai
-  date: '2026-01-01T00:00:00Z'
-  doi: ''
-  publishDate: '2026-01-01T00:00:00Z'
-  publication_types:
-  - '3'
-  status: under-review
-  publication: Manuscript under review
-  publication_short: Manuscript under review
-  abstract: 'Under review: open-weight agent architectures for legal reasoning that
-    keep client data confidential while preserving reliability guarantees of proprietary-model
-    pipelines.'
-  tags:
-  - AI Governance
-  - Security
-  - Law
-  featured: false
-  links:
-  - name: Scholar
-    url: https://scholar.google.com/scholar?q=Bridging%20Confidentiality%20and%20Reliability%3A%20Open-Weight%20Agents%20for%20Legal%20Reasoning
-  bibtex: "@misc{alsagheer2026,\n  title={Bridging Confidentiality and Reliability:\
-    \ Open-Weight Agents for Legal Reasoning},\n  author={Alsagheer, Dana and Lu,\
-    \ Yang and Xu, Lei and Shi, Weidong and Karanjai, Rabimba},\n  howpublished={ACM\
-    \ Symposium on Computer Science and Law 2026 (Under Review)},\n  year={2026}\n\
-    }"
 - slug: cost-of-going-wide
   title: 'The Cost of Going Wide: LLM Training across Geo-Distributed GPU Networks'
   authors:
@@ -1002,6 +940,68 @@
     \  year={2026}\n}"
   aliases:
   - /publication/training-llms-decentralized/
+- slug: rules-that-govern
+  title: 'Rules That Govern: A Per-Property Analysis of Multi-Agent LLM Deliberation'
+  authors:
+  - Yang Lu
+  - Rabimba Karanjai
+  - Dana Alsagheer
+  - Lei Xu
+  - Weidong Shi
+  date: '2026-01-01T00:00:00Z'
+  doi: ''
+  publishDate: '2026-01-01T00:00:00Z'
+  publication_types:
+  - '3'
+  status: under-review
+  publication: Manuscript under review
+  publication_short: Manuscript under review
+  abstract: 'Under review: a per-property analysis of the rules and policy properties
+    that govern multi-agent LLM deliberation quality.'
+  tags:
+  - Agents
+  - Multi-Agent Systems
+  - Policy
+  featured: false
+  links:
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=Rules%20That%20Govern%3A%20A%20Per-Property%20Analysis%20of%20Multi-Agent%20LLM%20Deliberation
+  bibtex: "@misc{lu2026,\n  title={Rules That Govern: A Per-Property Analysis of Multi-Agent\
+    \ LLM Deliberation},\n  author={Lu, Yang and Karanjai, Rabimba and Alsagheer,\
+    \ Dana and Xu, Lei and Shi, Weidong},\n  howpublished={EMNLP 2026 (Under Review)},\n\
+    \  year={2026}\n}"
+- slug: bridging-confidentiality-reliability
+  title: 'Bridging Confidentiality and Reliability: Open-Weight Agents for Legal Reasoning'
+  authors:
+  - Dana Alsagheer
+  - Yang Lu
+  - Lei Xu
+  - Weidong Shi
+  - Rabimba Karanjai
+  date: '2026-01-01T00:00:00Z'
+  doi: ''
+  publishDate: '2026-01-01T00:00:00Z'
+  publication_types:
+  - '3'
+  status: under-review
+  publication: Manuscript under review
+  publication_short: Manuscript under review
+  abstract: 'Under review: open-weight agent architectures for legal reasoning that
+    keep client data confidential while preserving reliability guarantees of proprietary-model
+    pipelines.'
+  tags:
+  - AI Governance
+  - Security
+  - Law
+  featured: false
+  links:
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=Bridging%20Confidentiality%20and%20Reliability%3A%20Open-Weight%20Agents%20for%20Legal%20Reasoning
+  bibtex: "@misc{alsagheer2026,\n  title={Bridging Confidentiality and Reliability:\
+    \ Open-Weight Agents for Legal Reasoning},\n  author={Alsagheer, Dana and Lu,\
+    \ Yang and Xu, Lei and Shi, Weidong and Karanjai, Rabimba},\n  howpublished={ACM\
+    \ Symposium on Computer Science and Law 2026 (Under Review)},\n  year={2026}\n\
+    }"
 - slug: unlocking-onchain-intelligence
   title: 'Unlocking On-Chain Intelligence: A Practical Framework for GenAI-Powered
     Smart Contracts'
@@ -1811,6 +1811,112 @@
     \ and Hussain, Aftab and Rabin, Md Rafiqul Islam and Xu, Lei and Shi, Weidong\
     \ and Alipour, Mohammad Amin},\n  howpublished={arXiv preprint arXiv:2407.05202},\n\
     \  year={2024},\n  eprint={2407.05202},\n  archivePrefix={arXiv}\n}"
+- slug: mitigating-hallucinations
+  title: Mitigating Hallucinations in AI-Driven Medical Diagnosis
+  authors:
+  - Rabimba Karanjai
+  - Suravi Majumder
+  date: '2024-05-01T00:00:00Z'
+  doi: ''
+  publishDate: '2024-05-01T00:00:00Z'
+  publication_types:
+  - '1'
+  status: published
+  publication: 3rd Annual AI in Health Conference, Rice University
+  publication_short: 3rd Annual AI in Health Conference, Rice University
+  abstract: 'Workshop presentation (3rd Annual AI in Health Conference, Ken Kennedy
+    Institute, Rice University, 2024): mitigating hallucinations in conversational
+    AI-driven medical diagnostic models through structured knowledge reinforcement.'
+  tags:
+  - AI
+  - Health
+  - LLM Hallucinations
+  - First Author
+  featured: false
+  links:
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=Mitigating%20Hallucinations%20in%20AI-Driven%20Medical%20Diagnosis
+  bibtex: "@inproceedings{karanjai2024,\n  title={Mitigating Hallucinations in AI-Driven\
+    \ Medical Diagnosis},\n  author={Karanjai, Rabimba and Majumder, Suravi},\n  booktitle={3rd\
+    \ Annual AI in Health Conference, Rice University},\n  year={2024}\n}"
+- slug: solmover-feasibility-icbc
+  title: 'SolMover: Feasibility of Using LLMs for Translating Smart Contracts'
+  authors:
+  - Rabimba Karanjai
+  - Lei Xu
+  - Weidong Shi
+  date: '2024-05-01T00:00:00Z'
+  doi: 10.1109/ICBC59979.2024.10634392
+  publishDate: '2024-05-01T00:00:00Z'
+  citations: 6
+  publication_types:
+  - '1'
+  status: published
+  publication: 2024 IEEE International Conference on Blockchain and Cryptocurrency
+    (ICBC)
+  publication_short: IEEE ICBC 2024
+  abstract: We investigate the feasibility of employing large language models (LLMs)
+    to translate smart contracts, focusing on their ability to emulate human translation
+    techniques. This inquiry centers on the potential of LLMs to comprehend a smart
+    contract written in Solidity and to produce an equivalent in Move, a low-resource
+    language. We introduce SolMover, a system designed to bridge the gap between Solidity
+    and Move through a multi-step knowledge distillation process. Our study aims to
+    elucidate whether LLMs can internalize coding concepts, generate specific sub-tasks
+    from a general prompt, produce compilable code in a language they were not extensively
+    trained on, and how compiler feedback can be used to debug and enhance the quality
+    of the generated code.
+  tags:
+  - Smart Contracts
+  - Blockchain
+  - Code Translation
+  - LLMs
+  - First Author
+  featured: false
+  links:
+  - name: PDF
+    url: /uploads/publications/solmover-feasibility-icbc.pdf
+  - name: DOI
+    url: https://doi.org/10.1109/ICBC59979.2024.10634392
+  bibtex: "@inproceedings{karanjai2024,\n  title={SolMover: Feasibility of Using LLMs\
+    \ for Translating Smart Contracts},\n  author={Karanjai, Rabimba and Xu, Lei and\
+    \ Shi, Weidong},\n  booktitle={2024 IEEE International Conference on Blockchain\
+    \ and Cryptocurrency (ICBC)},\n  year={2024},\n  doi={10.1109/ICBC59979.2024.10634392}\n\
+    }"
+- slug: trusted-infer-edge
+  title: Trusted LLM Inference on the Edge with Smart Contracts
+  authors:
+  - Rabimba Karanjai
+  - Weidong Shi
+  date: '2024-05-01T00:00:00Z'
+  doi: 10.1109/ICBC59979.2024.10634373
+  publishDate: '2024-05-01T00:00:00Z'
+  citations: 15
+  publication_types:
+  - '1'
+  status: published
+  publication: IEEE ICBC 2024
+  publication_short: IEEE ICBC 2024
+  abstract: As MLOps matures and the need for secure on-chain computation grows, we
+    introduce a framework that integrates blockchain technology — particularly the
+    Cosmos SDK — to facilitate distributed AI inferences on edge devices. Built on
+    WebAssembly, the system enables interchain communication and deployment of WASM
+    modules executing AI inferences across multiple blockchain nodes. We critically
+    assess its safety, scalability, and model security, with a focus on portability
+    and engine/model-agnostic deployment on edge devices.
+  tags:
+  - LLMs
+  - Smart Contracts
+  - Edge Computing
+  - First Author
+  featured: false
+  links:
+  - name: PDF
+    url: /uploads/publications/trusted-infer-edge.pdf
+  - name: DOI
+    url: https://doi.org/10.1109/ICBC59979.2024.10634373
+  bibtex: "@inproceedings{karanjai2024,\n  title={Trusted LLM Inference on the Edge\
+    \ with Smart Contracts},\n  author={Karanjai, Rabimba and Shi, Weidong},\n  booktitle={IEEE\
+    \ ICBC 2024},\n  year={2024},\n  doi={10.1109/ICBC59979.2024.10634373}\n}"
 - slug: evaluating-rationality
   title: Evaluating Irrationality in Large Language Models and Open Research Questions
   authors:
@@ -1887,112 +1993,6 @@
     \ through AI-Driven Analysis of Histopathology Images},\n  author={Karanjai, Rabimba\
     \ and Majumder, Suravi},\n  booktitle={3rd Annual AI in Health Conference, Rice\
     \ University},\n  year={2024}\n}"
-- slug: trusted-infer-edge
-  title: Trusted LLM Inference on the Edge with Smart Contracts
-  authors:
-  - Rabimba Karanjai
-  - Weidong Shi
-  date: '2024-05-01T00:00:00Z'
-  doi: 10.1109/ICBC59979.2024.10634373
-  publishDate: '2024-05-01T00:00:00Z'
-  citations: 15
-  publication_types:
-  - '1'
-  status: published
-  publication: IEEE ICBC 2024
-  publication_short: IEEE ICBC 2024
-  abstract: As MLOps matures and the need for secure on-chain computation grows, we
-    introduce a framework that integrates blockchain technology — particularly the
-    Cosmos SDK — to facilitate distributed AI inferences on edge devices. Built on
-    WebAssembly, the system enables interchain communication and deployment of WASM
-    modules executing AI inferences across multiple blockchain nodes. We critically
-    assess its safety, scalability, and model security, with a focus on portability
-    and engine/model-agnostic deployment on edge devices.
-  tags:
-  - LLMs
-  - Smart Contracts
-  - Edge Computing
-  - First Author
-  featured: false
-  links:
-  - name: PDF
-    url: /uploads/publications/trusted-infer-edge.pdf
-  - name: DOI
-    url: https://doi.org/10.1109/ICBC59979.2024.10634373
-  bibtex: "@inproceedings{karanjai2024,\n  title={Trusted LLM Inference on the Edge\
-    \ with Smart Contracts},\n  author={Karanjai, Rabimba and Shi, Weidong},\n  booktitle={IEEE\
-    \ ICBC 2024},\n  year={2024},\n  doi={10.1109/ICBC59979.2024.10634373}\n}"
-- slug: mitigating-hallucinations
-  title: Mitigating Hallucinations in AI-Driven Medical Diagnosis
-  authors:
-  - Rabimba Karanjai
-  - Suravi Majumder
-  date: '2024-05-01T00:00:00Z'
-  doi: ''
-  publishDate: '2024-05-01T00:00:00Z'
-  publication_types:
-  - '1'
-  status: published
-  publication: 3rd Annual AI in Health Conference, Rice University
-  publication_short: 3rd Annual AI in Health Conference, Rice University
-  abstract: 'Workshop presentation (3rd Annual AI in Health Conference, Ken Kennedy
-    Institute, Rice University, 2024): mitigating hallucinations in conversational
-    AI-driven medical diagnostic models through structured knowledge reinforcement.'
-  tags:
-  - AI
-  - Health
-  - LLM Hallucinations
-  - First Author
-  featured: false
-  links:
-  - name: Scholar
-    url: https://scholar.google.com/scholar?q=Mitigating%20Hallucinations%20in%20AI-Driven%20Medical%20Diagnosis
-  bibtex: "@inproceedings{karanjai2024,\n  title={Mitigating Hallucinations in AI-Driven\
-    \ Medical Diagnosis},\n  author={Karanjai, Rabimba and Majumder, Suravi},\n  booktitle={3rd\
-    \ Annual AI in Health Conference, Rice University},\n  year={2024}\n}"
-- slug: solmover-feasibility-icbc
-  title: 'SolMover: Feasibility of Using LLMs for Translating Smart Contracts'
-  authors:
-  - Rabimba Karanjai
-  - Lei Xu
-  - Weidong Shi
-  date: '2024-05-01T00:00:00Z'
-  doi: 10.1109/ICBC59979.2024.10634392
-  publishDate: '2024-05-01T00:00:00Z'
-  citations: 6
-  publication_types:
-  - '1'
-  status: published
-  publication: 2024 IEEE International Conference on Blockchain and Cryptocurrency
-    (ICBC)
-  publication_short: IEEE ICBC 2024
-  abstract: We investigate the feasibility of employing large language models (LLMs)
-    to translate smart contracts, focusing on their ability to emulate human translation
-    techniques. This inquiry centers on the potential of LLMs to comprehend a smart
-    contract written in Solidity and to produce an equivalent in Move, a low-resource
-    language. We introduce SolMover, a system designed to bridge the gap between Solidity
-    and Move through a multi-step knowledge distillation process. Our study aims to
-    elucidate whether LLMs can internalize coding concepts, generate specific sub-tasks
-    from a general prompt, produce compilable code in a language they were not extensively
-    trained on, and how compiler feedback can be used to debug and enhance the quality
-    of the generated code.
-  tags:
-  - Smart Contracts
-  - Blockchain
-  - Code Translation
-  - LLMs
-  - First Author
-  featured: false
-  links:
-  - name: PDF
-    url: /uploads/publications/solmover-feasibility-icbc.pdf
-  - name: DOI
-    url: https://doi.org/10.1109/ICBC59979.2024.10634392
-  bibtex: "@inproceedings{karanjai2024,\n  title={SolMover: Feasibility of Using LLMs\
-    \ for Translating Smart Contracts},\n  author={Karanjai, Rabimba and Xu, Lei and\
-    \ Shi, Weidong},\n  booktitle={2024 IEEE International Conference on Blockchain\
-    \ and Cryptocurrency (ICBC)},\n  year={2024},\n  doi={10.1109/ICBC59979.2024.10634392}\n\
-    }"
 - slug: voter-blockchain
   title: 'All We Need is Voter Feedback: A New Paradigm to Realize Politics without
     Politicians Using AI Models Aligned with Voter Inputs'
@@ -2248,6 +2248,47 @@
     \ Minority},\n  author={Tran, Quang Nhat and Chen, Lin and Xu, Lei and Lu, Yang\
     \ and Karanjai, Rabimba and Shi, Weidong},\n  howpublished={arXiv preprint arXiv:2306.07984},\n\
     \  year={2023},\n  eprint={2306.07984},\n  archivePrefix={arXiv}\n}"
+- slug: ai-governance
+  title: 'Decentralized Machine Learning Governance: Overview, Opportunities, and
+    Research Challenges'
+  authors:
+  - Dana R Alsagheer
+  - Nour Diallo
+  - Rabimba Karanjai
+  - Lei Xu
+  - Weidong Shi
+  date: '2023-05-01T00:00:00Z'
+  doi: 10.1109/ICBC56567.2023.10175000
+  publishDate: '2023-05-01T00:00:00Z'
+  citations: 2
+  publication_types:
+  - '1'
+  status: published
+  publication: IEEE ICBC 2023
+  publication_short: IEEE ICBC 2023
+  abstract: Researchers have started to recognize the necessity for a well-defined
+    ML governance framework based on the principle of decentralization and comprehensively
+    defining its scope of research and practice due to the growth of machine learning
+    (ML) research and applications in the real world and the success of blockchain-based
+    technology. In this paper, we study decentralized ML governance, which includes
+    ML value chain management, decentralized identity for the ML community, decentralized
+    ownership and rights management of ML assets, community-based decision-making
+    for the ML process, decentralized ML finance, and risk management.
+  tags:
+  - AI Governance
+  - Security
+  - Decentralized Systems
+  featured: false
+  links:
+  - name: PDF
+    url: /uploads/publications/ai-governance.pdf
+  - name: DOI
+    url: https://doi.org/10.1109/ICBC56567.2023.10175000
+  bibtex: "@inproceedings{alsagheer2023,\n  title={Decentralized Machine Learning\
+    \ Governance: Overview, Opportunities, and Research Challenges},\n  author={Alsagheer,\
+    \ Dana R and Diallo, Nour and Karanjai, Rabimba and Xu, Lei and Shi, Weidong},\n\
+    \  booktitle={IEEE ICBC 2023},\n  year={2023},\n  doi={10.1109/ICBC56567.2023.10175000}\n\
+    }"
 - slug: decentralize-infra-heterogeneous
   title: 'DHTee: Decentralized Infrastructure for Heterogeneous TEE'
   authors:
@@ -2293,47 +2334,6 @@
     \ for Heterogeneous TEE},\n  author={Karanjai, Rabimba and Gao, Zhimin and Chen,\
     \ Lin and Fan, Xinxin and Suh, Taeweon and Shi, Weidong and Xu, Lei},\n  booktitle={IEEE\
     \ ICBC 2023},\n  year={2023},\n  doi={10.1109/ICBC56567.2023.10174906}\n}"
-- slug: ai-governance
-  title: 'Decentralized Machine Learning Governance: Overview, Opportunities, and
-    Research Challenges'
-  authors:
-  - Dana R Alsagheer
-  - Nour Diallo
-  - Rabimba Karanjai
-  - Lei Xu
-  - Weidong Shi
-  date: '2023-05-01T00:00:00Z'
-  doi: 10.1109/ICBC56567.2023.10175000
-  publishDate: '2023-05-01T00:00:00Z'
-  citations: 2
-  publication_types:
-  - '1'
-  status: published
-  publication: IEEE ICBC 2023
-  publication_short: IEEE ICBC 2023
-  abstract: Researchers have started to recognize the necessity for a well-defined
-    ML governance framework based on the principle of decentralization and comprehensively
-    defining its scope of research and practice due to the growth of machine learning
-    (ML) research and applications in the real world and the success of blockchain-based
-    technology. In this paper, we study decentralized ML governance, which includes
-    ML value chain management, decentralized identity for the ML community, decentralized
-    ownership and rights management of ML assets, community-based decision-making
-    for the ML process, decentralized ML finance, and risk management.
-  tags:
-  - AI Governance
-  - Security
-  - Decentralized Systems
-  featured: false
-  links:
-  - name: PDF
-    url: /uploads/publications/ai-governance.pdf
-  - name: DOI
-    url: https://doi.org/10.1109/ICBC56567.2023.10175000
-  bibtex: "@inproceedings{alsagheer2023,\n  title={Decentralized Machine Learning\
-    \ Governance: Overview, Opportunities, and Research Challenges},\n  author={Alsagheer,\
-    \ Dana R and Diallo, Nour and Karanjai, Rabimba and Xu, Lei and Shi, Weidong},\n\
-    \  booktitle={IEEE ICBC 2023},\n  year={2023},\n  doi={10.1109/ICBC56567.2023.10175000}\n\
-    }"
 - slug: supporting-heterogeneous-infra
   title: Supporting Heterogeneous TEE for Critical Infrastructure Protection
   authors:
@@ -2649,6 +2649,44 @@
     \ Rabimba and Xu, L and Chen, L and Zhang, F and Gao, Z and Shi, W},\n  booktitle={ACM\
     \ HASP 2021},\n  year={2021},\n  doi={10.1145/3505253.3505259},\n  eprint={2203.12724},\n\
     \  archivePrefix={arXiv}\n}"
+- slug: us11025643b2
+  title: Mobile multi-party digitally signed documents and techniques for using these
+    allowing detection of tamper
+  authors:
+  - Divyesh Jadav
+  - Rabimba Karanjai
+  - Lawrence Koved
+  - Gabriel Alatorre
+  date: '2021-06-01T00:00:00Z'
+  publication_types:
+  - '8'
+  status: published
+  publication: US Patent US11025643B2
+  publication_short: US Patent US11025643B2
+  abstract: Techniques for mobile multi-party digitally signed documents that allow
+    detection of tamper. An issuing authority issues an authenticated base digital
+    document, and aggregate documents comprising the base document and one or more
+    attachments (such as visas or stamps) are created, updated, merged, and verified
+    by multiple parties. Using digital signatures, Merkle-tree structures, and optional
+    blockchain-based credential stores, updates can be performed and verified both
+    online and offline, so that unauthorized modifications, removal of attachments,
+    or concurrent changes can be detected and resolved by an arbiter. Assigned to
+    International Business Machines Corporation.
+  tags:
+  - Patent
+  - Security
+  - Blockchain
+  - Authentication
+  featured: false
+  links:
+  - name: DOI
+    url: https://patents.google.com/patent/US11025643B2/en
+  publishDate: '2021-06-01T00:00:00Z'
+  doi: ''
+  bibtex: "@misc{jadav2021,\n  title={Mobile multi-party digitally signed documents\
+    \ and techniques for using these allowing detection of tamper},\n  author={Jadav,\
+    \ Divyesh and Karanjai, Rabimba and Koved, Lawrence and Alatorre, Gabriel},\n\
+    \  howpublished={US Patent US11025643B2},\n  year={2021}\n}"
 - slug: event-driven-framework
   title: An event driven framework for smart contract execution
   authors:
@@ -2693,44 +2731,6 @@
     \ Karanjai, Rabimba and Xu, Lei and Gao, Zhimin and Chen, Lin and Shi, Weidong},\n\
     \  booktitle={ACM DEBS 2021},\n  year={2021},\n  doi={10.1145/3465480.3466924},\n\
     \  eprint={2101.05475},\n  archivePrefix={arXiv}\n}"
-- slug: us11025643b2
-  title: Mobile multi-party digitally signed documents and techniques for using these
-    allowing detection of tamper
-  authors:
-  - Divyesh Jadav
-  - Rabimba Karanjai
-  - Lawrence Koved
-  - Gabriel Alatorre
-  date: '2021-06-01T00:00:00Z'
-  publication_types:
-  - '8'
-  status: published
-  publication: US Patent US11025643B2
-  publication_short: US Patent US11025643B2
-  abstract: Techniques for mobile multi-party digitally signed documents that allow
-    detection of tamper. An issuing authority issues an authenticated base digital
-    document, and aggregate documents comprising the base document and one or more
-    attachments (such as visas or stamps) are created, updated, merged, and verified
-    by multiple parties. Using digital signatures, Merkle-tree structures, and optional
-    blockchain-based credential stores, updates can be performed and verified both
-    online and offline, so that unauthorized modifications, removal of attachments,
-    or concurrent changes can be detected and resolved by an arbiter. Assigned to
-    International Business Machines Corporation.
-  tags:
-  - Patent
-  - Security
-  - Blockchain
-  - Authentication
-  featured: false
-  links:
-  - name: DOI
-    url: https://patents.google.com/patent/US11025643B2/en
-  publishDate: '2021-06-01T00:00:00Z'
-  doi: ''
-  bibtex: "@misc{jadav2021,\n  title={Mobile multi-party digitally signed documents\
-    \ and techniques for using these allowing detection of tamper},\n  author={Jadav,\
-    \ Divyesh and Karanjai, Rabimba and Koved, Lawrence and Alatorre, Gabriel},\n\
-    \  howpublished={US Patent US11025643B2},\n  year={2021}\n}"
 - slug: conditional-cryptocurrency
   title: On Conditional Cryptocurrency With Privacy
   authors:
