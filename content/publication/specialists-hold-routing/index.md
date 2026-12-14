@@ -46,6 +46,8 @@ tags:
 - Routing
 featured: true
 links:
+- name: arXiv
+  url: https://arxiv.org/pdf/2612.08681
 - name: OpenReview
   url: https://openreview.net/forum?id=Dz9fIFWFd9
 - name: Scholar
