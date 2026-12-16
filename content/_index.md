@@ -51,7 +51,7 @@ sections:
         <div class="achievement-card" role="listitem">
         <div class="achievement-number">{{< stat "publications.peer_reviewed" >}}</div>
         <div class="achievement-label">Peer-Reviewed Publications</div>
-        <div class="achievement-detail">{{< stat "publications.first_author" >}} as first author across USENIX Security, ACM FSE, IEEE/ACM AIware, ACM SAC, IEEE ICBC — 4+ first-author manuscripts under review</div>
+        <div class="achievement-detail">{{< stat "publications.first_author" >}} as first author; published at NeurIPS, USENIX Security, ACM FSE, IEEE/ACM AIware, ACM SAC, IEEE ICBC — 4+ first-author manuscripts under review</div>
         </div>
         <div class="achievement-card" role="listitem">
         <div class="achievement-number">1 + 8</div>
@@ -183,6 +183,21 @@ sections:
       text: |-
         <div class="oss-grid" role="list">
         <div class="oss-card" role="listitem">
+        <div class="oss-name"><a href="https://github.com/rabimba/celgemma" target="_blank" rel="noopener">CellGemma Perturbation Studio</a></div>
+        <div class="oss-desc">Local workstation for Google DeepMind&rsquo;s 282K-vocab Gemma 4 virtual cell model (google/cellgemma-e4b) across 13 assay decoders on a 12 GB GPU.</div>
+        <div class="oss-meta">Python &middot; <a href="/blog/cellgemma-perturbation-studio-running/">Blog post</a></div>
+        </div>
+        <div class="oss-card" role="listitem">
+        <div class="oss-name"><a href="/blog/duostudio-building-open-source-ai-music/">DuoStudio</a></div>
+        <div class="oss-desc">Browser-native open-source AI music DAW pairing cloud Lyria 4 multi-turn arrangement with in-browser WebGPU Magenta RealTime 3 accompaniment.</div>
+        <div class="oss-meta">WebGPU &middot; <a href="/blog/duostudio-building-open-source-ai-music/">Blog post</a></div>
+        </div>
+        <div class="oss-card" role="listitem">
+        <div class="oss-name"><a href="https://github.com/rabimba/cite-track" target="_blank" rel="noopener">cite-track</a></div>
+        <div class="oss-desc">Cross-platform citation and publication tracker for monitoring paper metrics, co-author links, and venue updates from your desktop.</div>
+        <div class="oss-meta">Rust &middot; Desktop &amp; Menu Bar</div>
+        </div>
+        <div class="oss-card" role="listitem">
         <div class="oss-name"><a href="https://github.com/rabimba/ConferenceRank" target="_blank" rel="noopener">ConferenceRank</a></div>
         <div class="oss-desc">One-stop CS venue evaluation — CORE/SJR ranks, acceptance-rate trends, AoE deadlines, and venue suggester. Ships MCP server, JSON API, and agent skill for LLM consumption.</div>
         <div class="oss-meta">TypeScript &middot; <a href="https://conferencerank.rabimba.fyi/" target="_blank" rel="noopener">Live site</a></div>
@@ -204,8 +219,8 @@ sections:
         </div>
         <div class="oss-card" role="listitem">
         <div class="oss-name"><a href="https://github.com/rabimba/GDE-ML-Artifacts" target="_blank" rel="noopener">GDE-ML-Artifacts</a></div>
-        <div class="oss-desc">Hands-on AI/ML workshop code, codelabs, and interactive presentation decks from Google Developer Expert sessions on Gemini, ADK, MCP, and Cloud Run.</div>
-        <div class="oss-meta">Jupyter &amp; TypeScript &middot; ★ 25</div>
+        <div class="oss-desc">GDE talk &amp; workshop hub: interactive decks with speaker consoles, the KubeCon 2026 FleetKV Go router, TorchTPU kernel labs, ADK agent demos, and 15 modernized Gemini/Gemma Colab notebooks.</div>
+        <div class="oss-meta">Jupyter, Python &amp; Go &middot; ★ 25 &middot; <a href="https://rabimba.fyi/GDE-ML-Artifacts/" target="_blank" rel="noopener">Portal</a></div>
         </div>
         <div class="oss-card" role="listitem">
         <div class="oss-name"><a href="https://github.com/rabimba/vllm-xla-bench" target="_blank" rel="noopener">vllm-xla-bench</a></div>

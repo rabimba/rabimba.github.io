@@ -20,8 +20,8 @@ from datetime import date
 
 import requests
 
-OPENALEX_IDS = ["A5016852422", "A5100493788", "A5137309728"]
-SEMANTICSCHOLAR_AUTHOR_IDS = ["74167114", "2335666645"]
+OPENALEX_IDS = ["A5016852422", "A5100493788", "A5137309728", "A5163124800"]
+SEMANTICSCHOLAR_AUTHOR_IDS = ["74167114", "2335666645", "2536764178"]
 DBLP_PID = "283/5555"
 PUB_DIR = os.path.join(os.path.dirname(__file__), "..", "content", "publication")
 

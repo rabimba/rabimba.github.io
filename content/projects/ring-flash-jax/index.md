@@ -15,6 +15,10 @@ links:
   icon_pack: fab
   name: GitHub
   url: https://github.com/rabimba/ring-flash-jax
+- icon: newspaper
+  icon_pack: fas
+  name: Blog Post
+  url: /blog/the-hidden-performance-trap-in-causal/
 
 ---
 

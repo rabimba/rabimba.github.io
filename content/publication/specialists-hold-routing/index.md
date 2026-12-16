@@ -14,7 +14,7 @@ doi: ''
 publishDate: '2026-09-27T00:00:00Z'
 publication_types:
 - '1'
-status: accepted
+status: published
 publication: The Fortieth Annual Conference on Neural Information Processing Systems
   (NeurIPS 2026)
 publication_short: NeurIPS 2026
@@ -46,6 +46,8 @@ tags:
 - Routing
 featured: true
 links:
+- name: arXiv
+  url: https://arxiv.org/pdf/2612.08681
 - name: OpenReview
   url: https://openreview.net/forum?id=Dz9fIFWFd9
 - name: Scholar
@@ -54,7 +56,7 @@ bibtex: "@inproceedings{hou2026,\n  title={Specialists Hold, Generalists Discoun
   \ Asymmetric Equilibrium in LLM Routing Auctions},\n  author={Hou, Xinyu and Lu,\
   \ Yang and Karanjai, Rabimba and Pan, Pei-Chi and Lin, Sen and Xu, Lei and Shi,\
   \ Weidong},\n  booktitle={The Fortieth Annual Conference on Neural Information Processing\
-  \ Systems (NeurIPS 2026)},\n  year={2026}\n}"
+  \ Systems (NeurIPS 2026)},\n  year={2026},\n  eprint={2612.08681},\n  archivePrefix={arXiv}\n}"
 ---
 
 

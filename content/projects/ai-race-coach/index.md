@@ -29,6 +29,12 @@ links:
   icon_pack: fab
   name: GitHub
   url: https://github.com/rabimba/speedracer-AI
+- icon: newspaper
+  icon_pack: fas
+  name: DPO Fine-Tuning
+  url: /blog/racecraft-fine-tuning-gemma-4-dpo/
+- name: Hugging Face
+  url: https://huggingface.co/rabimba/gemma2racer
 ---
 
 The AI Race Coach (Project Koru) is a real-time coaching system for motorsports, developed during the Google I/O GDE Field Test at Sonoma Raceway. The project demonstrated how agentic AI can bridge domain gaps between software engineering and racing expertise.

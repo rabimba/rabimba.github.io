@@ -1,0 +1,4 @@
+{{- define "main" -}}
+{{ if not .IsHome }}<h1 class="sr-only">{{ .Title }}</h1>{{ end }}
+{{ partial "landing_page.html" . }}
+{{- end -}}

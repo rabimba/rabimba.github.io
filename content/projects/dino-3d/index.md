@@ -11,6 +11,10 @@ reading_time: false
 featured: false
 
 links:
+- icon: globe
+  icon_pack: fas
+  name: Play Live
+  url: https://rabimba.fyi/dino-3d/
 - icon: github
   icon_pack: fab
   name: GitHub

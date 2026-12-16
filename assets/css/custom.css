@@ -259,3 +259,49 @@
 .up-invite { border: 1px dashed var(--color-border, #e2e8f0); border-radius: 0.875rem; padding: 1.25rem 1.5rem; background: rgba(99, 102, 241, 0.04); display: flex; flex-direction: column; gap: 0.4rem; align-items: flex-start; }
 .up-invite-title { font-weight: 800; font-size: 1rem; }
 .up-invite-text { font-size: 0.875rem; opacity: 0.7; margin-bottom: 0.35rem; }
+
+/* Page titles for custom templates (.article-container is a max-width wrapper only;
+   Tailwind preflight leaves h1/h3 at body size) */
+.article-container > h1 {
+    font-size: 1.875rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0.25rem 0 0.5rem;
+}
+.article-container .page-subtitle {
+    font-size: 1.125rem;
+    line-height: 1.5;
+    opacity: 0.75;
+    margin: 0 0 0.25rem;
+}
+.article-container h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 1.5rem 0 0.5rem;
+}
+
+/* Markdown body in .article-style — preflight strips list markers and heading sizes */
+.article-style p { margin: 0.75rem 0; }
+.article-style ul { list-style: disc; padding-left: 1.5rem; margin: 0.75rem 0; }
+.article-style ol { list-style: decimal; padding-left: 1.5rem; margin: 0.75rem 0; }
+.article-style li { margin: 0.25rem 0; }
+.article-style h2 { font-size: 1.5rem; font-weight: 700; margin: 1.75rem 0 0.75rem; }
+.article-style h3 { font-size: 1.25rem; font-weight: 600; margin: 1.5rem 0 0.5rem; }
+.article-style h4 { font-size: 1.1rem; font-weight: 600; margin: 1.25rem 0 0.5rem; }
+
+/* Dark-mode variants for hardcoded light-only colors above */
+.dark .pub-card.distinguished,
+html.dark .pub-card.distinguished {
+    background-color: rgba(96, 165, 250, 0.10);
+    border-left-color: #60a5fa;
+}
+.dark .badge-first-author,
+html.dark .badge-first-author {
+    background-color: rgba(167, 139, 250, 0.18);
+    color: #c4b5fd;
+}
+.dark .badge-distinguished,
+html.dark .badge-distinguished {
+    background-color: rgba(250, 204, 21, 0.18);
+    color: #fde047;
+}

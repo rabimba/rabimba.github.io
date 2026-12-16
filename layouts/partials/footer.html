@@ -1,9 +1,0 @@
-<footer class="site-footer" data-pagefind-ignore>
-    <div class="container">
-        <p class="powered-by">
-            {{- with site.Params.footer.copyright.notice -}}
-            {{- replace . "{year}" now.Year | markdownify -}}
-            {{- end -}}
-        </p>
-    </div>
-</footer>

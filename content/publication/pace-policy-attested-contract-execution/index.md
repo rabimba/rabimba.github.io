@@ -42,6 +42,8 @@ featured: false
 links:
 - name: arXiv
   url: https://arxiv.org/pdf/2608.17220
+- name: Scholar
+  url: https://scholar.google.com/scholar?q=PACE%3A%20Policy-Attested%20Contract%20Execution%20for%20Safe%20AI%20Agents%20in%20Decentralized%20Finance
 bibtex: "@inproceedings{karanjai2026,\n  title={PACE: Policy-Attested Contract Execution\
   \ for Safe AI Agents in Decentralized Finance},\n  author={Karanjai, Rabimba and\
   \ Lu, Yang and Williamson, Richard and Madhavarao, Hemanth Hegadehalli and Mehrotra, Prakhar and Xu,\

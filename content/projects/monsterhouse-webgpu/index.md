@@ -11,6 +11,10 @@ reading_time: false
 featured: false
 
 links:
+- icon: globe
+  icon_pack: fas
+  name: Live Demo
+  url: https://rabimba.fyi/monsterhouse-webgpu/
 - icon: github
   icon_pack: fab
   name: GitHub

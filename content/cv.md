@@ -156,15 +156,15 @@ type: page
 <!-- Stats Grid -->
 <div class="cv-stats">
   <div class="cv-stat-card">
-    <div class="cv-stat-number">38</div>
-    <div class="cv-stat-label">Peer-Reviewed Publications (29 first-author)</div>
+    <div class="cv-stat-number">{{< stat "publications.peer_reviewed" >}}</div>
+    <div class="cv-stat-label">Peer-Reviewed Publications ({{< stat "publications.first_author" >}} first-author)</div>
   </div>
   <div class="cv-stat-card">
     <div class="cv-stat-number">1 + 8</div>
     <div class="cv-stat-label">US Patents (1 granted, 8 filed)</div>
   </div>
   <div class="cv-stat-card">
-    <div class="cv-stat-number">90+</div>
+    <div class="cv-stat-number">{{< stat "talks" >}}</div>
     <div class="cv-stat-label">Invited Talks</div>
   </div>
   <div class="cv-stat-card">

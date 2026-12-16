@@ -14,6 +14,10 @@ links:
   icon_pack: fas
   name: Live Site
   url: https://baypujo.rabimba.fyi/
+- icon: github
+  icon_pack: fab
+  name: GitHub
+  url: https://github.com/rabimba/baypujo
 ---
 
 [Bay Area Pujo Parikrama](https://baypujo.rabimba.fyi/) is a comprehensive community guide and route planner for Durga Puja celebrations across the San Francisco Bay Area.

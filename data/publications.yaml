@@ -17,7 +17,7 @@
   publication_types:
   - '3'
   status: preprint
-  publication: arXiv
+  publication: arXiv preprint arXiv:2611.27326
   publication_short: arXiv
   abstract: 'Chain-of-thought prompting significantly improves the reasoning capabilities
     of large language models (LLMs) but incurs high inference costs due to lengthy
@@ -34,20 +34,26 @@
     existing lossy methods, allowing practitioners to stack lossless and lossy compression
     while fully preserving the transparency of LLM reasoning.'
   tags:
+  - LLMs
+  - Reasoning
+  - Token Compression
   - First Author
   featured: false
   draft: false
   links:
   - name: DOI
-    url: https://doi.org/10.48550/arxiv.2611.27326
+    url: https://doi.org/10.48550/arXiv.2611.27326
   - name: arXiv
     url: https://arxiv.org/pdf/2611.27326
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=Reasoning%20in%20Fewer%20Tokens%3A%20Concept-Normalized%20Multilingual%20Scratchpads%20and%20Reversible%20Model-Adaptive%20Reasoning%20Codes
   bibtex: "@misc{karanjai2026,\n  title={Reasoning in Fewer Tokens: Concept-Normalized\
     \ Multilingual Scratchpads and Reversible Model-Adaptive Reasoning Codes},\n \
     \ author={Karanjai, Rabimba and Hada, Suryabhan Singh and Madhavarao, Hemanth\
     \ Hegadehalli and Gu, Qun and George, Libin N. and Sun, Wenhuan and Monga, Neha\
-    \ and Williamson, Richard and Mehrotra, Prakhar},\n  howpublished={arXiv},\n \
-    \ year={2026},\n  eprint={2611.27326},\n  archivePrefix={arXiv}\n}"
+    \ and Williamson, Richard and Mehrotra, Prakhar},\n  howpublished={arXiv preprint\
+    \ arXiv:2611.27326},\n  year={2026},\n  eprint={2611.27326},\n  archivePrefix={arXiv}\n\
+    }"
 - slug: one-schedule-does-not-fit-all-adaptive-inference-schedules-f
   title: 'One Schedule Does Not Fit All: Adaptive Inference Schedules for Diffusion
     Language Models'
@@ -81,6 +87,8 @@
     2% at a nominal 5% level.
   tags:
   - LLMs
+  - Diffusion
+  - Inference
   - First Author
   featured: false
   draft: false
@@ -89,6 +97,8 @@
     url: https://doi.org/10.48550/arXiv.2611.25895
   - name: arXiv
     url: https://arxiv.org/pdf/2611.25895
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=One%20Schedule%20Does%20Not%20Fit%20All%3A%20Adaptive%20Inference%20Schedules%20for%20Diffusion%20Language%20Models
   bibtex: "@misc{karanjai2026,\n  title={One Schedule Does Not Fit All: Adaptive Inference\
     \ Schedules for Diffusion Language Models},\n  author={Karanjai, Rabimba and Pang,\
     \ Linsey and Madhavarao, Hemanth Hegadehalli and Williamson, Richard and Kona,\
@@ -317,7 +327,7 @@
   publishDate: '2026-09-27T00:00:00Z'
   publication_types:
   - '1'
-  status: accepted
+  status: published
   publication: The Fortieth Annual Conference on Neural Information Processing Systems
     (NeurIPS 2026)
   publication_short: NeurIPS 2026
@@ -350,6 +360,8 @@
   - Routing
   featured: true
   links:
+  - name: arXiv
+    url: https://arxiv.org/pdf/2612.08681
   - name: OpenReview
     url: https://openreview.net/forum?id=Dz9fIFWFd9
   - name: Scholar
@@ -358,7 +370,8 @@
     \ Asymmetric Equilibrium in LLM Routing Auctions},\n  author={Hou, Xinyu and Lu,\
     \ Yang and Karanjai, Rabimba and Pan, Pei-Chi and Lin, Sen and Xu, Lei and Shi,\
     \ Weidong},\n  booktitle={The Fortieth Annual Conference on Neural Information\
-    \ Processing Systems (NeurIPS 2026)},\n  year={2026}\n}"
+    \ Processing Systems (NeurIPS 2026)},\n  year={2026},\n  eprint={2612.08681},\n\
+    \  archivePrefix={arXiv}\n}"
 - slug: reachability-capability-confinement
   title: Reachability-Based Capability Confinement for LLM Agents under Indirect Prompt
     Injection
@@ -452,6 +465,8 @@
   links:
   - name: arXiv
     url: https://arxiv.org/pdf/2608.17275
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=When%20Agents%20Act%20on%20Web3%3A%20An%20Attack-Surface%20Survey%20of%20MCP%2C%20Skills%2C%20and%20Tool%20Calling
   bibtex: "@inproceedings{karanjai2026,\n  title={When Agents Act on Web3: An Attack-Surface\
     \ Survey of MCP, Skills, and Tool Calling},\n  author={Karanjai, Rabimba and Lu,\
     \ Yang and Diallo, Nour and Xiong, Wujie and Xu, Lei and Shi, Weidong},\n  booktitle={BRAINS\
@@ -501,6 +516,8 @@
   links:
   - name: arXiv
     url: https://arxiv.org/pdf/2608.17220
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=PACE%3A%20Policy-Attested%20Contract%20Execution%20for%20Safe%20AI%20Agents%20in%20Decentralized%20Finance
   bibtex: "@inproceedings{karanjai2026,\n  title={PACE: Policy-Attested Contract Execution\
     \ for Safe AI Agents in Decentralized Finance},\n  author={Karanjai, Rabimba and\
     \ Lu, Yang and Williamson, Richard and Madhavarao, Hemanth Hegadehalli and Mehrotra,\

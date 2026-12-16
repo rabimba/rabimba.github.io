@@ -40,6 +40,8 @@ featured: false
 links:
 - name: arXiv
   url: https://arxiv.org/pdf/2608.17275
+- name: Scholar
+  url: https://scholar.google.com/scholar?q=When%20Agents%20Act%20on%20Web3%3A%20An%20Attack-Surface%20Survey%20of%20MCP%2C%20Skills%2C%20and%20Tool%20Calling
 bibtex: "@inproceedings{karanjai2026,\n  title={When Agents Act on Web3: An Attack-Surface\
   \ Survey of MCP, Skills, and Tool Calling},\n  author={Karanjai, Rabimba and Lu,\
   \ Yang and Diallo, Nour and Xiong, Wujie and Xu, Lei and Shi, Weidong},\n  booktitle={BRAINS\

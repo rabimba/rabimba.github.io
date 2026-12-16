@@ -11,6 +11,10 @@ reading_time: false
 featured: false
 
 links:
+- icon: globe
+  icon_pack: fas
+  name: Live Observatory
+  url: https://rabimba.fyi/carbon-lens/
 - icon: github
   icon_pack: fab
   name: GitHub

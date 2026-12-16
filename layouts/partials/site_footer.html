@@ -1,6 +1,6 @@
-<footer class="site-footer" data-pagefind-ignore>
-  <div class="container">
-    <p class="powered-by">
+<footer class="site-footer border-t border-gray-200 dark:border-gray-800" data-pagefind-ignore>
+  <div class="mx-auto max-w-screen-lg px-6 py-5">
+    <p class="powered-by text-center text-sm text-gray-500 dark:text-gray-400">
       {{- with site.Params.footer.copyright.notice -}}
         {{- replace . "{year}" now.Year | markdownify -}}
       {{- end -}}
