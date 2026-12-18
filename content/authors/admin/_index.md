@@ -127,7 +127,7 @@ work:
     summary: |
       Developed a tamper-evident mobile application solution verifying application integrity using ARM TrustZone and blockchain.
   - position: Researcher
-    company_name: IBM T J Watson Research Lab
+    company_name: IBM T. J. Watson Research Center
     company_url: ''
     icon: ''
     date_start: 2014-05-01

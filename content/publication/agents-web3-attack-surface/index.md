@@ -13,9 +13,9 @@ doi: ''
 publishDate: '2026-08-18T00:00:00Z'
 publication_types:
 - '1'
-status: accepted
-publication: BRAINS 2026 (To appear)
-publication_short: BRAINS 2026
+status: published
+publication: IEEE Conference on Blockchain Research & Applications for Innovative Networks and Services (BRAINS 2026)
+publication_short: IEEE BRAINS 2026
 abstract: 'AI agents increasingly act rather than merely read: across the Model Context
   Protocol (MCP) ecosystem, the share of deployed tools that modify external state
   has risen from 27% to 65% of tool use. When agents exercise this authority on public

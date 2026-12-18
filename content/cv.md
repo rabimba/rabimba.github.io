@@ -1,6 +1,6 @@
 ---
 title: Curriculum Vitae
-date: 2026-12-06
+date: 2026-12-18
 type: page
 ---
 
@@ -12,7 +12,7 @@ type: page
     <h1>Rabimba Karanjai</h1>
     <p class="cv-hero-tagline">Staff Agentic AI Researcher · PhD · Google Developer Expert</p>
     <div class="cv-hero-links">
-      <a href="/uploads/resume.pdf?v=946ec3370089fc7aa29cdd62bb73078e" class="cv-btn cv-btn-primary" target="_blank">
+      <a href="/uploads/resume.pdf?v=28b633210bddb71726e7d82edd0ef1d4" class="cv-btn cv-btn-primary" target="_blank">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
         Download Full CV (PDF)
       </a>
@@ -52,7 +52,7 @@ type: page
     <div class="cv-chapter-content">
       <div class="cv-chapter-year">2014</div>
       <h2>Watson & The Research Lab</h2>
-      <p>Joined <strong>IBM T.J. Watson Research Lab</strong>. Embedded cognitive computing and NLP into Watson solutions. Trained custom NLP models before "LLM" was a buzzword.</p>
+      <p>Joined <strong>IBM T.J. Watson Research Center</strong>. Embedded cognitive computing and NLP into Watson solutions. Trained custom NLP models before "LLM" was a buzzword.</p>
       <div class="cv-chapter-tags">
         <span class="cv-tag">Watson</span>
         <span class="cv-tag">NLP</span>
@@ -123,7 +123,7 @@ type: page
       <div class="cv-chapter-year">2020 – 2025</div>
       <h2>The PhD Quest: Teaching AI to Reason</h2>
       <p>PhD at <strong>University of Houston</strong>, advised by Prof. Weidong Shi. Dissertation: "Teaching AIs to Reason and Code, Confidentially." Won the <strong>Dan E. Wells Outstanding Dissertation Award</strong>.</p>
-      <p class="cv-highlight">38 peer-reviewed publications (29 first-author). $90K in research grants as Principal Investigator (4x). ACM SIGSOFT Distinguished Paper Award. HASP @ MICRO Best Paper Award. Google Cloud Research Innovator.</p>
+      <p class="cv-highlight">{{< stat "publications.peer_reviewed" >}} peer-reviewed publications ({{< stat "publications.first_author" >}} first-author). $90K in research grants as Principal Investigator (4x). ACM SIGSOFT Distinguished Paper Award. HASP @ MICRO Best Paper Award. Google Cloud Research Innovator.</p>
       <div class="cv-chapter-tags">
         <span class="cv-tag">LLM Reasoning</span>
         <span class="cv-tag">Smart Contracts</span>
@@ -248,7 +248,7 @@ type: page
 <!-- CV Download CTA -->
 <div class="cv-cta">
   <p>Want the full detailed CV with publications, references, and complete work history?</p>
-  <a href="/uploads/resume.pdf?v=946ec3370089fc7aa29cdd62bb73078e" class="cv-btn cv-btn-primary" target="_blank">
+  <a href="/uploads/resume.pdf?v=28b633210bddb71726e7d82edd0ef1d4" class="cv-btn cv-btn-primary" target="_blank">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
     Download Full CV (PDF)
   </a>

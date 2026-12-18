@@ -1,3 +1,52 @@
+- slug: moco-token-compression-omnillms
+  title: 'MoCo: Modality-Aware Decoder-Side Token Compression for Video–Audio OmniLLMs'
+  aliases:
+  - /publication/allocation-before-ranking/
+  authors:
+  - Zhenghui Guo
+  - Yilin Yang
+  - Yuanbin Man
+  - Miao Yin
+  - Weidong Shi
+  - Rabimba Karanjai
+  - Omprakash Gnawali
+  - Chengming Zhang
+  date: '2026-12-17T00:00:00Z'
+  doi: ''
+  publishDate: '2026-12-17T00:00:00Z'
+  publication_types:
+  - '1'
+  status: accepted
+  publication: International Conference on Learning Representations (ICLR 2027)
+  publication_short: ICLR 2027
+  abstract: 'Token compression in OmniLLMs is typically posed as a single saliency-ranking
+    problem: score each multimodal token, keep the top-K. We argue this abstraction
+    is mis-specified. The same attention score simultaneously decides two things:
+    how much retained capacity each modality receives, and which tokens within a modality
+    are kept. A shared top-K rule therefore inherits this audio-favoring allocation
+    prior, spending retained capacity on audio before video tokens have a chance to
+    compete. We propose a training-free, modality-aware decoder-side token compression
+    method that first assigns explicit audio and video budgets, then performs allocation-normalized
+    ranking within each modality at modality-specific shallow layers, significantly
+    reducing token cost while preserving accuracy across audio-grounded, audio-video
+    joint, visual-dominant, and video-centric benchmarks.'
+  tags:
+  - LLMs
+  - Token Compression
+  - Efficiency
+  - Multimodal
+  featured: true
+  links:
+  - name: arXiv
+    url: https://arxiv.org/pdf/2608.01665
+  - name: Scholar
+    url: https://scholar.google.com/scholar?q=MoCo%3A%20Modality-Aware%20Decoder-Side%20Token%20Compression%20for%20Video-Audio%20OmniLLMs
+  bibtex: "@inproceedings{guo2027moco,\n  title={MoCo: Modality-Aware Decoder-Side\
+    \ Token Compression for Video--Audio OmniLLMs},\n  author={Guo, Zhenghui and Yang,\
+    \ Yilin and Man, Yuanbin and Yin, Miao and Shi, Weidong and Karanjai, Rabimba\
+    \ and Gnawali, Omprakash and Zhang, Chengming},\n  booktitle={International Conference\
+    \ on Learning Representations (ICLR)},\n  year={2027},\n  eprint={2608.01665},\n\
+    \  archivePrefix={arXiv}\n}"
 - slug: reasoning-in-fewer-tokens-concept-normalized-multilingual-sc
   title: 'Reasoning in Fewer Tokens: Concept-Normalized Multilingual Scratchpads and
     Reversible Model-Adaptive Reasoning Codes'
@@ -437,9 +486,10 @@
   publishDate: '2026-08-18T00:00:00Z'
   publication_types:
   - '1'
-  status: accepted
-  publication: BRAINS 2026 (To appear)
-  publication_short: BRAINS 2026
+  status: published
+  publication: IEEE Conference on Blockchain Research & Applications for Innovative
+    Networks and Services (BRAINS 2026)
+  publication_short: IEEE BRAINS 2026
   abstract: 'AI agents increasingly act rather than merely read: across the Model
     Context Protocol (MCP) ecosystem, the share of deployed tools that modify external
     state has risen from 27% to 65% of tool use. When agents exercise this authority
@@ -488,9 +538,10 @@
   publishDate: '2026-08-18T00:00:00Z'
   publication_types:
   - '1'
-  status: accepted
-  publication: BRAINS 2026 (To appear)
-  publication_short: BRAINS 2026
+  status: published
+  publication: IEEE Conference on Blockchain Research & Applications for Innovative
+    Networks and Services (BRAINS 2026)
+  publication_short: IEEE BRAINS 2026
   abstract: Autonomous AI agents are emerging as interfaces for decentralized finance
     (DeFi) actions such as swaps, lending operations, and yield management. Because
     these agents rely on large language models (LLMs) to plan transactions, they inherit
@@ -523,52 +574,6 @@
     \ Lu, Yang and Williamson, Richard and Madhavarao, Hemanth Hegadehalli and Mehrotra,\
     \ Prakhar and Xu, Lei and Shi, Weidong},\n  booktitle={BRAINS 2026 (To appear)},\n\
     \  year={2026},\n  eprint={2608.17220},\n  archivePrefix={arXiv}\n}"
-- slug: allocation-before-ranking
-  title: 'Allocation Before Ranking: Decoupled Token Compression for OmniLLMs'
-  authors:
-  - Zhenghui Guo
-  - Yilin Yang
-  - Yuanbin Man
-  - Miao Yin
-  - Weidong Shi
-  - Rabimba Karanjai
-  - Omprakash Gnawali
-  - Chengming Zhang
-  date: '2026-08-03T00:00:00Z'
-  doi: ''
-  publishDate: '2026-08-03T00:00:00Z'
-  publication_types:
-  - '3'
-  status: under-review
-  publication: Manuscript under review
-  publication_short: Under review
-  abstract: 'Token compression in OmniLLMs is typically posed as a single saliency-ranking
-    problem: score each multimodal token, keep the top-K. We argue this abstraction
-    is mis-specified. The same attention score simultaneously decides two things:
-    how much retained capacity each modality receives, and which tokens within a modality
-    are kept. A shared top-K rule therefore inherits this audio-favoring allocation
-    prior, spending retained capacity on audio before video tokens have a chance to
-    compete. We propose Macer, a training-free compressor that first assigns explicit
-    audio and video budgets, then performs allocation-normalized ranking within each
-    modality at modality-specific shallow layers. Macer significantly reduces token
-    cost while preserving accuracy across audio-grounded, audio-video joint, visual-dominant,
-    and video-centric benchmarks. At 25% retention, Macer preserves 98.7% of full-token
-    performance on Qwen2.5-Omni-7B and 97.3% on Qwen2.5-Omni-3B.'
-  tags:
-  - LLMs
-  - Token Compression
-  - Efficiency
-  featured: false
-  links:
-  - name: arXiv
-    url: https://arxiv.org/pdf/2608.01665
-  - name: Scholar
-    url: https://scholar.google.com/scholar?q=Allocation%20Before%20Ranking%3A%20Decoupled%20Token%20Compression%20for%20OmniLLMs
-  bibtex: "@misc{guo2026,\n  title={Allocation Before Ranking: Decoupled Token Compression\
-    \ for OmniLLMs},\n  author={Guo, Zhenghui and Yang, Yilin and Man, Yuanbin and\
-    \ Yin, Miao and Shi, Weidong and Karanjai, Rabimba and Gnawali, Omprakash and\
-    \ Zhang, Chengming},\n  howpublished={NeurIPS 2026 (Under Review)},\n  year={2026},\n\
-    \  eprint={2608.01665},\n  archivePrefix={arXiv}\n}"
 - slug: context-contamination-logs
   title: 'Context Contamination in LLM Analysis of Network Security Logs: Poison with
     Passive Prompt Injection and Mitigation Evaluation'
@@ -1308,8 +1313,9 @@
   publication_types:
   - '1'
   status: published
-  publication: ACM Foundations of Software Engineering (FSE) 2025
-  publication_short: ACM Foundations of Software Engineering (FSE) 2025
+  publication: Companion Proceedings of the ACM International Conference on the Foundations
+    of Software Engineering (FSE 2025)
+  publication_short: ACM FSE 2025 (Companion)
   abstract: This paper introduces UniTranslator, a visionary framework that re-imagines
     code translation as a collaborative endeavor among multiple, compact LLMs. By
     orchestrating the interaction of specialized agents, each focused on different
@@ -2059,6 +2065,46 @@
     \ and Xu, Lei and Lu, Yang and Karanjai, Rabimba and Shi, Weidong},\n  booktitle={2024\
     \ Tenth International Conference on eDemocracy & eGovernment (ICEDEG)},\n  year={2024},\n\
     \  doi={10.1109/ICEDEG61611.2024.10702065}\n}"
+- slug: diac-infrastructure
+  title: 'DIaC: Re-imagining Decentralized Infrastructure As Code using Blockchain'
+  authors:
+  - Rabimba Karanjai
+  - Keshav Kasichainula
+  - Lei Xu
+  - Nour Diallo
+  - Lin Chen
+  - Weidong Shi
+  date: '2024-04-01T00:00:00Z'
+  doi: 10.1109/TNSM.2023.3325768
+  publishDate: '2024-04-01T00:00:00Z'
+  citations: 10
+  publication_types:
+  - '2'
+  status: published
+  publication: IEEE Transactions on Network and Service Management (TNSM), Vol. 21,
+    No. 2, 2024
+  publication_short: IEEE TNSM 2024
+  abstract: Legacy infrastructure-as-code tools built for centrally managed clouds
+    are challenged by decentralized, blockchain-enabled computing environments. We
+    extend the mature TOSCA domain-specific language so that smart contracts can specify
+    and manage decentralized computing infrastructures for Dapps, reusing existing
+    IaC tooling to deploy and manage decentralized applications. The result is blockchain-based
+    orchestration and automation for decentralized cloud environments — re-imagining
+    infrastructure as code using blockchain.
+  tags:
+  - Blockchain
+  - Infrastructure as Code
+  - First Author
+  featured: false
+  links:
+  - name: PDF
+    url: /uploads/publications/diac-infrastructure.pdf
+  - name: DOI
+    url: https://doi.org/10.1109/TNSM.2023.3325768
+  bibtex: "@article{karanjai2023,\n  title={DIaC: Re-imagining Decentralized Infrastructure\
+    \ As Code using Blockchain},\n  author={Karanjai, Rabimba and Kasichainula, Keshav\
+    \ and Xu, Lei and Diallo, Nour and Chen, Lin and Shi, Weidong},\n  journal={IEEE\
+    \ TNSM 2023},\n  year={2023},\n  doi={10.1109/TNSM.2023.3325768}\n}"
 - slug: lookalike-human-mimicry
   title: 'LookALike: Human Mimicry based collaborative decision making'
   authors:
@@ -2136,45 +2182,6 @@
     \  author={Karanjai, Rabimba and Xu, Lei and Chen, Lin and Diallo, Nour and Shi,\
     \ Weidong},\n  booktitle={ACM SAC 2024},\n  year={2024},\n  doi={10.1145/3605098.3636029},\n\
     \  eprint={2404.08151},\n  archivePrefix={arXiv}\n}"
-- slug: diac-infrastructure
-  title: 'DIaC: Re-imagining Decentralized Infrastructure As Code using Blockchain'
-  authors:
-  - Rabimba Karanjai
-  - Keshav Kasichainula
-  - Lei Xu
-  - Nour Diallo
-  - Lin Chen
-  - Weidong Shi
-  date: '2023-11-01T00:00:00Z'
-  doi: 10.1109/TNSM.2023.3325768
-  publishDate: '2023-11-01T00:00:00Z'
-  citations: 10
-  publication_types:
-  - '2'
-  status: published
-  publication: IEEE TNSM 2023
-  publication_short: IEEE TNSM 2023
-  abstract: Legacy infrastructure-as-code tools built for centrally managed clouds
-    are challenged by decentralized, blockchain-enabled computing environments. We
-    extend the mature TOSCA domain-specific language so that smart contracts can specify
-    and manage decentralized computing infrastructures for Dapps, reusing existing
-    IaC tooling to deploy and manage decentralized applications. The result is blockchain-based
-    orchestration and automation for decentralized cloud environments — re-imagining
-    infrastructure as code using blockchain.
-  tags:
-  - Blockchain
-  - Infrastructure as Code
-  - First Author
-  featured: false
-  links:
-  - name: PDF
-    url: /uploads/publications/diac-infrastructure.pdf
-  - name: DOI
-    url: https://doi.org/10.1109/TNSM.2023.3325768
-  bibtex: "@article{karanjai2023,\n  title={DIaC: Re-imagining Decentralized Infrastructure\
-    \ As Code using Blockchain},\n  author={Karanjai, Rabimba and Kasichainula, Keshav\
-    \ and Xu, Lei and Diallo, Nour and Chen, Lin and Shi, Weidong},\n  journal={IEEE\
-    \ TNSM 2023},\n  year={2023},\n  doi={10.1109/TNSM.2023.3325768}\n}"
 - slug: smarter-smart-contract
   title: Who is Smarter? An Empirical Study of AI-based Smart Contract Creation
   authors:

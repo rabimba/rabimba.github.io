@@ -15,7 +15,7 @@ sections:
       text: ''
       button:
         text: Download CV
-        url: uploads/resume.pdf?v=946ec3370089fc7aa29cdd62bb73078e
+        url: uploads/resume.pdf?v=28b633210bddb71726e7d82edd0ef1d4
       headings:
         about: 'About Me'
         education: ''
@@ -51,7 +51,7 @@ sections:
         <div class="achievement-card" role="listitem">
         <div class="achievement-number">{{< stat "publications.peer_reviewed" >}}</div>
         <div class="achievement-label">Peer-Reviewed Publications</div>
-        <div class="achievement-detail">{{< stat "publications.first_author" >}} as first author; published at NeurIPS, USENIX Security, ACM FSE, IEEE/ACM AIware, ACM SAC, IEEE ICBC — 4+ first-author manuscripts under review</div>
+        <div class="achievement-detail">{{< stat "publications.first_author" >}} as first author; published at ICLR, NeurIPS, USENIX Security, ACM FSE, IEEE/ACM AIware, ACM SAC, IEEE ICBC — 4+ first-author manuscripts under review</div>
         </div>
         <div class="achievement-card" role="listitem">
         <div class="achievement-number">1 + 8</div>

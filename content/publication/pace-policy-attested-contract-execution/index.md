@@ -14,9 +14,9 @@ doi: ''
 publishDate: '2026-08-18T00:00:00Z'
 publication_types:
 - '1'
-status: accepted
-publication: BRAINS 2026 (To appear)
-publication_short: BRAINS 2026
+status: published
+publication: IEEE Conference on Blockchain Research & Applications for Innovative Networks and Services (BRAINS 2026)
+publication_short: IEEE BRAINS 2026
 abstract: Autonomous AI agents are emerging as interfaces for decentralized finance
   (DeFi) actions such as swaps, lending operations, and yield management. Because
   these agents rely on large language models (LLMs) to plan transactions, they inherit

@@ -12,8 +12,8 @@ citations: 7
 publication_types:
 - '1'
 status: published
-publication: ACM Foundations of Software Engineering (FSE) 2025
-publication_short: ACM Foundations of Software Engineering (FSE) 2025
+publication: Companion Proceedings of the ACM International Conference on the Foundations of Software Engineering (FSE 2025)
+publication_short: ACM FSE 2025 (Companion)
 abstract: This paper introduces UniTranslator, a visionary framework that re-imagines
   code translation as a collaborative endeavor among multiple, compact LLMs. By orchestrating
   the interaction of specialized agents, each focused on different aspects of the
