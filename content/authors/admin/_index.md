@@ -41,7 +41,7 @@ interests:
   - Verifier-Grounded RL & Preference Learning
   - Voice & Multimodal Systems
   - Smart Contract Security & Formal Verification
-  - Decentralized Systems, TEEs & TPU/GPU Optimization
+  - Decentralized Systems, TEEs & GPU/TPU AI Systems
 
 education:
   - area: Ph.D. in Computer Science
@@ -69,7 +69,7 @@ work:
     date_start: 2025-09-01
     date_end: ''
     summary: |
-      Lead the technical strategy for 19 agentic AI and evaluation workstreams across PayPal AI Labs: architect 120B-parameter post-training loops, knowledge-graph synthetic data pipelines, and deterministic SQL/Python verification oracles; formulate verifier-grounded preference learning (SynPlan-R) and certified adaptive diffusion-LM schedules; engineer sub-second full-duplex voice and camera/screen-grounded multimodal agent runtimes; direct Google TPU (v6e/v7x) vs. NVIDIA B200 LLM benchmarks; and run an AST-sandboxed code-agent security harness. Filed 8 U.S. patent applications (5 first-named, incl. 1 sole inventor).
+      Lead the technical strategy for 19 agentic AI and evaluation workstreams across PayPal AI Labs: architect 120B-parameter post-training loops, knowledge-graph synthetic data pipelines, and deterministic SQL/Python verification oracles; formulate verifier-grounded preference learning (SynPlan-R, Findings of ACL: NAACL 2027) and certified adaptive diffusion-LM schedules; engineer sub-second full-duplex voice and camera/screen-grounded multimodal agent runtimes; spearhead a Google Cloud early-access tiered distributed DRAM/NVMe/RDMA caching initiative for training goodput and long-context agentic inference (vLLM/SGLang KV-cache offloading and East-West RDMA weight/LoRA streaming); direct Google TPU (v6e/v7x) vs. NVIDIA B200 LLM benchmarks; and run an AST-sandboxed code-agent security harness. Filed 8 U.S. patent applications (5 first-named, incl. 1 sole inventor).
   - position: Research Assistant
     company_name: University of Houston
     company_url: 'https://www.uh.edu/'

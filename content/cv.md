@@ -1,6 +1,6 @@
 ---
 title: Curriculum Vitae
-date: 2026-12-18
+date: 2026-12-22
 type: page
 ---
 
@@ -12,7 +12,7 @@ type: page
     <h1>Rabimba Karanjai</h1>
     <p class="cv-hero-tagline">Staff Agentic AI Researcher · PhD · Google Developer Expert</p>
     <div class="cv-hero-links">
-      <a href="/uploads/resume.pdf?v=28b633210bddb71726e7d82edd0ef1d4" class="cv-btn cv-btn-primary" target="_blank">
+      <a href="/uploads/resume.pdf?v=1f16b597ce3508d0445cfdf231ae1d8e" class="cv-btn cv-btn-primary" target="_blank">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
         Download Full CV (PDF)
       </a>
@@ -141,7 +141,7 @@ type: page
     <div class="cv-chapter-content">
       <div class="cv-chapter-year">2025 – Present</div>
       <h2>PayPal: Production AI at Scale</h2>
-      <p>Staff Agentic AI Researcher at <strong>PayPal Research</strong> (San Jose). Define multi-quarter research strategy and lead 19 agentic AI and evaluation workstreams across PayPal AI Labs; architect 120B-parameter post-training loops and deterministic verification oracles; formulated <strong>SynPlan-R</strong>, a verifier-grounded preference-learning planner (NAACL 2027 submission); engineered sub-second full-duplex voice and multimodal agent runtimes; and directed Google TPU vs. NVIDIA B200 LLM benchmarks. Filed <strong>8 U.S. patent applications</strong> (5 first-named, incl. 1 sole inventor).</p>
+      <p>Staff Agentic AI Researcher at <strong>PayPal Research</strong> (San Jose). Define multi-quarter research strategy and lead 19 agentic AI and evaluation workstreams across PayPal AI Labs; architect 120B-parameter post-training loops and deterministic verification oracles; formulated <strong>SynPlan-R</strong>, a verifier-grounded preference-learning planner (<em>Findings of ACL: NAACL 2027</em>); engineered sub-second full-duplex voice and multimodal agent runtimes; spearhead a <strong>Google Cloud</strong> early-access initiative deploying tiered distributed DRAM/NVMe/RDMA caching on GPU/TPU clusters for training goodput and long-context agentic KV-cache offloading; and directed Google TPU vs. NVIDIA B200 LLM benchmarks. Filed <strong>8 U.S. patent applications</strong> (5 first-named, incl. 1 sole inventor).</p>
       <div class="cv-chapter-tags">
         <span class="cv-tag">Voice Commerce</span>
         <span class="cv-tag">Agentic AI</span>
@@ -248,7 +248,7 @@ type: page
 <!-- CV Download CTA -->
 <div class="cv-cta">
   <p>Want the full detailed CV with publications, references, and complete work history?</p>
-  <a href="/uploads/resume.pdf?v=28b633210bddb71726e7d82edd0ef1d4" class="cv-btn cv-btn-primary" target="_blank">
+  <a href="/uploads/resume.pdf?v=1f16b597ce3508d0445cfdf231ae1d8e" class="cv-btn cv-btn-primary" target="_blank">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
     Download Full CV (PDF)
   </a>

@@ -15,7 +15,7 @@ sections:
       text: ''
       button:
         text: Download CV
-        url: uploads/resume.pdf?v=28b633210bddb71726e7d82edd0ef1d4
+        url: uploads/resume.pdf?v=1f16b597ce3508d0445cfdf231ae1d8e
       headings:
         about: 'About Me'
         education: ''
@@ -34,7 +34,7 @@ sections:
         I am a Staff Agentic AI Researcher at PayPal Research and a PhD graduate from the University of Houston, advised by Prof. Weidong (Larry) Shi. My research sits at the intersection of **trustworthy & verifiable AI**, **decentralized systems**, and **software security**.
 
         **Core research areas:**
-        - **Agentic AI & Verifier-Grounded Planning** &mdash; verifier-grounded preference learning (SynPlan-R), multi-agent evaluation arenas, and 120B-parameter post-training pipelines
+        - **Agentic AI & Verifier-Grounded Planning** &mdash; verifier-grounded preference learning (SynPlan-R, Findings of ACL: NAACL 2027), multi-agent evaluation arenas, and 120B-parameter post-training pipelines
         - **LLM Security & Smart Contract Assurance** &mdash; passive prompt injection in security telemetry (USENIX Security 2026), agentic vulnerability repair (IEEE/ACM AIware 2025, ACM SIGSOFT Distinguished Paper Award), and formal-verifier routing
         - **Decentralized Systems & Hardware Acceleration** &mdash; decentralized infrastructure (IEEE TNSM), heterogeneous TEEs, and TPU-as-cryptographic-accelerator (HASP @ MICRO 2024, Best Paper Award)
 
@@ -51,7 +51,7 @@ sections:
         <div class="achievement-card" role="listitem">
         <div class="achievement-number">{{< stat "publications.peer_reviewed" >}}</div>
         <div class="achievement-label">Peer-Reviewed Publications</div>
-        <div class="achievement-detail">{{< stat "publications.first_author" >}} as first author; published at ICLR, NeurIPS, USENIX Security, ACM FSE, IEEE/ACM AIware, ACM SAC, IEEE ICBC — 4+ first-author manuscripts under review</div>
+        <div class="achievement-detail">{{< stat "publications.first_author" >}} as first author; published at ICLR, NeurIPS, NAACL (Findings), USENIX Security, ACM FSE, IEEE/ACM AIware, ACM SAC, IEEE ICBC — 4+ manuscripts under review</div>
         </div>
         <div class="achievement-card" role="listitem">
         <div class="achievement-number">1 + 8</div>
